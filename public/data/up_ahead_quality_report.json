@@ -3,22 +3,22 @@
     "alerts": 3,
     "civic": 2,
     "events": 86,
-    "festivals": 5,
-    "movies": 18,
+    "festivals": 6,
+    "movies": 20,
     "shopping": 2,
     "sports": 2,
     "weather_alerts": 1
   },
   "contentClassCounts": {
     "upahead_alert": 6,
-    "upahead_event": 111,
+    "upahead_event": 114,
     "upahead_offer": 2
   },
-  "contentHash": "e33dd1599b6a",
+  "contentHash": "3093d438383b",
   "contractVersion": "upahead-lifecycle-v1",
   "errors": [],
-  "fetchedAt": 1795851932870,
-  "generatedAt": 1795851942483,
+  "fetchedAt": 1795887092747,
+  "generatedAt": 1795887101842,
   "horizon": {
     "alertFallbackHours": 24,
     "eventPastGraceHours": 24,
@@ -26,31 +26,31 @@
     "offerFallbackHours": 48,
     "plannerPastGraceHours": 6
   },
-  "itemCount": 119,
+  "itemCount": 122,
   "lifecycleSummary": {
     "categoryCounts": {
       "alerts": 3,
       "civic": 2,
       "events": 86,
-      "festivals": 5,
-      "movies": 18,
+      "festivals": 6,
+      "movies": 20,
       "shopping": 2,
       "sports": 2,
       "weather_alerts": 1
     },
     "contentClassCounts": {
       "upahead_alert": 6,
-      "upahead_event": 111,
+      "upahead_event": 114,
       "upahead_offer": 2
     },
     "horizonViolationCount": 0,
     "horizonViolationSample": [],
-    "itemCount": 119,
-    "plannerEligibleByLifecycleCount": 110,
-    "visibleItemCount": 119
+    "itemCount": 122,
+    "plannerEligibleByLifecycleCount": 84,
+    "visibleItemCount": 122
   },
   "pendingItemCount": 18,
-  "plannerEligibleByLifecycleCount": 110,
+  "plannerEligibleByLifecycleCount": 84,
   "schemaVersion": 1,
   "status": "WARN",
   "thresholds": {
@@ -60,7 +60,7 @@
     "minVisibleItems": 3,
     "plannerPastGraceHours": 6
   },
-  "visibleItemCount": 119,
+  "visibleItemCount": 122,
   "warnings": [
     "1 acquisition sources failed; coverage is partial",
     "airlines: no currently active items"
