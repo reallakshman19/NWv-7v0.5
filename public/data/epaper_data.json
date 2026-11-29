@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "lastUpdated": "2026-11-28T20:18:39.565154+00:00",
+  "lastUpdated": "2026-11-29T07:41:20.369429+00:00",
   "provenance": "publisher-rss-and-scoped-discovery",
   "maxAgeHours": 48,
   "sources": {
@@ -8,6 +8,123 @@
       {
         "page": "Front Page",
         "articles": [
+          {
+            "title": "Bengaluru Police inspect 1,154 spas and massage parlours; 91 notices issued, 11 violations detected",
+            "link": "https://www.thehindu.com/news/cities/bangalore/bengaluru-police-inspect-1154-spas-and-massage-parlours-91-notices-issued-11-violations-detected/article71757160.ece",
+            "publishedAt": 1795937671000,
+            "publisherUrl": "https://thehindu.com",
+            "acquiredVia": "publisher-rss"
+          },
+          {
+            "title": "Delimitation Bill: Stalin firm on party’s stand as Congress leaders approach DMK",
+            "link": "https://www.thehindu.com/news/national/tamil-nadu/delimitation-bill-stalin-rejects-rahuls-overture-as-india-bloc-delegation-heads-to-chennai/article71757127.ece",
+            "publishedAt": 1795937552000,
+            "publisherUrl": "https://thehindu.com",
+            "acquiredVia": "publisher-rss"
+          },
+          {
+            "title": "Delimitation Bill Live: Stalin rejects Rahul’s overture as INDIA bloc delegation heads to Chennai; Shiv Sena UBT MPs to discuss Bill in Delhi",
+            "link": "https://www.thehindu.com/news/national/delimitation-bill-special-parliament-session-shiv-sena-mps-in-delhi-live-updates-november-29-2026/article71756744.ece",
+            "publishedAt": 1795937358000,
+            "publisherUrl": "https://thehindu.com",
+            "acquiredVia": "publisher-rss"
+          },
+          {
+            "title": "Oocyte racket: Two senior Oasis Fertility executives held, ₹487 crore transactions under scanner",
+            "link": "https://www.thehindu.com/news/national/telangana/oocyte-racket-two-senior-oasis-fertility-executives-held-487-crore-transactions-under-scanner/article71753824.ece",
+            "publishedAt": 1795936547000,
+            "publisherUrl": "https://thehindu.com",
+            "acquiredVia": "publisher-rss"
+          },
+          {
+            "title": "NIMHANS to host first international conference on suicide prevention",
+            "link": "https://www.thehindu.com/news/national/karnataka/nimhans-to-host-first-international-conference-on-suicide-prevention/article71754799.ece",
+            "publishedAt": 1795936391000,
+            "publisherUrl": "https://thehindu.com",
+            "acquiredVia": "publisher-rss"
+          },
+          {
+            "title": "Keralam govt. issues order reconstituting endosulfan cell",
+            "link": "https://www.thehindu.com/news/national/kerala/keralam-govt-issues-order-reconstituting-endosulfan-cell/article71754926.ece",
+            "publishedAt": 1795936379000,
+            "publisherUrl": "https://thehindu.com",
+            "acquiredVia": "publisher-rss"
+          },
+          {
+            "title": "Over 80% of U.P. supports BJP; remaining 20% free to back Congress, SP: Yogi Adityanath",
+            "link": "https://www.thehindu.com/news/national/uttar-pradesh/over-80-of-up-supports-bjp-remaining-20-free-to-back-congress-sp-yogi-adityanath/article71756970.ece",
+            "publishedAt": 1795936014000,
+            "publisherUrl": "https://thehindu.com",
+            "acquiredVia": "publisher-rss"
+          },
+          {
+            "title": "For the first time, two women cadets top their streams at NDA",
+            "link": "https://www.thehindu.com/news/national/for-the-first-time-two-women-cadets-top-their-streams-at-nda/article71757057.ece",
+            "publishedAt": 1795935816000,
+            "publisherUrl": "https://thehindu.com",
+            "acquiredVia": "publisher-rss"
+          },
+          {
+            "title": "CAG signs 249 audit reports in 2025-26; recoveries at ₹4,251 crore",
+            "link": "https://www.thehindu.com/news/national/cag-signs-249-audit-reports-in-2025-26-recoveries-at-4251-crore/article71757110.ece",
+            "publishedAt": 1795935812000,
+            "publisherUrl": "https://thehindu.com",
+            "acquiredVia": "publisher-rss"
+          },
+          {
+            "title": "New Bills will expand Presidential electoral college, dilute value of MP-MLA votes",
+            "link": "https://www.thehindu.com/news/national/new-bills-will-expand-presidential-electoral-college-dilute-value-of-mp-mla-votes/article71754699.ece",
+            "publishedAt": 1795935429000,
+            "publisherUrl": "https://thehindu.com",
+            "acquiredVia": "publisher-rss"
+          }
+        ]
+      },
+      {
+        "page": "Tamil Nadu",
+        "articles": [
+          {
+            "title": "Delimitation Bill: INDIA bloc leaders head to Chennai and Mumbai in last minute effort to convince DMK, NCP",
+            "link": "https://www.thehindu.com/news/national/delimitation-bill-congress-leaders-likely-to-meet-stalin-sharad-pawar-to-seek-support/article71756958.ece",
+            "publishedAt": 1795935405000,
+            "publisherUrl": "https://thehindu.com",
+            "acquiredVia": "publisher-rss"
+          },
+          {
+            "title": "El Niño and north Tamil Nadu’s agrarian crisis",
+            "link": "https://www.thehindu.com/news/national/tamil-nadu/el-nino-and-north-tamil-nadus-agrarian-crisis/article71755601.ece",
+            "publishedAt": 1795933932000,
+            "publisherUrl": "https://thehindu.com",
+            "acquiredVia": "publisher-rss"
+          },
+          {
+            "title": "Tamil Nadu government flags Centre’s lack of response on Chennai’s second airport, writes to Cabinet Secretary",
+            "link": "https://www.thehindu.com/news/national/tamil-nadu/chennais-second-airport-tn-govt-writes-to-cabinet-secretary-flagging-lack-of-response-to-its-letter/article71754380.ece",
+            "publishedAt": 1795932185000,
+            "publisherUrl": "https://thehindu.com",
+            "acquiredVia": "publisher-rss"
+          },
+          {
+            "title": "The Thiruparankundram row: the lamp on the hill",
+            "link": "https://www.thehindu.com/news/national/tamil-nadu/the-thiruparankundram-row-the-lamp-on-the-hill/article71755563.ece",
+            "publishedAt": 1795930950000,
+            "publisherUrl": "https://thehindu.com",
+            "acquiredVia": "publisher-rss"
+          },
+          {
+            "title": "Order issued for implementation of Chief Minister’s Elderly Health Insurance Scheme in Tamil Nadu",
+            "link": "https://www.thehindu.com/news/national/tamil-nadu/order-issued-for-implementation-of-chief-ministers-elderly-health-insurance-scheme/article71743717.ece",
+            "publishedAt": 1795930862000,
+            "publisherUrl": "https://thehindu.com",
+            "acquiredVia": "publisher-rss"
+          },
+          {
+            "title": "UNITE flags alleged job scam by Salem-based Stackly",
+            "link": "https://www.thehindu.com/news/national/tamil-nadu/unite-flags-alleged-job-scam-by-salem-based-stackly/article71751529.ece",
+            "publishedAt": 1795898474000,
+            "publisherUrl": "https://thehindu.com",
+            "acquiredVia": "publisher-rss"
+          },
           {
             "title": "No Muslim community member resisted lighting of Karthigai Deepam at ‘deepathoon’: SC-appointed Receiver",
             "link": "https://www.thehindu.com/news/cities/Madurai/sc-appointed-receiver-says-no-member-of-muslim-community-resisted-lighting-of-lamp/article71755036.ece",
@@ -28,25 +145,30 @@
             "publishedAt": 1795893897000,
             "publisherUrl": "https://thehindu.com",
             "acquiredVia": "publisher-rss"
-          },
+          }
+        ]
+      },
+      {
+        "page": "Business",
+        "articles": [
           {
-            "title": "Farmers of T.N. and Karnataka should not be divided:  Vasan",
-            "link": "https://www.thehindu.com/news/national/tamil-nadu/farmers-of-tn-and-karnataka-should-not-be-divided-vasan/article71754855.ece",
-            "publishedAt": 1795893692000,
+            "title": "JLR announces 5th edition of Defender Journeys",
+            "link": "https://www.thehindu.com/business/jlr-announces-5thedition-of-defender-journeys/article71755523.ece",
+            "publishedAt": 1795931112000,
             "publisherUrl": "https://thehindu.com",
             "acquiredVia": "publisher-rss"
           },
           {
-            "title": "Nainar Nagenthran accuses political forces of using Thirupparankundram for ‘minority votes’",
-            "link": "https://www.thehindu.com/news/national/tamil-nadu/nainar-nagenthran-accuses-political-forces-of-using-thirupparankundram-for-minority-votes/article71754067.ece",
-            "publishedAt": 1795893455000,
+            "title": "Explained | Will new U.S. tariffs speed up India-U.S. trade deal talks?",
+            "link": "https://www.thehindu.com/business/Economy/explained-will-new-us-tariffs-speed-up-india-us-trade-deal-talks/article71750279.ece",
+            "publishedAt": 1795930983000,
             "publisherUrl": "https://thehindu.com",
             "acquiredVia": "publisher-rss"
           },
           {
-            "title": "Bhupen Hazarika: The voice that gave philosophy a song",
-            "link": "https://www.thehindu.com/opinion/op-ed/bhupen-hazarika-the-voice-that-gave-philosophy-a-song/article71753911.ece",
-            "publishedAt": 1795893152000,
+            "title": "Tata Sons Nov 30 board meeting likely to be a cake walk as Noel to be lone dissenter",
+            "link": "https://www.thehindu.com/business/Industry/tata-sonsnov-30board-meeting-likely-to-be-a-cake-walk-as-noel-to-be-lone-dissenter/article71755318.ece",
+            "publishedAt": 1795920446000,
             "publisherUrl": "https://thehindu.com",
             "acquiredVia": "publisher-rss"
           },
@@ -58,68 +180,9 @@
             "acquiredVia": "publisher-rss"
           },
           {
-            "title": "Tamil Nadu government flags Centre’s lack of response on Chennai’s second airport, writes to Cabinet Secretary",
-            "link": "https://www.thehindu.com/news/national/tamil-nadu/chennais-second-airport-tn-govt-writes-to-cabinet-secretary-flagging-lack-of-response-to-its-letter/article71754380.ece",
-            "publishedAt": 1795892843000,
-            "publisherUrl": "https://thehindu.com",
-            "acquiredVia": "publisher-rss"
-          },
-          {
-            "title": "Traffic restrictions near BIEC for Diljit Dosanjh concert on Sunday",
-            "link": "https://www.thehindu.com/news/national/karnataka/traffic-restrictions-near-biec-for-diljit-dosanjh-concert-on-sunday/article71754790.ece",
-            "publishedAt": 1795892119000,
-            "publisherUrl": "https://thehindu.com",
-            "acquiredVia": "publisher-rss"
-          },
-          {
-            "title": "Bengaluru Police raid 79 spas in East Division, register cases for violations",
-            "link": "https://www.thehindu.com/news/national/karnataka/bengaluru-police-raid-79-spas-in-east-division-register-cases-for-violations/article71755397.ece",
-            "publishedAt": 1795892070000,
-            "publisherUrl": "https://thehindu.com",
-            "acquiredVia": "publisher-rss"
-          }
-        ]
-      },
-      {
-        "page": "Tamil Nadu",
-        "articles": [
-          {
-            "title": "Pond heron found dead in Coimbatore tests positive for avian influenza",
-            "link": "https://www.thehindu.com/news/national/tamil-nadu/pond-heron-found-dead-in-coimbatore-tests-positive-for-avian-influenza/article71753630.ece",
-            "publishedAt": 1795891681000,
-            "publisherUrl": "https://thehindu.com",
-            "acquiredVia": "publisher-rss"
-          },
-          {
-            "title": "Kidney awareness and screening programme conducted at Kakkalur",
-            "link": "https://www.thehindu.com/news/national/tamil-nadu/kidney-awareness-and-screening-programme-conducted-at-kakkalur/article71755626.ece",
-            "publishedAt": 1795891636000,
-            "publisherUrl": "https://thehindu.com",
-            "acquiredVia": "publisher-rss"
-          },
-          {
-            "title": "The Thiruparankundram row | The lamp on the hill",
-            "link": "https://www.thehindu.com/news/national/tamil-nadu/the-thiruparankundram-row-the-lamp-on-the-hill/article71755563.ece",
-            "publishedAt": 1795889567000,
-            "publisherUrl": "https://thehindu.com",
-            "acquiredVia": "publisher-rss"
-          }
-        ]
-      },
-      {
-        "page": "Business",
-        "articles": [
-          {
             "title": "India poised to gain from global ship recycling surge amid maritime disruptions",
             "link": "https://www.thehindu.com/business/Industry/india-poised-to-gain-from-global-ship-recycling-surge-amid-maritime-disruptions/article71755358.ece",
             "publishedAt": 1795892753000,
-            "publisherUrl": "https://thehindu.com",
-            "acquiredVia": "publisher-rss"
-          },
-          {
-            "title": "Tata Sons Nov 30 board meeting likely to be a cake walk as Noel to be lone dissenter",
-            "link": "https://www.thehindu.com/business/Industry/tata-sonsnov-30board-meeting-likely-to-be-a-cake-walk-as-noel-to-be-lone-dissenter/article71755318.ece",
-            "publishedAt": 1795884680000,
             "publisherUrl": "https://thehindu.com",
             "acquiredVia": "publisher-rss"
           },
@@ -157,20 +220,6 @@
             "publishedAt": 1795878570000,
             "publisherUrl": "https://thehindu.com",
             "acquiredVia": "publisher-rss"
-          },
-          {
-            "title": "Tata Sons files caveats after Bombay HC refuses relief to Tata trusts’ plea",
-            "link": "https://www.thehindu.com/business/Industry/tata-sons-files-caveats-after-bombay-hc-refuses-relief-to-tata-trusts-plea/article71753663.ece",
-            "publishedAt": 1795853477000,
-            "publisherUrl": "https://thehindu.com",
-            "acquiredVia": "publisher-rss"
-          },
-          {
-            "title": "Global fashion brands shift orders from Bangladesh to India amid unrest",
-            "link": "https://www.thehindu.com/business/global-fashion-brands-shift-orders-from-bangladesh-to-india-amid-unrest/article71752292.ece",
-            "publishedAt": 1795843175000,
-            "publisherUrl": "https://thehindu.com",
-            "acquiredVia": "publisher-rss"
           }
         ]
       }
@@ -180,72 +229,72 @@
         "page": "Latest News",
         "articles": [
           {
-            "title": "No stopping Marijne’s girls: India beat China 3-1 to win ACT Hockey - The Indian Express",
-            "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNaDMzTnlkOVY5dDYwN1cxNDc5aHlEYkd5eDhPLW93WXdfMXhPTURTbndWQVJCc0Vkc0VsRzM3dTQ5bVBvcFNCQ3p3SFd4cFFtd1gzdnFDZWhYSTBhUWVxSHpzbktfdnEwdWNQejczUnY0ZGNZTHA0WjkxNlFNMXNOUm02UDFiXzJJQUlIMko5RkgwWThya2FHc05yT0JVdXFFYXh0RXZFNUNuaWc1UUJWaXlhNDRTUXhzTkpQUktWd9IBxgFBVV95cUxQM292SjdEZXJSNFVHQWRnYkRORWpjeG1XcTUwSWJCa0JzR1lrU1VVUnc1SGVjSl9PTGJFTkNrT0J0SHpSSU5DOGczYXZiamxEVWZkN3VKT0RyRDVmNUVmVE1ZVHphNFgxWk0xTVlYNzJWaE40VmNnd0dqeGpPVGFweGszVDVvMk12RW52V2VaMTBNNXJUQTh5NUhrRTZ1NlEzWlVoWm5hRnhhWkUtTnFJNXZMOVo3XzVkSUhjNmEtOUdsUmpIX2c?oc=5",
-            "publishedAt": 1795886608000,
+            "title": "The Bisleri Question: Why the green bottle offers a ethics case study you can’t miss - The Indian Express",
+            "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOQ0xVZXBmdWo0U2ZHcF9FU1lOTjNQek9HaG9wQ3pua3NCS1p1X3RrbHpqTWZucEZCZUVLbnljSGlqSTVrNmdnOGxxanJRZU5Jd3hoeV8zTHFBTC00dUNRVHpLUjhHcjJXOWhzYTVXVDJmVlZDWWZCNDVfd3dKUnZlTjRpWGlqclkycm43cDEzUUhVUkhyc0hiNnN1NlRiTGRURFRtUXdQaFMzZ1ZhMGd3NzdsTGpzMzFVb1kwQVlNNTdLaG1CMnY2T0RrTTRqOXpPaEVvMkExNHU4d9IB4AFBVV95cUxOb0pRYXFSNVhuWHJqV1JXSElCQ2VlSGROS2R6OFpaTGtFZDdiUTRhamR2anF2ZzV4TURhUkxWUEwtMkRHdHZ5WFBadERUSEhXa29hYWo3R0ptVnZQb0c2QVpRWHZVUnZic18xNTZCSzg5ZVRaNEJBNndBWWhQdVJBeTJjV2RnOWtJNjJONUprQzFXaEd5RTVMZmthZjl0Q0FWSVFhelZxZ05qbzFHdXo3eHpTUURxM3RqRWlXbko0Rl9GLUVpaTVwZE8xMUhRMkY0QmlyNGQ5WlVGaExhNkllNQ?oc=5",
+            "publishedAt": 1795934147000,
             "publisherUrl": "https://indianexpress.com",
             "acquiredVia": "google-news-publisher-discovery"
           },
           {
-            "title": "Mushfiqur Rahim to retire from Tests after Mirpur fixture vs England in February 2027 - The Indian Express",
-            "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPcm81ZHo3UUFmSHE3Q245Tnp2N2ItelVhMFBtMzFUV3NRdkpxT01HNFFMbDVwV0FWcGNna3EyNzdHdWJhN3B5eklOaGx1Mlh2UGstSU1NbzNuXzVER3RKcW1qRnphRmVBSVduRXZGMjZrSnRPcUJjRTg5dGVVZXV2YTBLWWI1emdqLTBSQ3o0T1FUY2JRZHFHZkk4NXo0cXN0czUtZHBXbkJKa2JiUjNtdUVEN3dKaEM3RlHSAcABQVVfeXFMTkxvQ1ZWMHJ3VXoxcmlWVFV6WkRCcWF0bTJtMUxZVU9QNUhndFpGbll1ejR0MHVTSnJCVGUycG44U1doUlNfcWlVX0MwMmxHMnRKS1pwdVEtMk5vUjJ5Z21KdDBweEN4SldwQjRQbm9vblNJcnBmeWVhMnk2MkNKQ1dIR1E2ZzAxZHhiV0hTc1lSWWdzb0JGMlF4bmh5QldkdjZKTUxFM3U1b1ZUcGZBdlZ5aTFNSDIwSkk1VXlOY011?oc=5",
-            "publishedAt": 1795880939000,
+            "title": "Australian great on Nathan Lyon’s India selection: ‘Band-Aid has been ripped’ - The Indian Express",
+            "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNdkJITUJIUHN6dXBERWtkS2xkQjRLYm1oWlBzU1lrMWE5SWpHMktSSWN4VHF2cFhvWGNtRmFndHJkRDgtU3NjN1p0QVVBR1NlMkRSYmR0SGVQYS0xb1dianVsRGpQNmxlZXBzT2w5X2RvRS1jZHpsVVdKSkVteGRlSnpWaHNGZExyY0lxQmpRdDRWOVZGcTNyZXFwSnFKcGpFeHh1WUdCMDNwQmlIX2tlREhYNEVpYVZnbUpZRGF0NWVjS1lEOThXcE5aRFTSAdMBQVVfeXFMT0hkaWY3U1ExSHpoeUNua0l1dXNlaGUxamYxcjZVblpFRG9paE5oUlJFMU4wZ3ljaU50M2JNdGFMbzRRWmg2WlYxOVVCSzFRcmJTQ0NpSmVuUHFMYTJhaEV0aWtwR0dsbUJfTmJwS2lTVGswTE42R284QUQ3dWtkNmJJWHU4czF6aFNUWnRld2FGWjB1LUs2Zmo5WkdUb0U5UnVKbFU3elNPZFRxalFKcmJCRWcxblpoY1M0MUQzMlRsb01Qd3JoWnNkX0FDNXJ1MzdzTQ?oc=5",
+            "publishedAt": 1795929382000,
             "publisherUrl": "https://indianexpress.com",
             "acquiredVia": "google-news-publisher-discovery"
           },
           {
-            "title": "UPSC Weekly Current Affairs Quiz (November 22 – November 28): 10 key questions with detailed answers for Prelims 2027 - The Indian Express",
-            "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQMTNsX2JRdGUyUk1PWks2TmR2TUp2aE53RklTWm9iczZSY0VXZHZ5V3ZMVEVZajZZS2NIeGM1dDFRSWFDZWpiVU9xVWswWlJqb2tfWXIzTjhzcG82S0JZR0JYUVI2cmN1SFc4cHVKT0RRR2c2V1hxMUhNOFM2MzFBNHhKXzEtajBoNDFjN1BTN2wzLVduV2FfZFBZS1RmWG53cDlISXBEZ3FVWUVJZ2gtN0FnQ0xfSE1FcDhvMkh0MFNoWEtfZUNaUGc5YkRkMnljUmV30gHaAUFVX3lxTFBwemQzaUl2NE1iZFh3bDJzS2RYVWNkQm5OT3gxLWxHcTRzcmNSdGkxQl9EeHgwRzZUQTZuMEcwMGFMMmZuZkJHb3NfMzd1V01VcThWTUszV0dMSGNsdkdtaVYwdHlKUk12UFVjTXpJOTlCNFBPN1RkVU83bEtGRy1PbVl4WnFCaWt6X3ROMUVTdVpkS0VScFZBVmt0d0I5RUpUNG5aN2FjQkI0Y1oyZXBxb2lpb19NbUVLNllUOGg5dkdVTE1yaHMzc2xUeEx4UTF0WmVTb2JUSkJ3?oc=5",
-            "publishedAt": 1795880028000,
+            "title": "Dinesh Karthik slams Indian team: ‘There is a pattern…and should that be addressed?’ - The Indian Express",
+            "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNdXRJNzN3WlNDZXRJbzR1NjNpQnF0SmJrVlZhWG5FbGFQcXc2ckU3X3NPcGtRM3BzWUsyRUR2RTJWMXU0VkVOWlhGZG1uR1FTbW5sa3VUN0hZbndCekVBWFFoNnZCSkQ2UXB6ZTg5akhGeTJkRHlHS0xiV0VBM3RvUlRsdERfQ0ZCSjNRdXZNNkNoVTZXTFBzNW12VjFDdlJCcUN5TW1wUmdfcTFmaGIxNjNHVjVFU0h2M3dMbkppVUY5empwU3RDcHNkeDl5Vlh2QThjbVNn0gHcAUFVX3lxTFA1UVE0aWFVLS01RGs1Q25tdW83MjN3LVktQkRzRHZ6X0VOc2Q5cWRvSUFvaVV0cU5uTFNyb2Y1WHcxUTFTYXh3Q0lIS2lkczQwZnJGNkdDUWlxTDhLSllTa3BQbHBwUUNKcTRQRmExLVl4d0kwdWRZcDVmbi1HbkpLWlo0QXpBbmZaLXRMdTNoM19MTzQxb3gyckdRS2VKd2E2eU9YMlJYZTlYMjNzS2xqb3ZJRkM5MGJYWVM5UGh5cmlUWXFIQlFfQk95WjFBR3VDeER3M0xBNXVLT20?oc=5",
+            "publishedAt": 1795928901000,
             "publisherUrl": "https://indianexpress.com",
             "acquiredVia": "google-news-publisher-discovery"
           },
           {
-            "title": "Ethan Vaz, Savitha Shri crowned FIDE World Junior Champions as India’s world title tally reaches 4 - The Indian Express",
-            "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQd0ZlT0R0ckNiNlRid3ozeGRDMTVCZS1ZUDk2Nm5kZm9feVI0Rlc3YVA4VURJVUlYRmhMTnZpaW1CNDlWOE9pcFV6M3llTFJtRWVlM3E5dlU4RUlvZjRNMUpscWZfeUZPUzdUUDhkRFl2RHd5Y2ViVE85b2FvcWRnazdEeWVPX2h3TTk4aFoxNDBmTVNLOWxxbnBNemxKelIteVpseDdVUzJuU0RzeHQyY2FuaFloSmJ1RFJ30gHCAUFVX3lxTE9rcFRLV1ZZMVgwbnZzYmx3RXJPVnk3Ynh2N3lpUXJzUFJOeXJDQldEQU9qLWMzUDZScmlHM2NJbGRObG9rMThDZWNqcHJleV8yOWZidFRZSXptM0MtYjNPYXB0b2FIMkFrTlkwd1AtYUpJUlZDY0U5STY2TDlCR0owQ0tJUGJzSlVsVFFMVmJsVUpfaXgzVkFyZDVBY1laTTFyQ3l3YzlYVXM4N0dWRXlhNEZGSk9fNFBBU3RqakNrM3ZB?oc=5",
-            "publishedAt": 1795875100000,
+            "title": "Yeh Prem Mol Liya Box Office Collection Day 2: Ayushmann Khurrana’s film sees 31% jump; earns Rs 18.75 crore worldwide - The Indian Express",
+            "link": "https://news.google.com/rss/articles/CBMijwJBVV95cUxNOUd0cGcySHBNVXFKMUVORDY4RkVoZnItaThCQjJwMTByZzg0ZEl0Y1RnMFF6ZVVkeDJJTWlzOE5HZVRiY0ZGR2JSMWQ5Rk5mZjhzQkF3RVowaGZ4ZkJrSmNuRlRuaGVkQlBQZUlhYm93QUlraXQtSURoUWR3NU04akdOQVF3elYzcDBUQkVVUmZIdy0ySUFNZWIxRHd3OWNrRVBEWXF6MU8tN2x6Z19qUDdUOVhIeGNTVmFLeWFQbmUtOGRkQzYzLWNMWlJDeW52YlVWek41RU00Y3haS3VzSld1OEp5dk5maHF6WlFJS2FvYTZVUWpCM3BZQmVHSC1Ndlp1YnQtSWdZYzdJZmU00gGWAkFVX3lxTFA3d3RwNFpaRDFRYm1XNHpyVFlCbThzWTBOakJHbzM3UHhGRE8wWVpZUjFnaU5kZlNyaDF6dmpoZnktcktORmQwN2xJUk9oRmZXS2xEeUk4VFZRQWdVckZqdFptN1U4ZDhpYUpnSUQtWFdKQzlUU0ktV3V1ZzFjblR4NGt0TVpuS0pxbUZmcVVOTVE2SU9Dak1Rb3NQV1pkR0ZKc3gwT3RSTXJVNndMVV9aZmRuc0xzUDdPWlQ2SnhoQnVzdEU1dnR1ejl3Z3E5RlU3UVJzakpCSE5HQ2dxWGtNajhaWlFBRVhzcjZOVGpQSkFia28wVWlDZi15Vk5RM0t6dm9ybFNHQnBWUEoxckdYc1o1LVpR?oc=5",
+            "publishedAt": 1795928196000,
             "publisherUrl": "https://indianexpress.com",
             "acquiredVia": "google-news-publisher-discovery"
           },
           {
-            "title": "From aangans to roads less taken: Meet India’s e-rickshaw didis - The Indian Express",
-            "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQQkRZa25Vc1oyTU10RThpVmFxRUh6ek1Bcy1LLVgtaTRiU3pURFRjUXhzQmhYRnhrQ1IxWHp4bzJvbTY0YWMtWFh5dllWOXRKVU5CRWVCaEx0a0FxcV9qTHhFWEdCZUZWRkxSNUxpSUF3bTFqbmI2TTNSNXhWSFBpMEszUW1EczdkZFA0dFBGWno0Y1V6M1ltaUZfbW1aRUdzZDlDQlU4ekEtN1ZqaE1GODFR0gG4AUFVX3lxTE9ma2VmT2F6Uy1Ba09CeDlLd3l4MHVFVXJ1LVpXYl9DeFlkcHA0Ry1UWk9xVHVWTEhxZFktN0NLdWN4UUdfa0VTZGpXYkgtNEtBUmkzX0xQNW5ERUNxLUJOdGI3cjVJdlpCZTZkNDYtS001X0dUWEpHWXdnVGxQTEx3NXNCRFdGSTMyR01qY1lJZkNuX0xNazliTnlyOHByZTNId0Z0eUwyOFR0a3dGOTlrdFlSZ0tNYzc?oc=5",
-            "publishedAt": 1795865165000,
+            "title": "Dhruv Jurel’s 88 shows finetuned fight and finesse in shepherding India’s tail - The Indian Express",
+            "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQMzRlejVJbXEyOG5IOGt0QTRMeXBBRFFvdG5iTi1vYVV2WkJoSm43NUtMb3ZRUEs1RjdXdDZRbDM5MEpxMHhfZWVrTHlyYkZMTWJpa2dGXy1jRWRURkRRb3dieXp2b1NSYzk3c3NWbWlBQkRZZUV3ajNCM1lMTVByNEhWbUh6UEt4SFdnOEh3TS05Nk9adHZmS3VrMXlmRjcyelhXaUZUQ2dJczNnYkdSS3FPVmF1ZHZfR2M00gHCAUFVX3lxTFBvMmJRcThXTl81cDdQclo2VUZPTTNVVnIxVWxPX0pTOUVPQkQ0S3ExTlB6UmpXRC1JczRSenM1TEpVNGhxWU1icExucS1DODJmRDRmUS01RlhkLThDSk02RklQZFRiZ2dZYkFzODQtazBnV0dINTZqVXo1OUhxbGpYQ1hNWWJ1eUpXSnJvdE1ZemFnMXlrZlhndmN3R1RJeFZGZXdxR0llTTd4TzRHdTkyVzgxRUlOT1RNNkpqbWtsV1R3?oc=5",
+            "publishedAt": 1795925982000,
             "publisherUrl": "https://indianexpress.com",
             "acquiredVia": "google-news-publisher-discovery"
           },
           {
-            "title": "Anil Kapoor, 69, swears by gut health: ’70-80% of all the problems, fitness, diseases…’ - The Indian Express",
-            "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPeUlSMU13TWNUWkItQ1pHMXlrSmZBTEoxVHpVTnYyTHQ3TXcwNHVfYzUtZHAtd1B6LTZkUkwzLXA3Q2tsLWg3QlYwaVpLYm1JRUQ3bEp2TmEyalhHZUo0Nng4dGFUQWctMmFJeHRFZmJyQ3VHb2xvaXRwZXRPalBCRHpQckJBZXZac2RnOGNuSkJIWnRlN0NvbXRKUjNEVmFZVlVBZWltNnRURFktMDZrdjdWMldxZUFiQlgwWDVEQW5DNjRYYldKelRpdU1pZkJWTW1xYmJn0gHcAUFVX3lxTE9jRmptZDB0dG1XZVVQTUFwNTAwY1BiNlU2UjlRSVJJZVA2MHZTd05vYWphQXlIZXk0OGdRZlFVZFRYNk1TLTVMbFd4RTRBdjlLbkFNd0RER3NUR3hsWmhUWXVDUTlUdmlyclVTcTQyLTA1dHZSMk5KQ0Fwa0xUN1lfUVpnMzkxejZOZXlWRWtUVzlYZkxEdHFJOGhmNElaSEhNNk1GdjlSY0tBbkx6WC10VDNFck90Z2NxQThaRW1yWkZpQTl1bUE2TlNwb1JCbm5iV0d3ZS1uVzd0RUY?oc=5",
-            "publishedAt": 1795861581000,
+            "title": "On The Loose: Live well and prosper - The Indian Express",
+            "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPUEpLVk5rVGhnU2tFc1RUVEtvZ29hZXRuaGpSYTBINWZXcHNqN0xEdHRBNFE4ZkVrNFlqcmFiNnNNcEpJal95a0hjSGFJSmNqaDNJaEF2T1NBWjRtVm14SC1IUmF2eUhMRDFMRjR1S2JqUGVaTUFQYV9Pa2w3UkZZNGZBMHJtWEdhaUpn0gGSAUFVX3lxTE9Qc1c4X2E4dllLZEFubDdfOEVWVVltVWFUYW53amVJbUJOZndUVDBCX1VtQS12bmtNamliT2duWmptUTJzcXNBZENCbmh3NWNpWi1wOUZITlVpSlJvUnk3dC04cVhYaU9zN1c4RFdDN1ZWYVRyTGxWTUVjMkpqN05ZWV9pYi1HVi1kWVV5N0F1VEhB?oc=5",
+            "publishedAt": 1795925606000,
             "publisherUrl": "https://indianexpress.com",
             "acquiredVia": "google-news-publisher-discovery"
           },
           {
-            "title": "Waiting for a US Green Card? What the December 2026 Visa Bulletin means for Indians - The Indian Express",
-            "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPeTZQQXJud0MzQS0zRmk0QV8zdXROVnF5bW1LYnUyRGRHZmRGYUQ2OVVRV2JaVzNCQzhsdjRaYVJoRWVOaEFqelN4aVZWczVxLWNyMWNhSFp6UnFyeGY1RE9NVkd6LWZ5TGpQQzRtU2p6Mnpac2xMNmIzNUN5SXA4OHJYT3BGZGJEaGU2UFBxOTNjRnZWSWVKUS1wRlRJS1hOcXAtaGZaSkduOGw2MFZxR1NlbGxmazNhSmZTNDhCbkpNUU5LNEdSOTNScFQxdFVwZmRScDZ4c9IB3gFBVV95cUxNUFF2SlR0QlZMeHVVNGJZei03RFNBdk9paFdmcXdkZmtlQ2oxS1BTN3JCM1RxWjg4bTZvMDdrQmcxSHBsbG1pU0pQWnNFNmpMYlY2R3lxLXdnd05wcm5jYW1qMFdRaXk0WF9Xbi1Vc2VWTTFJSmhZMGxRQ2RBMTdTMm5MQlVoaU1USWM2Rmg3TmRfY3lUeEpXN1BLNk9Dcm1oU2EyZGdiV01hQjZLa2J5NUd3dVBCTU9DRkItVzZYRU14YkVLYmU1SVktbGMtMXN5RVlRYjdqY2E1OW81Mnc?oc=5",
-            "publishedAt": 1795859832000,
+            "title": "Ashwin on Prasidh Krishna replacing Akash Deep: ‘Siraj could be too fresh’ - The Indian Express",
+            "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQNEN2eS1oblRuT1A0cHBQaGY1NnBXcGdlTl9GR1lrR3FCWFpTZEtrREJtN0Z1SndwUGY5blVhSGpvNkl5U014NXN1RmtxeTBDVG9VTzBKZ3JscUJQMjE2XzhRV1lSdkIxNzFpSXRNYUlUZWphcUJjZjRUWHV1djZGUlNONkNJbkJMYVh5ZU5JZnJBbVN2VVNVNVpIamxNMXNFOHo3aFFTSS1fWXNoNS1oZDcyemNuNVlvTEQwSnVicHlWLTlXQTZpWmdn0gHQAUFVX3lxTE5mX3BlMnVVU3VuWFFscUdYTExyb1F3MVhFWTZfeHhOMnlxcV9MSDZMRmJiTVhpakwyeS1ST2JocnlUNVh2THlhRjA2VW10QnNXS2d5YWNtNGJTd2tzZXZiYXRtWmticXRKZE5vS0FtcXoxcnZPb2lSNldJN3hhZ084ZWNQS2dsR1RTc1RqV0tubE90WmZLdERGeVQ3cEp3ZlhIU1o4WDE0TjhENmJETmdhOFhiQTk3MGw5VzhEZXBWQ2dJblRMZWlXalBXQUUyNU0?oc=5",
+            "publishedAt": 1795923802000,
             "publisherUrl": "https://indianexpress.com",
             "acquiredVia": "google-news-publisher-discovery"
           },
           {
-            "title": "Vajrasana or walking after meals: Diabetologist clears the confusion - The Indian Express",
-            "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPQUdSb2hUeEJuU1htSHI1MlBNeVNEV2d6UFZFeU9hb0J1OTZYTzZ3OVJMY0d3U3VSNXNObjVVRnMtdlNjWVQwSXlpR05DN1VYbjhYVlFVU1pOWV9XUklEZmJ1dFpoajhuNFdKSUEtZkVHRHVyeE5SOENmYi1hVWYxU25qTDRPU3dFVXh0ZXRhakRQbmFsYlNyNDM2dnFEcVZpbU42ZXNJM29QcndZMkx3TjVKdXBEeEZ0ZUtyR2tpWWZlOE8wOHdV0gHOAUFVX3lxTE9rSnVrOE9GaWNEeHFFTXlvcFM4dEo5eHUwY1RMQ1JrT2lrODlDZ2ZWZUFxWUJGcW0xUFROU082ejdRSzRZUWxqWm1xOW1oNXVDNjlVeEY3ZUlFX2NhTl9HNXlvNURSZ0U1NVByZ2dySEN6aHRNcm96SmFZZUNZd1czR2FRbzFZX0dPTmllVC1hOWdzaF9nVmRhZDVrVXZiNnZ0Ql96Zy15S0VjUVhSeW1UbXdpYUpZRFdJZ2lPVXJfU2paN0Z1NGlKTkpiN1Zn?oc=5",
-            "publishedAt": 1795858159000,
+            "title": "Will the 2 Singles-1 Doubles Thomas-Uber format actually be good for India? - The Indian Express",
+            "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNRFZjY3pXdTk0aFBvM3BHZWEtR3djQjdoWXdlTnRxWWdUSC1GRERpTWlaVUFfWVp4cnZobnR3dUhVTy1QRFFhZVhIbnczcjFPdC1sbWh4T2FQczhPX1F5QnNHNHRjYTNETFdRbGd6NnhObkRCTklpb1BwWTJGNldxZV9tbnd5OXl1dV8xbmxkSnR3bHZzNWx1cGVXRzItb1c2MW1TSi1JZDE4Z3pDbHprbF9IbWZ3ckc0cnBiNTZHbzRuX3hKQmEyVF9XeWQ5QXJE0gHXAUFVX3lxTE1fb0F3ZWFjY25DQnFyeUEtNFEtYnZEMGZwbndlS251YkpZdzVaRmthOFNacnR4ZWFuaDlIQVMzbFU1eXVXRElwRXd3b05mdk45dE5oQjdiWVRzbjctVW0wV2ZnTXE0V2Z6QjdnX0JnTFFtN3pOLUZxcHVJckczWW95bjNUb2oxeWlNcWY4bFViZHJDbDNmSVhrN0p2cnRPXzRRS0JsOG1Zb29mSEZsVHhsNHR0NWFKdl9tQ0dOWjRicThJajd6ZzlJbFY1ZlZ5a3dfVGhoWmdV?oc=5",
+            "publishedAt": 1795921641000,
             "publisherUrl": "https://indianexpress.com",
             "acquiredVia": "google-news-publisher-discovery"
           },
           {
-            "title": "Varanasi to get 89-km elevated corridors along Rivers Ganga and Varuna to boost connectivity - The Indian Express",
-            "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPdjI1SkktNllrOEFuNVNGU0dOMFlaenp6QU9MNVZQMkp5UkpBYlpJZDNoeE15WVBRRS1iWDZITUgwYzlqanJucjI3UkZ3b2hnelV6a053Ui1PT0xseGxVenhGNnltYjVtMzJRTHVvbU9ua0NuZS1USjRxblI1cG1uMG5vdEl2Y21XNHZYQmRqWXhjUXlpbFJTSzJMd1A4cC1LaTMxMDdpOTQxdmNXakHSAbQBQVVfeXFMT2dqN1AtVEwtNF9uTnVvdEw1MG96ZjBjLXZxVE5raDRiQ2tWVjJFcVNGWFhvZVdQUEViYmpCUUFMMEpXLXFOT2Q4NDlrSTY2VUVEM3JaeTJBdGNuZFlpSGdQNC1RUFpDdHhud2RReDhSUjZQVGxnVTlDVXdUTHIzNlBkVWswTmE1akpNX0hqamtyZWV3cWdUalo5N190QXNMbkcwNDFHU1Y0clFHNFJzNW5Nb3Vw?oc=5",
-            "publishedAt": 1795855683000,
+            "title": "‘This is why he’s not India captain’: Ashwin blasts ‘reckless’ Rishabh Pant’s shot selection - The Indian Express",
+            "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNM1RZZlZlS2FwNnBHcXZSYjh6azd2LXBxb29xWkhhc3pNZlhSdFVja2xUY1lkVmhRYTdtWnQtOXJFZnNLSzNwSTc0NjZIcDRJbmh2ZmF5bjZKRVZGaW44ZFNLX1UyY0xPdkJzTXMxMjZNXzB5dGNiUS12WnVMN0c3TnhFS0VseWwzZGlUR3J3bHZuMzJ6cUNja0pmdVZyZUNxSkd0RzFXRVlhMERTeHgyalJGTFo1LVFJWGVqSWEtUUJLVDNsWjZyc2FvUUlkQmxmQXZqRlln0gHcAUFVX3lxTE1vbmNxVWkzRmZURkR0STZDNWZCeTRDWDIyXzI2RTVFMk15ejFSa3piRm0zVmFXaG5RelNLVVd5OTM5TGlWU0RwWnp3cUF0ZUZMVWcxWmtyeGVJRWhUV3RoRndrTWE0YVo4ZEZwdEhRNmRCaGNUelNPOExhQzQ0TnAtVElYUmQzSFRkNW4wbTlKbWR5WXE3NGRNUlQybXI5TXh5NzhVcTVPbDV3MDNwR240U2R5TEk2SVU3T1RBLVI2VDdrWEtTc0g3Vm5SMGtlZXJBSVBzNk9NUmt2czU?oc=5",
+            "publishedAt": 1795920116000,
             "publisherUrl": "https://indianexpress.com",
             "acquiredVia": "google-news-publisher-discovery"
           },
           {
-            "title": "Poor batting, dropped catches and questionable selection call. What did Indian coach say? - The Indian Express",
-            "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQZmZPVmlZWlUyUS0xTzhsajZuZk05cWJZd040UTJaYTU2NE4tMU5CTVFxZkkwN0NqT2sxUkFIODYzSktmUFVuV0VtR2J6VTA4SFN2NGY2dlBHaXRReVV2SnpqX1BDdE9sb1pkT1RXeEhKbEhRdkNxVzZ5QTV2WkVPMG50cmlfTWUxZzVWMEI2U2tQaFpuV1RnTzlEN3FiYVYzN2RrcnZnZHkwd1pCbGQ4WEZUMVZ1b2RUa1dlZ252WGtkekItNF9Pd21ySXd0R2cxOE5zUndoN0tmZ2tYOGfSAeQBQVVfeXFMTk0wcFBIcEMxWDJGSGdDU05EWjF3NkpCcUNQLUpqbDRidE9GSVYxSTFsWGlUNEl4QnRMTFE0UVVobGZPN1hPRFpnUFhBWkxmV04zN0VUU2l1VUNwUEZwaXdFd1dnVDliYTRGM2RuS285LVdYREY2WVJpUl9HVUc2SXRoeUIzVkNRVVhCbGJ2OVd0Skw4ODZTX2V1UF80QVhtM1dQMmlQVHZ0X2VEaGRsd2FsTHFTV0o5X2hrZ2RLTzZPREhjM25BVXhXWEoxNm1sYUt2bS1rXzRuenV6NFdwd3VFQUdH?oc=5",
-            "publishedAt": 1795854254000,
+            "title": "Tavleen Singh writes: India is harmed by official paranoia - The Indian Express",
+            "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQMnZadlVPS1l5blI4WW9DTFhIZng2OFZmR1VCeERyMmVZcDl1NWJrUW1JbUlhNG5ibnpmOHFrb0dIT1BfWXFFdVNQWlViblNuckVjNGllRGVVQTJWUUlqYzZINDZsT1BtY0lSN05wd205YjN6dzZQU0Fya3d5SHN6S2lWT0xaeDRRaTBhMzJjWUh4YVRy0gGbAUFVX3lxTE4zb3RBdHQ0b1pTRFlnc0xSZ0FIa0UyUFoxdTQyck5wOEFZR0d0REVqdWYtVWp3cVVJZUJFOTU4YkRKR0traUJ4STlHUFQwZnh1blRwVzJhYm1HUUZLRWd4cVdJeFV5TmpmeU02dzZSaXJSTFZ5UHMweGJiWWJqXzg5UGw3eGRpRFhzNUNBdzBZdUs2VTRrODY1M0tF?oc=5",
+            "publishedAt": 1795918522000,
             "publisherUrl": "https://indianexpress.com",
             "acquiredVia": "google-news-publisher-discovery"
           }
@@ -257,72 +306,72 @@
         "page": "Latest News",
         "articles": [
           {
-            "title": "தில்லி பாஜகவில் உயா்நிலை குழு அமைப்பு: முதல்வா் ரேகா குப்தா உள்ளிட்டோா் உறுப்பினா்களாக நியமனம்! - DinaMani",
-            "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQVWhSX3RGS3o0QXJEM0U1anZ3dkkxSXZVZm5mWUlrTmh2Ri12aGxhZGt3a2gweXRGbTFHMy1vLXdnTHZrRGh0ZXZoVXpnQmVnVF9RUzg5Q2VpcWdlTTBGNnk0VnVINTVQVDU3TjV6OXdtNjd0R3p0V2ZsdlVMTktqdlF4RXhCTWRNNHN1Vk5nQUxUcmtDZU9CN25nRlk5VGNkT25nMXIwb0dvNnZTYnNDdkowTm41VDk3ODkzc0UtWU5mY3hJNUFNdEM2d3FPNzDSAdwBQVVfeXFMTVMzZjRQM2VORzctQUNPQTZYUVZZN3UwOG1iOTdIUnc5Z2RraU1EelRpeXVJY0NEaEFFYWhkRzI2akFrSlFLcDJndl9IVjQ4b0p0WWo1RUNuVzN1OTVQSmsxMkdqSFI1dDg0RG9GOWZaM3IxdGFXRDByc3p2WDdhRnFDTjMxclQxRkVvY2c2WFVROEh0NkdTQm1tZFd0MURmQVh1XzMtN0p2UXQ4TkJQX0hBMDBrRmxvZWdSOU5TVXBUTlJsSkRISG8tY3VUbkE0RExpZEFiUjlscDNzZg?oc=5",
-            "publishedAt": 1795895691000,
+            "title": "நாம் விட்டுச் சென்றது பாலைவனம் அல்ல; சோலைவனம்: செல்வப்பெருந்தகை - DinaMani",
+            "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPV2hfY2dFOTlvbHJsNi1LYk9Nb1FiaDZmWWE4bWE4TkFwajNWUVFLalJkNF9CMTJPcW9USG15OUhheU1ibVYwVWY0X2lwUUd4MFZud2NqM0ttbDl4SlhzUkd0a2UtUU5ySW1jaG1wd01yd2g0MU9rLWxhb0VOR21IZHk2Q1JtamI1S29hVGdsNXV2NkFrdm9DVjFXY2h4MjkycVdQU2dTYS1VLWVGNklacXpDMGR3Q2xnNVHSAccBQVVfeXFMTmcxanoyM01lZUhtU2tMSFdEOHpiVE1mcHNHdHBoOG9pT28xUzlIYXY0SWQ5a0xPRGNvelhrbE1TS0ZRZzg4OERXMThWYUxwWnhqMS14cWFNMjVaaVlPVHhCREktQ0FrREZnb05LaHFrRVJ4SC03aE1JVWRvLU82NWhlaXJpMTZOMmhKY0I5UGg1MHJueDFhc2d2RHdrbXl3NG1mbHBTa05RQlduUHdfakRJeTh5SVdrTDJwbTRCVmUtVnctU0g2cw?oc=5",
+            "publishedAt": 1795936733000,
             "publisherUrl": "https://www.dinamani.com",
             "acquiredVia": "google-news-publisher-discovery"
           },
           {
-            "title": "இரு விபத்துகளில் காயமடைந்த இருவா் மருத்துவமனையில் உயிரிழப்பு - DinaMani",
-            "link": "https://news.google.com/rss/articles/CBMi8wVBVV95cUxNQ2tra3Z3bnRZSTZqMWk0TlpRRHZoZjdUbTdnQ3FHUGd5aS0tbzN6Z0xrS0NLeGd6Y1lxSXJodnVNOHZmQ3dLd0R5UW9LWVpCMlZ5Ym5ZeWJoMFZVLU01eDROSkUwTFVieENYZGVBbVA4RlhzZUdINk5Pcnk5Z2dzOTNWaXFlZDVnS1g4RTZTZS1YQTNaZ0pCYlhUZ3ZqYjE1eHhsLTNjOXlpNEE3QUh1TUluV2puaWhXM0ktMUxlOEVrQkZhQl90N0pXaFkzcnBGSC1SaWZZTWhFUGtRVTRKaFFzZnVMelRZaHRRMy1MOFpKZHZ3aXZaT1N1R00yOUphc0FQaHI4Z2o1Z3gxLVZqcEhxVjFXVlphSVhoTHdtVUlxSmZZYTdiMk82eGxadjZQX2otU1Z3VDhsdFNDOEZCZ01BSUNFRmhCS1RZVnFydnlKNFRzaW12M21QUU5QUW9GY0ZXRy1lUlAzb1NJUGNRbXFGSkpTNlRLZTlvQkQ1eF9jSkZlaUpmTW1hYVlKTThFcWQ4ejdrS0hDcEYyM29BSVRDY1V5RE1wZXJlenBWeG5jSGh6TTA2a29ZU094MmVXc1d2TzZoeUtnYWpJUGlqVE1fdjNTMDhtV0ZXODZLZlA0WklqdnY3SW9zQi1xUUp2MC1ZWkxwS19RUmM3RHRKVVlad0s0bXlramd6OEdneHdWQTB3Sy1BdlZjLURMbXZNWDRoRzBuck0xeTlnV3E3UHBOYjQwOGZQY19aQ3lOUmRaazhqb0k4VE80Y3hHeEFTMTBmcmxiUGpRRGNHYzNpSWF2SG9zV1BrU2tOUkdpTVFya2p3UWE2N19PSGVnMDlFeVY2ZlVNYXdnOVhPeklXSi1XbkFzME9ndkhYUzRwMTBfR1RjVDZsUVpla25TSFZ1b1BGSWVuWl8wTkpDNVpROUJmcVBRWVhwbzRtMG0tek4xQTlkQkJPc1EwNUxyUFNRQklTdjVWakhwcnNCVWdGaURGTdIBgAZBVV95cUxQM0ZYWWIySjk4Mzh5bEVUbDExWWhBb1BBejJLVElNUzFkblJqRHN6YUJjZXFpSkxjamxKUmVKNkg5NTlNSTlzZG9TM1hYRjRwSHdIRzZORVhmQklZa3UtQVJNOTJidkFMZU9GSlJNWmtxa3ZOMmRBNnYzU0xueldTN0pOWV9BR0t6eXI0UzBTM2cwcTNhYUNJendueTBmb0lQeW5ITENaYmtwSFNyUklhVjlMcUNsaVgyNkdlWW12ODZwNXB2aVluaUQ1Uk56MjhCX2lmc3lPaXpadkV1ZnBobTZJQVZtcVFnM1J1aVJKQWpzbnJJcG13cHlMOXlNZjRwY2hEc0dUOUZkbEVWeVBlQWZKcmY5VkFKTi12X05NdlBST0dkT2EzejByNlF5bXJfbFAtNTVCZE91dHI5cExZRWJjaFpmUGNzeHVlNV9RbkRWQ2Y4dXFJMGtGWjFYRU80OTZ6MFdORnpPczh2RHNBTmFJY2VvX05OUW15QzJweVU3aTRIeG4xVnl4dWdndDlkNEZjUmxuUU5WNWtIODBOM3ZabjUtbjYwaEowdTd1aklfNWNaM0sxV3N5eDZJLVhJREVndzNnUzRQTEVQWE8wUENFSHNnUmVrcTdyRm1kMG1xVFhuMk1Db3NrVC1pQ1dPQnNoaWZZVXV4NTNFLUY2eXFaWk1LaUxEUGVQd0V0NmNqd3poMHdYazRkOV9OSjJYbGMtekZoY1hBZFR5TndmclAyQ2xNRUhJM3VhclhMNFdHOGRUcTVXSmM3S3dDRTBZU1BWdGxsLThnRzBWSkZPOHFXdDZMaTFuNXNfSzY1ZHotNllVZndvSXVFVDc3ekpuM1NYSjVYbFJLcXp6bXZ1ZTFpY3dnaGE1c3REdTJDRzlNdkRPWU1BZXR5ME1ldEhwWGFPMUZIWVBVUUtnU1JCVncxR3g3b3R5RHJ1alhiVzA0TEJUVmRRQmpCZnc2bHppX3d5V215UWFJYW0tWDROTF9HM3pKNVpvMmh5Zmh5bE4?oc=5",
-            "publishedAt": 1795894547000,
+            "title": "எம்.ஆர். விஜயபாஸ்கரால் அதிமுகவைவிட்டு வெளியே போனவர்தான் செந்தில் பாலாஜி: எடப்பாடி பழனிசாமி - DinaMani",
+            "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPVUNjaXFaYWFlcnRIWWxfQU5uNEZKdG1sanlZdkFjQWI0QmxHNzZDcHlwOGxFU0dWNXlfS00xNDJ0M3pzckt3TWVUNktBY0plWHpDN0FZMlhZeUtkZktOLWhvbko3X25ITlNKMjZNaUFqUks2RVBWVVhUSElaSVJxcnh1ZHc4bkQ4VktCa2l6X2lUbzUzSEZKazFjM2xhbXRwcmRYVTd2Sm9DaVBUa3dzNHRJSmpIQnY3YTNtdkFmcmZXRWJwYmtIVDFn0gHXAUFVX3lxTE9aYy1JUWhWRWt1WjJaTU81T29KSFA5TzlHM2ZQZENKYi1DZFF1alM5ckg2T2Q1Y3BWbHlXRGZPS2FxV3pZYzk0WXNJQmlwRkNZZjNkUjZnSFA0ckF5b2N2NzBNUlNZTWd5VlRPVG9Ccmw3UlRwYTdsZ3V1WVo0ZTNaZGlIc3VUb0VENTNrb0JYOVdSeUZnRDhSQUhFT2MwbkpSZEp1U0F1VURNSXQxVFd6M1VzRzlUdlg1d3kyN0hDNDFvOExDLWJjVGZIeE5EaDJLMHp2WjZF?oc=5",
+            "publishedAt": 1795936662000,
             "publisherUrl": "https://www.dinamani.com",
             "acquiredVia": "google-news-publisher-discovery"
           },
           {
-            "title": "பேராவூரணி பகுதிகளில் நாளை மின்தடை - DinaMani",
-            "link": "https://news.google.com/rss/articles/CBMi7ANBVV95cUxPUXZkdUkyOEF1cTI2S2g0dFplUUFaU3NtOFdNSVB6ajRqdzdVSWxrb3dHUmFOUmRTeHk5aUFkTDVaZUhkNEwzb3pWMHBuM0JBWWd6ODZ1WDJiU1YtWGxRTnJhampGSkZVWDlRZ0s5XzZxaUk2VW1IOTJYQmQxVEk1OTVkWS1lU0RfUFktenI1V3B6VTlpS3FWWWl4ZlBBMkJna1plX0tJMlozVlpsbF8yX2Z3RHhNcTNwUnF5TVZZOEh2TU9URGhZeS1rdk1vVHJ4cERWdEplUDVXTXN6QzZISl9NRHpRZzU0TEhENGV0NjFUa3gwekVJZEIwQTFYYjhrT2ZLbWI2WHN4SzZ0MGhFMWItVGhGQ1RPRnBjaUJjN2o5OGpCWXBGSF9HZzVNTWoxc2VRWnVzbFQwMmpSMEw3TElFb2lfdHdZV2VIZ2ItUFdXN3JJX0x3dUJWeWhtZFI0aktodFBXMEkxek42YURKS2d4MEdWU01MYjJHNDl3MTgwU01BZmg2Q0RsYmROSDVlVnZZdjJyeTN5YUd4WnNvSHJLSXdKaHdvaThZMzRvdTdldHVHNDBCTjZRLVhLU3BNdHBvTnJxZHpOU1plMm9hSUFBeHJxcnpic01YODVnX0dVMFNnUEUtQzROdWzSAfoDQVVfeXFMTUw2RnB3c3FWQlFIN1VsQ2VtUERCRDNLX2liNlRsenQta29HanZhMkl3YWdBeDNBWWFKalFFb0dYSEcwU3Z2Mm15aktxMGl6MWdTSTl2YjJ0bW5yWEhKekY0aklmSUJVM1dIcHFnWmJhR0JmVlY4UEJZWkg5RjVrMGNhRkIzR19iUjZ5RXdSUEUweGZNU3g1eWhNN291SS1BdWMzNzFSRDdDWlJEUUdrRm5UR1ZUZkFhb1p1QVdkNGc0VENsVjBUdncySkZWWUptSWhYZ3ByYklMMW5OMnpSUUR6RTFvQ0NOeWlyN2JEMVF0Z003ejY5U1JZcEdYZG85aTJ6S01CM1NzbXpIV2Jvb1hEUGktVmRGT2RNTC03SUtvQ1JHMExjb3puRTRySzhfdzk3LTRhQ2htbjRFenlVX1JqWml4VVo5TWZIaHByMVNlUDZNbEg4ZFZPTTZOQVRaT3k5S1MzMGJGSnIycU1meWw5NEp3R3N6Qy1kQzFpY3l0cmhrSE10SjNyRlI4ZHdQTlduYkZmanp1aDljaTRZT0hiMUZjZnhfTVBZYWJZVk1GSnp4eURwUnJFZjlXVHB5LWVVY2RFWExqQUJuVF8zSTJDYWlVSnhwb01tSHhDV0RfVkU5RUxoNHc2X1d3ZGxldjdYVm81V0ZHdlE?oc=5",
-            "publishedAt": 1795894000000,
+            "title": "திமுகவின் சரிவுகாலம் துவங்கிவிட்டது! வைகோ விமர்சனம் | MDMK | DMK - DinaMani",
+            "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPXzY5N0lwdy1YeXl1VmZtWUJOOHNNNWE3YXhfSWhuemcwWGgyajM2MWZ2WnNyWFVvSlVNcXJ4QU40cDdFeVdfemFGSTBxUm9pbUpmeUdPeF9BQWZOSDYybThBNUotSDBOWlhXZnZpYUtublByMFRtcFhqYy1hNFVTWGpBVEFsVHB4SVQ5S3dZS3dUWjVnWnVhYkVMa2p5QldCNmNxONIBsgFBVV95cUxOZDcxYmotc2lsdW12ZkpFcFktUnhhWTNMektfWm55RGFVZm5FT05HR3AwX3pyQU52T0JrSVRCLWZ1Zm4zTXdJRk8tR21ON25razM2WmtpZkl4blVQaEZPVXY0T3UzMTdRU1ZqNUx6UVdrX0tSMkdNOVpQcERXcDNfNmQ1MjU0NDVVS3NRbUtCbmRlRHJFOVBqdER2dUJSRUk5TFFJeFh2VG0zRmFQTGkzR2NR?oc=5",
+            "publishedAt": 1795936325000,
             "publisherUrl": "https://www.dinamani.com",
             "acquiredVia": "google-news-publisher-discovery"
           },
           {
-            "title": "அனுமதியின்றி பதாகை: தவெக நிா்வாகிகள் 3 போ் மீது வழக்கு - DinaMani",
-            "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPWF9Zc2R1NTl6aVVQSU5RcEFESGNLcHpQSFJuOXdIRVNLWkdJSnlseXRJQThpdktIZFA3dGR6TE45NUE1VnVaQ1BNcFZSLUVqR29ZLUJhQ29zTzV3Qy0xRjZicjVnb0xxOGpfTnJNalBnZ0lKX3kwb0g5RzFraDZuR3hhSldIUEd1R0dvZHUxUlg4eWFpZzY2MHpxSmRGTmN2TEVVUzB6OTFyNzFreHJ4QVU0b2xTRzg5dDFXZTUxVWc3TkhWRGo4WWFtUmRuTXh1UFpZ0gHgAUFVX3lxTE5YVDI4bGVwUGZ2N1g0RERRX2VDREk1OFo3YTZYNTlDQTlGTmtjX3FlNjZuVmNJM2EyR2dicENBSTltVURDSEo1alhQM0xfMXhNYTVpMlZiR1d4SjduVE9xYi03bHplbWllMFNxbU5YR2F1Q3Vra2hTVkI0WmZBX3h4VkdKdjFSd01NTlJKZ0FRV1kwd2swOTZid19CUEF4Q2ZwRmJWZFI3LW9UdlVXVVV5RGY3V3daZDNNRExyZDhueW12UVMzblMwNko4ZkVVcmFrM2dleUNhWXdfcmxuR1RX?oc=5",
-            "publishedAt": 1795892432000,
+            "title": "உச்சிப்பிள்ளையார் கோயில் அருகே தீபமேற்ற பொதுமக்களுக்கு அனுமதி! | Madurai - DinaMani",
+            "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPLTZOMTBxc3l4ZmVwQmhabmNrc3VWQUh0dnNjOEhZN2pyN2dXWFdzZ0tuc1A4T3hMY2VseUd6Nm5PNUhKUkQ0Zk9fcGhTLVVMcldEUDV6MEpoVk1XMTl1YXR1RGtzM25aalRzYkkwVmY0aDFya1JRWU9NQ0ZyMlNYSDdFT2lCMUtQY0FJeWphRWlzLVlEdHpIQUdJX3BRQkhlVjl0YlFZVlNrWWNYMFg1WTRscmJ1MVo2bklHRGNn?oc=5",
+            "publishedAt": 1795935521000,
             "publisherUrl": "https://www.dinamani.com",
             "acquiredVia": "google-news-publisher-discovery"
           },
           {
-            "title": "தொழிலாளி விஷமருந்தி தற்கொலை - DinaMani",
-            "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNTTZMaC1NODBJQU14NmRoZmdSdnAyXzlNbTByVllITEhMTWV4YlRRT05SeDBnaXlXaVhiczZGbEdsS1l3d0dOU0NocG9WNVk4MEJ2OUlTbmF6OE5tSVBqRU43Y1gzY1VlRFlFb2Y4R1NDVG5HSFpCY19tNE0wS3M4TEZkZlJNU1JzYWZkcDBDU2hFWnZjeTVTcTRnSFhsRnd0d196S1N1ZGZPcXQ0cWdEdWtTblMwaGtHaDN5YUZ4NnVWR1XSAdABQVVfeXFMT3VKSjBHZFpwM2F2WXdIS3JvZmkzZGNHdVAzQl9lZkNtdHhnOXhYbG51cGJ2RE9YakEwOU9HeVFwRE5YdmRVY1hmZjdOSXlKNnNaU0syUHVpWnRCd2llTzA0eHk2RWhIOVZwdmNXbTBEek9GckdYUEx1cnp1VFM5QnNXaEp5SEVpUEw1RlBraVFiVnVvdTFBUlg5ZUprTXNydjlCSG9YU1BUSXJLRjIyVGRxR0p1eWFPT1BoTkYxUXh2SHVabHJCNWpQd19yQmhDWg?oc=5",
-            "publishedAt": 1795892376000,
+            "title": "ராமாயணா அனிமேஷன் திரைப்படத்தை இயக்கும் அனில் ரவிபுடி! - DinaMani",
+            "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxONlBnN3RZU1RIZU1oT3IwOHdzbVExQ1hmWGZVSnVwTGpMSExyeElpVXdZRko2eV90WGZGZUFiSVRETFJMUl9ya2hEMHBCem00UTNYVVNoQmEyTHlyTjh6UnFQTU1OdlJ3eUxnUlh4SE5pWjg2STFvTEFPTWtFTHZnSm9iSmMtRERReFhiZ3ZVODU4RHZwZWc0UGhMa3fSAaoBQVVfeXFMT0NVX1dKd0lwbGpOelpwQ1dDYmRmNVZXRXNPQ0tPMmFjOWFqbnpna19JTDVaSFVnNFhhaXpYcU5aNDQyUWpNcDlDblBKeDdDMEc3WGJfYnNuR3RLY2dRajNaU1JKeGQ4b0ZZOEtkdjZiSVk2bzJhVG1YVUY5WDdQVXBfakdFOFVNRVVqTUFnREhpaHVwUFBFVnRLbE16XzRMc1lYWmJERjBkMFE?oc=5",
+            "publishedAt": 1795934906000,
             "publisherUrl": "https://www.dinamani.com",
             "acquiredVia": "google-news-publisher-discovery"
           },
           {
-            "title": "குட்கா விற்ற தாய், மகள் கைது - DinaMani",
-            "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPb2tTYzFNQVRBMzRSaXo2S1JCZW5XTWlUdEl0bE9UN0dpTnd5Z0EwWm1seVlUZlpQTDFnMEZpOUh4ZTRxZUo0dV9qLWY2VmtnY0c4NjhUcjhlOXFJdmpiazF6LXJXanRiejV2OUw0R0ZoaEJLN2ZaaG9GLWZORUVkVHdvakdOajVrR1VyandFcHpEZ0FERnB4Q1NnR21OVmJQb2lLb2FsTzZubm1lTVZINF9TRQ?oc=5",
-            "publishedAt": 1795892376000,
+            "title": "2-ஆவது டெஸ்ட்: 243 ரன்கள் முன்னிலையில் நியூசிலாந்து! - DinaMani",
+            "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOWWNjRFc5cGxtd09QS2ZDVFZYcHQ5eDAteWktUnhXNlFCYS03azJOWnp3alR1S3RscXFOcTVrQXYyVi1GUDVaRW9xczZpY1laUFZvTTZSUG1qV2VEbmRMVzJFLUs3Z0lZdFM2SjNOQ1VFQ0lPLXF0Ql9FcjFQeE9YM3ZZTmpNMm9NWXpXcEZYeUhacDJnUWYtbtIBpgFBVV95cUxPUFdwZjRIVkxvc1FwSW1ITzdDLVRRNlJCbGJNcXppTUhFR1dkdW5mblhFMjFEOFFDeXBkRjRSakhkUVNubUFXX0ViQmtrc3R4a29fR2RxWkhDOUFCRzZqQ2ppdDduWWVFRHVFOTRZb05PV2Rib3pHaG55aVI2a1Z1TUsybU9pQVYzcm05V0ZBR1Fud19UbW9McFc1SERUalFYN2lQR19R?oc=5",
+            "publishedAt": 1795934884000,
             "publisherUrl": "https://www.dinamani.com",
             "acquiredVia": "google-news-publisher-discovery"
           },
           {
-            "title": "ஜலகண்டேஸ்வரா் கோயிலில்\nதீபமேற்றி பாஜகவினா் வழிபாடு - DinaMani",
-            "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPM0VQa1FuZ1ZWd0JYWGUtdUVTYkx5ZVhfbDJERF9VVGpzQi1JcUQwYmpQNjY5T0FHX0t1QTVTeGhGZW1rSjQ4WVNfVVBpbzRmV0ZyaXpDOFg4aXROTmNMUUtOODBMbTFidGdYQV96dnBHeEVZZ1lUVGNMRVo0T0NTazBQZ2tDZGlrd1dUN05JWHFfdHJkcUU0NHFrTmtaMllUeDNLd19tNGJGV0JTTjl0NmVVbzh2Ty1DRkdza2NmZENtZjI3VnB3QmJfbENNYVJYUmgyM9IB4gFBVV95cUxPR1N1VnNYQ0trYzBqUXl0cGJIRXIzRmt4QlM1RDJpUG4xdDlpQWxOZ3pwWTBMaEhjMjE5Q3BiM2tKMDBuRk44UFIyck1XYXUtNk9RQl9KOXl4V2RfMDY3Uk5rMDlxZ3R6MW5ONVpXdmEwNWVzZmJxYndRZUd0WklhLUIyOElnTmwzUlQ0c0VTeHBKQ284LURiai1WcHVyT1FhalZCcUJnMjlzcWtDYVhTOGZ4VURfeW5SZnpHUnN1NTRPd1VhLUF1Rkp1WkdSamZzYXBYR19QdnplYUFBUUNGVXdR?oc=5",
-            "publishedAt": 1795892364000,
+            "title": "சூர்யாவின் சீன்! ஓடிடி வெளியீட்டுத் தேதி அறிவிப்பு! - DinaMani",
+            "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOQmRyeXNsLVMwTEdUbG1fLUpTaElyQ3Q0ZjBNWWxrRTBubk1sSWtVN0JTZnRPdU85U2lpMjd4U0ZXNlY4SVlBQk54UV9GV3hZV01URXRiN1htX1NMZjlhbDZjbVktUDBMREZROE1BV3pkVHhGNXl5Z2xNamVBam5jR1pQODZicmZJUGJoYXhkTm5Qc25hVUQ1ejB30gGnAUFVX3lxTFBVTDlHUldDenJiR0M3enRxSnQtaWczcTdWbGNyUVBlR3RORzdWUmN6TTJYMUg3M1ZST25pd1d0Q0NKT0h3cG9RTHloNUhmTjRqNzlwYzJ0MF9hRVk1WTNjNVhWRW45YVhOSVJib2M4N1FGRnRNWnFnZXBUUmdKNzM5WmRrR29tM3pPVDhyTFJMU2ZJczlNZ2FBSzdnblVHX1FsRHlCekc4?oc=5",
+            "publishedAt": 1795931765000,
             "publisherUrl": "https://www.dinamani.com",
             "acquiredVia": "google-news-publisher-discovery"
           },
           {
-            "title": "வாக்காளா் பட்டியல் திருத்த சிறப்பு முகாம்: பொதுமக்களுக்கு விழிப்புணா்வு! - DinaMani",
-            "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOSWREZzRycUh5NTlVYzFxUU9aaFhla0hnU0JjMzFBOTAtSWx6cjJfbVBOWXpzaDA0ZndYMVhwY21xbm5KdFI1cXV4b1hoZFhEQnBSMzNhdWJrT1hsVTNWOTdCVG9MNThONE01aXRIcXppOFNwWl80OWJ2bWFzLUJqZVVmdllWTDZEb1JVR2NxY1gtZW1Hbk5oY0ozQkpNbkVPbk9fSENVb0JBdjVNV3JVWDlTdHJRTHoxMEZrUlBpVnVfV2RjWGlsWnNxUXdDMWxILWJ1NFUtU2RwMWFRdkFFMkowN19tMG42WVZrQnRR0gH7AUFVX3lxTE1GMlJ3bGdGdUxiaTN6a2tEWm5wYnotN3hZQWQ2Vloyd3Q1dG5jLVl0TFYzNTVhNFpVTm9nNEpYNmtqMXpKb3hhRVU0WmpWWDBVSHI2YVRRRTJjT0tmZFFsWUN1bDdkdWV4OVh3emhTRzhuQkRKd1RDRXBnS3E3aVlOM1RtUmpJZ2FxeHJnNkxMMnNMazdIaGhZeEEyOUZxalU4YkJ0YklNeUh3YUZTX21LSUtxcXNoUjRGVWFvbzMwUy1fN1BoRy1HUkx2QlltQWp0YWxTQlQ0ZjdROUdhQXJMVTlZa25lWjFfU2RRZ1ZDczBpT2tad25FWHdZ?oc=5",
-            "publishedAt": 1795892180000,
+            "title": "ராகுல் காந்தியும் சென்னை வருகிறார்: அமைச்சர் விஸ்வநாதன்! - DinaMani",
+            "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOWklmR3g0RUhuUnRqb05xRXJsTHBQcXRyTlBic3ZPbTAyV3JQUFRIU2hoalBlZnd3dWExWUlWQ3pHbGdqQ1FOSWFtTTBaQmJzdzg4NE9Rd2xpU082MEdqRllnLWtWYi1KU1RpS3JSYmZvUm1uUVJ6bWRpd2lrbFgtVzhHbV9CM0ZKUGIwdlhDUFk4c0g5R2ZaMFZGSExWcFpiSE1oTk9RdnVwZ9IBtwFBVV95cUxOZUxmTkJZN1hKQ3l1blMydzdrX21OMFZOSE5CRXRRQmhFRVVMTHVhTDRzamZDMXBkRG4xOFZDQ1lQMVpDbVdlR2pISWc4UVE3SjdQOHFvOHdCaVFVRjBCYmJkeWJCQkVCM3oyYW1yc1NFY1pYdUpyc2V3ZXpDdWJpMFFsVkRuR2R5Z0F5VFpPTE85bjRWMUZCb0UxaERFQlgxZTctVW5nQnhGMXdBLXpqNmFaSDAxUDA?oc=5",
+            "publishedAt": 1795929842000,
             "publisherUrl": "https://www.dinamani.com",
             "acquiredVia": "google-news-publisher-discovery"
           },
           {
-            "title": "தேங்காய் அடை - DinaMani",
-            "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPbmJZaEpIZXo1SDJ3dDZsd0JnakVPcTFUUFZjc2NtWDlYU19xbEtXeGpkUEs3dFJwZUpTVmNZSGphTlV4UXI1MHNkQ0dsVzB5cFZzX3hMV2ZxQmEzNVhRRkMyX1VSVHcyVlhjV25YR1pJU09YOGtVMmJnR3p3dmZQREJLaVRISzjSAZQBQVVfeXFMT3JScVBGeXR2alpPZC1ha01VdFVla3dfN0ZybmZBZnZORzYxODEtMFJYVlZrdHo3UDlRTENUUlJ1RUItajBhX2hGeEVIMVV1OEZfY2xRR1FpV0NUcUxpcnV5eXpVOVI1TzFqTFpVZGlLN2M0eVBaUzVOV0NWQTNjckw3TmVFYkRRYmFCNmpNRnRTRUtEXw?oc=5",
-            "publishedAt": 1795892079000,
+            "title": "தொகுதி மறுவரையறை: மு.க. ஸ்டாலினை சந்திக்கும் மமதா பானர்ஜி! - DinaMani",
+            "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNdjliZzJOeWdLTmNtSGdPMmpKVkVFMEctbUV2MnE4VG1DWVJsb0c4VnNCVVRhNGRkbVVFT0tlZE1wOVUxWVFEbVNDTTRMWGZ6dlZadVdHUFlaZ2dMd3lsTUQzOWpib2JVNzN1NzF4WFRTUzlYUjZEMlFsdENxdFFTcW44ckpBbTFVWXZQcWRHak81SXVjSXVSWHBFakJkdlpveGlpetIBsgFBVV95cUxOcUtPaW9ENEVyeG5zRFFycHlETWVjMlpYdmRnb2hwamFNRklvTlZEVFBRbEVrbkhVZGcxY0hmbGRuaFo5WU04YXE2VU1DOU1lcDVXVDJoVEpEVDFlelpkVnhPWWktWk1leE14TUJtVTUzUE9uUmRsZ1plV3hwLWRMYmxweUxDRF9Mak1DbmJhdGpVcmE0WjZ6T0RkeXhCVEVqTmlfUG1vZjB0am9YMndsU3h3?oc=5",
+            "publishedAt": 1795929588000,
             "publisherUrl": "https://www.dinamani.com",
             "acquiredVia": "google-news-publisher-discovery"
           },
           {
-            "title": "மருத்துவத் துறையில் காா்ப்பரேட் ஆதிக்கத்திற்குத் தடுப்பு வேலி அவசியம்: பேராசிரியா் டி. சுந்தரராமன் - DinaMani",
-            "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPR2VYUzc3b3NFanN2ZGVHZTlGOWlXN2c3NW9Ib2lqYVJOUGVBZVgtOGxQUHZwNnV0aEZXSnFEY1doOVZyMHdkOVJPMklSTi1OZEF5YXRCaUNmdktRQ0JmT1IwRzFrQlN1a290S0dEaENCUmVCaDBReFRyS1lJcWtFd3I1bXNMdmlkMHlGOVRzQlk1dWE4UkRKZ3h2d2gzcW10Uk8zSWZCazZXcFdDajBPdk9Oc0pENkZwT3o2NnJGTUViREpGak5KZkRBak5sYUs5eXFpUXpWQzQ0M1JMQ3l4c3N2dHlPTGNQdE5FeFVoUl9GcG9RSVF3X21R?oc=5",
-            "publishedAt": 1795891786000,
+            "title": "தொகுதி மறுவரையறை மசோதா: மு. க. ஸ்டாலினை சந்திக்கும் சோனியா, கார்கே? - DinaMani",
+            "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOWE8zcmk5dXZvS1pMY3pIX1I1c0FEZXFqTnZxa0V6ZzF1MmROZzdGTXN1U2dKazN3NXJHZUswNlE2VkNaLV8zQVIwemx3VEx6aDZwS0wyMDdNRHJQbzB6ZkJoRVVrTUNialZfZmkxRkFaWVo0T3FKYkw3VXg4NEdiUmlLREZEdHhOSXNsUzBWb29veU1xR2pyakN1RllQcTZDNVHSAa8BQVVfeXFMTTNrOGVzWFdBTm5NaU5NcHZzdnh1b2Z3UnV6cTZSR2h4VC1iZGNnWVBrVXllOUI5MG91NUIwTEFJYU1hVkE5dy16c19VY3laLTZSLWNkTkRsUUFIYTNJQ3puMEMtOG1HOTlXYmtHMWM0VGhuSDJMeTdrRGJZVGp4RERhS1AzTTJZaGNUemVHR01DcU8zYjEtSjNwQVVKcWxJdUhIVENSSW5NUmczYzh4bw?oc=5",
+            "publishedAt": 1795928118000,
             "publisherUrl": "https://www.dinamani.com",
             "acquiredVia": "google-news-publisher-discovery"
           }
@@ -334,72 +383,72 @@
         "page": "Latest News",
         "articles": [
           {
-            "title": "ஸ்பெயினில் இன்று பொதுத்தேர்தல் ஆட்சியைத் தக்கவைப்பாரா பிரதமர் சான்செஸ்? - Daily Thanthi",
-            "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNQndDUUNZU0pSSFVYUlZQMXcyck90VmFtT1RaSnpidVNZc3JrSTBQbkxtQXkzajU3bTZfeTd6Z0dkdXE3TEk2eUYxbV9FNFVQTzRFNVZEWmRCTDlJb1ZFVGs0TWE5dUR6cXMtcWdueFVtUjVLbG1nRTV5d29QbEJ1cG5ucVlJT1IzV3NxcHRGZHRZTUNVX3JrLUpEbUR4aHdIaVNDSjd3cnY0dWNab2k5ZjA1aGPSAcIBQVVfeXFMTmFMWWRLb3B4ZFYtWk1Tek05LWRvek1YNmVqWG9WM3R1aHZIeHE5aC10WnJMZUUxUFVVc29ZUmM2YXkxbUs4U25kWmZIUUdnMWstblh2aXRUSk5TbllkUnNRVExpUmtsZ0xPMkhyYnJ0RUNyWXlwLVF3SXp6bldwbHJqcWVwbEZ4OTAxWkQ2bmRvc1MzTzh0Z2oxTkVaRWZlcDRxLURyMWt3bWhMczFaZXFTbWVQZEh2emdRZG84S0pYOXc?oc=5",
-            "publishedAt": 1795895971000,
+            "title": "சோனியா, ராகுல் வருகை: திமுக தலைவர் மு.க.ஸ்டாலின் அவசர ஆலோசனை - Daily Thanthi",
+            "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNMFUzSFk2RFFqMWFwWHA5VDktVjVkRkhCZ3FlZHVZVXl5ZkdTeDJMTjhuUEd1bzdWYzMxenE2MnlxSXdmX2xRamJub2FCLUpsZXRrd0c0YmlpdjhqVkpBNVJZZ3hoX1Jva19XbXVRSktYNjlFU21JUUZQQUJSd21DSGt0bW5uNUdyVlRjMjBaQXU4emltQXE0bXdOUjYxd1o1QjZqRlB0MEhWWjhyNklmX25xSjBZUEpp0gHGAUFVX3lxTE5pY1laTTF1WmRiN2JGYnlVc0RHR3FENGJ1aC02SThfaGVaWDZXSmhIci1pNm1OT0cwd0J1eUpPd1FhT2J5cGZnWkhWb1pNOGdSM1pHM3RNM1puYm9DaGUzMnp3Nk5oVEpRdks0cERLaUxxVFFIckhyVkRDQTdxWWE0clAwaWx1TXNqZEdmQjJHZzFYZkhQQnZTOXZLN0dHYU1Wd2taWEcyNVFnMkJTNHhqVnFkZTMwUGZvdk1adVYtbmtXSmZRUQ?oc=5",
+            "publishedAt": 1795936428000,
             "publisherUrl": "https://www.dailythanthi.com",
             "acquiredVia": "google-news-publisher-discovery"
           },
           {
-            "title": "இணையதளங்களில் வீடியோ வைரல்: வலைதள டிரெண்டிங்கில் முதலிடம் பிடித்த திருப்பரங்குன்றம் தீபம் - Daily Thanthi",
-            "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNT0lGc1h3SjVad21UbFVaZU50dkExWm9VZ2VEUnFVcVJ3Y0RLNEVDa2IyMWp1dWlROXoxekVlZ1NaQUpqQ1Q4VnJveHB3YVVqZ0cxOUg4RXpvaW40cXRSRW1pX3NZdnNJV25FRU9WT0tBcUx6enZnYmFkVHVralJTQi1NVVlhV3NkaVcxTHA1N1p2UXJKUTJUWkFxSnIyNk5FWjJuS252d3ZDc1RQTFliYUtiQTNZdkh0TFlyam5iVWNCTnlzdW5oSFlRaljSAdoBQVVfeXFMUHRPQmRHV0g3bFFocG90YnhNdFhwalNva2t5blZJbE9SNUJLdk1pT2RVOFl0OFdiUEhVVkl4Y2hWX19LTFFPN1FKeXUzTzlHODhjUUZ2SHRzQnF3LXBjNkh2LTZka3VBc0hra045VDBXTlVkUmhVbTQxWFYxQkE0WDBCYkJRU3ljZi1NSjM4dnlYaDFBRWQ0SkdZNzZYbzVjQnRNWHFVeHZxR3NyMHJJbWs2U3ZqN3NySHpaSDhTZk9TajktOGdzSnI4U1RVNGxMdzVtMW5iWVpzRWc?oc=5",
-            "publishedAt": 1795892477000,
+            "title": "இன்று மிக முக்கியமான நாள்... பொறுத்திருந்து பார்ப்போம்; மாணிக்கம் தாகூர் - Daily Thanthi",
+            "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPdlJ2QzkybFIyWTlZelZIU1RNRnhXXzdwNlNwaUlZZk1YakVqOWFCQzhCNnd2WlFUQkRGS3oxVHpyc1dfd0Q4R1Zsal96b1oyODVWS28tZF8tYnBkX181clZRZ1BubkpYOU14VElQVHY5MkpPTXNYVUtxU2dHZlI1ZDZFRThQSWlUalV1c0FpUC1UU2hONnVpcnRPZTFMZzQ2a2VlRTlHQUZ0Y03SAbgBQVVfeXFMTUNKRDR6UFlfT21welktc3pYRjNJa3ZHLWRNdHdDc0J1TF9fQTYzZkJXOVVEQUdvZTlRVV9oZmFmYlduVkpwMTI0NTFQNlRIVjdHSzhSV1hWTnU3ME9Oam5qZTlxZUVVNi1neTM1WnJlYVI4bkdMN2RWblJRTjloelpGRVF3VXYyWTNVUVd0R0ZGakpYQXFfZ3ViaGpoU0s5QVRBWUpZdFhRX1NENXRGbXRvak0xdGpQQw?oc=5",
+            "publishedAt": 1795933975000,
             "publisherUrl": "https://www.dailythanthi.com",
             "acquiredVia": "google-news-publisher-discovery"
           },
           {
-            "title": "மத்திய மந்திரி ஆகிறாரா சுப்ரியா சுலே? - Daily Thanthi",
-            "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQWGZOWk1pSm8xYk9XWllqNVdLaDBtUzBmal9uSHdoX3hCLVhNcS1KbWV3Y3A3WmdHUndGVE9GbFZPcG1HRW9SU0NWcXo1ek1yMkp2RFFMOUJEXzJTeEtMVXJpSkpjUmQ5ajgxeFJlLVNuYzMtREFVN1c2NkxvSGlPaUNReFB2djJG0gGWAUFVX3lxTFBrSUJOT0tvMUxSUjBpUFBjZ24yYzBXX09YZ0lzQmlmbVBtSllHaGo5V3o1UkRJRWF1Rk12dmtOMm0wT0I1M2tIWHVPa3JGbUppTll1VlpsMEl2MGpmZWxvZ2hSVnJaOU8yaVd6TFJnTlRFR1NUSUJkWWE0UV9oeWM5clptU1RUNjFaNjRnWHBuWmpiU19RZw?oc=5",
-            "publishedAt": 1795891228000,
+            "title": "குமரக்கோட்டம் முருகன் கோவில் கும்பாபிஷேகம்- ஏராளமான பக்தர்கள் தரிசனம் - Daily Thanthi",
+            "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQNUdPb05ETDhpeTRTb0dzNTVqdFdWM3hTaDZ5NlZxTTRUa1BpUWFON1NuMmdSZHRXWFNpaTZQaWNqcHozeWljaWJRbkRxUUJOVXB6cTlZblo3UUJfNzI2TTZJWVdsb1I0bGFKbkhPVDN3M2NPLWhTWUZha25oY29BaXVkSHRjdk1nRnFj0gGYAUFVX3lxTE5aU0xuNGpxbHBabHJDeHBKdml6aWxUVkpwaDVoYzhtbDhFVzEtNWJXWF9OTGxEaWJ1Zy01aWNOXzBDWmoyR0lOVlI5MmpxOEQzdGNyVVlWQkRjTG5rVEY2REdOelFWcHBhcmZ3djV4S2NiNEhSclJKM3pLVEg4a1RpcnVDVS1aaWsycG9ydmMxRkJUTnFRamhn?oc=5",
+            "publishedAt": 1795933817000,
             "publisherUrl": "https://www.dailythanthi.com",
             "acquiredVia": "google-news-publisher-discovery"
           },
           {
-            "title": "நெல்லையில் 3 கிலோ கஞ்சா பறிமுதல்: 3 பேர் கைது - Daily Thanthi",
-            "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQYWFQbkJ2aTJHWFdmcDRHa21XWlNLRUpZbkkyWTc4d0dHTzU3WWR0c0FmNmFzS3lyUzg3V19SVzBJYmtyX1BmT010dDhReDIzalViNENya2ZmS2Z5T1RCclNuRFRLek1Jc0g0X2ZDMlVpMGNwUTJTVlJOZmV1bWdtSGxkSFZVZzIyVjgyUTU1OEw5YnpCbjlQc0NHTVJVUnV5LVHSAa8BQVVfeXFMTkNUOGotNEdFcGhCYVlXNG1QVkFPWUpVbDJCQmRVMGx5bnhGZ1VMWG1jdmFFU21HNzN1Y1RtRWlrWDc0eFQ2VVVIUDVrNTcyVkUwTGhDMzYtT09uMmd4VEJQY2lzdS1fNmc5WUNYaUsxNDF3V0RwcTFMRlFYcUpXZUlKU1lXRk1WTllWbk5yLXJCSGczZkw5V3JINXVhMkhOcUlMOWtjakRyV2VhZUx2cw?oc=5",
-            "publishedAt": 1795890770000,
+            "title": "டெல்லியில் மல்லிகார்ஜுன கார்கேவுடன் கனிமொழி சந்திப்பு - Daily Thanthi",
+            "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOMURKWjFqY0xSd2hidXA2M0d2UFUwMVdZYkpGSGhjcUhESUhqX2lBZldtUUVsSGRya2psQ3RSSDRkd0YyQWs1d2gxeXBGZWtGUHV1YkpibTBhV3lPVXRWbkVLQVZIV0R0VVltc3BkOXVhbE9SMDg2Y0JBblZtV3JfNktuak14V0ZpSE5R0gGYAUFVX3lxTE1YQ2dTaU5NcHBlQWFKbXFXSVJaQ3Uxd2Y2M3lMNE5LeDZHSDgweVg0LW9DR3VENEgtS2lhelQ2cDlkeS1ET29oYWxaX2dNRFJ6MENRa2dCMUpucjJoTlFWODFnRVZDSGxPYkozTjZ6UTdORXBKV09EYW5uMUdSZmVIcVNpYy1PcmU2bmVUVzZOVFdyLVVLWHdu?oc=5",
+            "publishedAt": 1795933713000,
             "publisherUrl": "https://www.dailythanthi.com",
             "acquiredVia": "google-news-publisher-discovery"
           },
           {
-            "title": "காதலனை திருமணம் செய்ய பிடிவாதம்: தூங்கிக்கொண்டிருந்த மகளை கொன்று உடலை எரித்த தந்தை கைது - Daily Thanthi",
-            "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQQ2k3NmZCQktXTVRfQTRQazUxTU5zR3dNSDV5UFpkWVpxZFdmMWd6dE1TSDhsR3FaUy1OckszTmJQb0hySWhxRVVDR2RlcWVsUTB4NFF2V2U5anZkYk9naGFyaVJPSDE1MmdkTmdIeWVZYjR6NTJTQXBFeTdaakRRRERyRXlTWVY4R090ZV8wS3U0ZlpOVFh4WlVxWUZsUGp6cUhuMVNuYl95Qk1sWVRMY1hKd21OdHB0MExFWlFNaTFIZzVXNS1yTGc3VDRBenPSAdwBQVVfeXFMT0J2djJnamE3TkRSNldLREdqVUJLV2F3ZlM1eE9wc3BDNmFWNWtmaFdHQ2M2WDU0UllvSndFUGg3RkRCbXN1U1NiRUN4ZE84WkZxQzQ2MzYwRkR4WnI5ajd6SjY2MkhrY1lZZnh2V3YyTXVFczVGaWstTVlyT2RaR1ZsX3pwdUh0Y3MtVlNPb1FTMWkwbTM0eUVINlYzV3lRemIxa0MyMXV1TUNSbThhX1B4X1FYTm83QUZTaEN5SHRHd0VrdWEwTU5ZLWF3d3FfUDRzclZnQjZlc2FGQg?oc=5",
-            "publishedAt": 1795888619000,
+            "title": "சிராஜை அணியில் சேர்க்காதது வருத்தமளிக்கிறது - கபில் தேவ் - Daily Thanthi",
+            "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQalgycTdNTkFIMGtpOGtrbVVDbHRIemZrbmJCWWJlTFQwUGVSZDlNYmw1Nk5lUEk3RW9EWktZd19zTmtkSkpjem0yaUhKYkFTWTVyQi1feHN4dXZBVFlYbTJfWksxWUljazZpQXVPSWVDUmhvVFZHaVc2NkJXby1FaUlvVldqbW_SAZQBQVVfeXFMUFJnTUQtYkpxTGEyWXNQMnBKeDg0QlJ6MTdJOXBMM2JXNS0wRXNHZnNBdTd1UXloNl90RWI4X0V1VlBpcFRJMGR5R1A2R2pHYmtwamdfbm5HRWtWN2NVVXRpUVhvSUlkRklGR3huZFZvZEJ4dDBCTHFiVTNRcy02SVRoNDE0WWVvYUktNHpCVlNRTm91aA?oc=5",
+            "publishedAt": 1795933258000,
             "publisherUrl": "https://www.dailythanthi.com",
             "acquiredVia": "google-news-publisher-discovery"
           },
           {
-            "title": "ராஜஸ்தான் உள்ளாட்சித் தேர்தலில் ஒரே பதவிக்கு 3 கட்சிகள் சார்பில் வேட்பு மனு தாக்கல் செய்த பெண் - Daily Thanthi",
-            "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNaWluTWxXcWlRZDEtQnpfZktfQmpMOUdZdHVrRG9xSGVmMlhyb1RTNnVKaVVQVlBoQmpUcTFySEdySGJPMWw0QW5ub3NFeXhPU052QlVqNXc0ZllLWXVpM3Q3VzVXUUl1ZXJpdlZIaU9rcGVfbE9VVVllVW5iQkV3LWJkdVJHaFhBcWJDRThfTlRfaFNQTXJWYTZHNDBnTTZfekFoUVRqWERTQdIBtwFBVV95cUxPazJxUXBiN3BqSFpDSFY2aGhSUzdBMU02MnRTOXM2cHN6MGp1bXRXZEJnUExwb015MDVrMFlpTHIxS0NubzNtT0NlYWkzRDlEWnBGY0VoSVlEX1l1ZjN6Y05hRXYxaWFnRTU0ZjA2NDY0M1BnYVdzZy0yR0piazJlYUlSUFE1V0daNkhRVm1XdEltX3NkOFZ4S2ZjX1h2U3dfdFhDbHNtVnF6cWh2c0Y4S1JsWUtzQjA?oc=5",
-            "publishedAt": 1795888543000,
+            "title": "நாம் விட்டுச் சென்றது பாலைவனம் அல்ல; சோலைவனம் - திமுகவுக்கு ஆதரவாக செல்வப்பெருந்தகை பதிவு - Daily Thanthi",
+            "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQVmpGaEV1UXdxdzFvVEtzY0xzcEdsWDVkNEZHb2dES1NGV2JLMERONE1sTUJQa3U0Q2hYMkVKRFRob2w0Vl93Q0lKTktOc0VwcUV0LTlHLU9KRm94WGdBbllEYm9BNFIxZGtsNVp1anRWU210SkF6Mk1kYWt2REhHeXNwWlpGdjk0Y3kzVXRtNDRGYlRhNXJlMVFuOG5IdlZaWjc1c1cwQjc4S1FiX3ZFNmxCeHRYTFFaeE9YczFJenFSTWRkdkxQcGZKSEZpUWNoT2tuMk9VUdIB5AFBVV95cUxPSDdaajV0bjBoRDBUY0E2RTNfSGk3VjZyUEFkYzNiSDVaSkdjMDR4VWk1SGtoNHk1V2tibXMzcWZlc3hFMS1Ec0pxYUoxdXZtUkd4N1c5Q25laE5rQk1yaVBzZUdjRjdQSlZKWUItSWl4NkJZZ05GbzhqRW53SF8wNE1hcUxpQUMyQlFuX2xjNnF1WGxoS1VCNmxUUWRhcUdXOW9rWHdvRzRJbndiVDI1VkY2Mm5QYWZBYnZSclRtc1JsUGZJekJKWUp4dnpmYnB3emwyMnV1d3Atd1hYVGkwN2VNdm4?oc=5",
+            "publishedAt": 1795933054000,
             "publisherUrl": "https://www.dailythanthi.com",
             "acquiredVia": "google-news-publisher-discovery"
           },
           {
-            "title": "சென்னையில் மேலும் 3 நாட்களுக்கு வாக்காளர் சேர்க்கை சிறப்பு முகாம் - Daily Thanthi",
-            "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOVkJ1akxoRXdXRzRtd2ZHd2ZTdUNyUTF6Y0pLbW5FRndJanpqM0xSVkJ5c096aXZ4T2NxSGdlT1lvczlNNVZkZFhKZzR5LVBGVkR4Tm9yWHRpUGRFdS1JeHVvakNyakdFUW9KZEpzbjRMaVk4Zm5aeC1vN0g0Vzk5VE5XTnhtYjNUQzBGWHJoS3M0TjlJdDVJd010TGpMcnRP0gGuAUFVX3lxTE9yaDN0TEJ5TVdmOHFxY0tpRXpmNDJUWUUwa3hZcXBiMVNNVnRtTUJDVFREaUxlejNHOHYzcVpqLUtjckZ4U3A0SExrbE5nd1VKcVRyVGdjRUJZZFlVWk5DRS1vTHkxaThwb3RWZHdjdERfSzU5dXEzV2t1WWZfdnVOSUk2Qlo0SWQydk51YzByNFBSTVhoWjFKZzRTa3ZiTmd2SE9mNE1pbDlwdmg0dw?oc=5",
-            "publishedAt": 1795886127000,
+            "title": "2-வது டெஸ்ட்: இந்தியாவை விட 243 ரன்கள் முன்னிலை பெற்ற நியூசிலாந்து - Daily Thanthi",
+            "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOSTZvMmZfV1RBOUQwTUdHSVdEbk94TnFNQlVPckhQQ0otRFNaUjFQcXJUM1NRRTh3c281aTRpcno3RnlkTmlLMFp1VkZtSnEzcW9WX1RLTHhvOWZRVDFRcDFTWEtiWWFIZ01fR0xVeVlzR0twVDg5Q2lMYjJ4elVzY1pISndpZ9IBkwFBVV95cUxOXy1HUE84a0stT2hNQlMxU3h5Vjh4akRDZnZFQ1o4ZEwydy1WSUY1NU44R19KTzUtMW9DeTBySVVrVFFsNGhOVUxIY1NQZGxibFdsOVptVWIybXlNbXR0RFNWdG9PVm1JUy1XX2M0cHRBbTYyMDFoajVSLUxpRElBbnZXQmRzM29IMTNYQlk3SDN4Vm8?oc=5",
+            "publishedAt": 1795932110000,
             "publisherUrl": "https://www.dailythanthi.com",
             "acquiredVia": "google-news-publisher-discovery"
           },
           {
-            "title": "உணவு வாங்க வந்த சிறுவனிடம் பாலியல் சீண்டல் - ஓட்டல் உரிமையாளர் கைது - Daily Thanthi",
-            "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNS05lQ3J0dUZfb2ZsQlczOTVkOWI0dEotTzloamV5dGRqeGpOUlVJQTRmMGRXS2RjM0RVZEtoS2x0QVJfMmxKT183MzFUZ0lhdDlndzRTa3JIbm51UTg5QmFkdjhoTEE4V21DTkdVZmQxNlpmU2ROUFlReFNKLWFISk1nRWZMVDNnOGgyc0QtbjJFTHJqelVSazYyRFlxanc3cUJibNIBpAFBVV95cUxNS05lQ3J0dUZfb2ZsQlczOTVkOWI0dEotTzloamV5dGRqeGpOUlVJQTRmMGRXS2RjM0RVZEtoS2x0QVJfMmxKT183MzFUZ0lhdDlndzRTa3JIbm51UTg5QmFkdjhoTEE4V21DTkdVZmQxNlpmU2ROUFlReFNKLWFISk1nRWZMVDNnOGgyc0QtbjJFTHJqelVSazYyRFlxanc3cUJibA?oc=5",
-            "publishedAt": 1795883400000,
+            "title": "தமிழகத்தின் 8 மாவட்டங்களில் இன்று மழைக்கு வாய்ப்பு - Daily Thanthi",
+            "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPSlZIVXBVMTNFclBQZDMtbVYwY1RWMTEyaHdQdHhLR052M0ZrdEloM1RhemJMRHI1RGFsVEMwYlR3NXJjdmZTUkllMDE2S3RESDJ6d1hjcnlnMGlpQjBtWGZFd2NSMnB5MDhBalhCSG42WldkS0l6NHQyUUJ5LW5GeWFZQzZNT3Rtei1qOWtKZm5sUTNINUHSAaMBQVVfeXFMTVF1eU1JVU14RjU2djd3NVpsbEgxUTlWcDdQU2FXYi1WVVRHV1F4UHdqUy0tUUl1TGVVZzZqMVRMbzA3ZDNkTUM1a0JaeTRxdUN6VkNaNkNjMzFBZjJkcC1mOE9zSWlHMUY4UUhVUzBMWUhLS185amNncW9tcE9kVm1iN2hKRmd6ZXQ4VzdpNUpjTEFRV1Z4bHYxRzE0VnZCbjRUUQ?oc=5",
+            "publishedAt": 1795931862000,
             "publisherUrl": "https://www.dailythanthi.com",
             "acquiredVia": "google-news-publisher-discovery"
           },
           {
-            "title": "தொகுதி மறுவரையறை மசோதா; ஜனநாயகத்திற்கு அச்சுறுத்தல்- மல்லிகார்ஜுன கார்கே - Daily Thanthi",
-            "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQSzhETXU5VjQ4cEdjenlRQV9tOERNbi1CSzBTSGVCNDJJbXJkOUxkU2c0dmdCTk5GOWpiMVVONUpOMHpwcW5rcGxOUm83bWhsaXp3TnU5NkdqVkFtWncxc0hEYVEyUTNfNkYyTVE4eGg5ajFObGJGVk5IX3hwUUxuSnBlQjFwWm1jV3hZSXVXajdYMGc1Wm1YbTVKRU1jdE9fN2VzWV9VQmFDNkNB0gGsAUFVX3lxTFBLOERNdTlWNDhwR2N6eVFBX204RE1uLUJLMFNIZUI0MkltcmQ5TGRTZzR2Z0JOTkY5amIxVU41Sk4wenBxbmtwbE5SbzdtaGxpendOdTk2R2pWQW1adzFzSERhUTJRM182RjJNUTh4aDlqMU5sYkZWTkhfeHBRTG5KcGVCMXBabWNXeFlJdVdqN1gwZzVabVhtNUpFTWN0T183ZXNZX1VCYUM2Q0E?oc=5",
-            "publishedAt": 1795882800000,
+            "title": "ஆப்கானிஸ்தான்: பால்க் மாகாணத்தில் பெண்களின் பெயர்களை அதிகாரப்பூர்வ பதிவுகளில் பயன்படுத்த தடை - Daily Thanthi",
+            "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQZjRfekVTMmJmczNDb1RTN1ZQMU5raVp1R1pPaGZ0MjNhRnBrOGx3ZUhNVHNrQUhva2FlSjdUTkpFaTFteWJfYnBtNGZKcFRkZndZMWIwSGNVTlBRZGtsM1p6WU9RYjlabnFYbWpzWHNlcVdqY3BtRDZmdUlxWVpWZmxyVzA1c2VGRkZVX0pHZEptYjNLbzBldE5YSUpDOHBxbXhXMlNMYm83RHpRNFdGU9IBvgFBVV95cUxNdVVrc0VORmtaeGJ3bjdzdzVXdzdmenZzM0s2TDVzbjFhc1JIb3FSWm5OTjVmT0gxQVJjUzY2WWRjdWRJZGhFLURGbUd4aFJ2Q00wd2J0WFpIMTl0QmMxbk9fMEc1Q3dWX2JIQllNdGs5X3JBUWhPVWRibFpVUlpIanp6RUJCdndzb0VHQTRFTTN0bURxTkozQmlWa1FuTUVuTE1lTHJDTkF3UUxtaDZFdXdYdVl6Nk9DSjBmdmN3?oc=5",
+            "publishedAt": 1795931712000,
             "publisherUrl": "https://www.dailythanthi.com",
             "acquiredVia": "google-news-publisher-discovery"
           },
           {
-            "title": "சென்னையில் மாநில அளவிலான மாற்றுத்திறனாளி மாணவர்களுக்கான விளையாட்டுப் போட்டிகள் - 1,500 பேர் பங்கேற்பு - Daily Thanthi",
-            "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNMVlIQV9JTk9MZDBiMmt4azlwZDAzMzhFYmpHMzdSNjBCSnpkdWVJWHRXY28xVThVMVJZZWF3c2RpSTU1czN0RHpQa04tb1BSeXloTG0td3RwMnlUUHo1dURjRDdEOU5mRFl2WnBueDJrZHUwbnRMRks2Q1A4NEhJaDllci1ZQ180RDgtVnpXZ1RvQ00zOGJJNm94NmlfNDN5bGJSamxoZzUxSVpsTkEzSllZdDdDc1hheXdjWmRtMHF5b3hyNm54d1lkUURtdUE0TjhWcUgxNmZleXozdVHSAd4BQVVfeXFMTTFZSEFfSU5PTGQwYjJreGs5cGQwMzM4RWJqRzM3UjYwQkp6ZHVlSVh0V2NvMVU4VTFSWWVhd3NkaUk1NXMzdER6UGtOLW9QUnl5aExtLXd0cDJ5VFB6NXVEY0Q3RDlOZkRZdlpwbngya2R1MG50TEZLNkNQODRISWg5ZXItWUNfNEQ4LVZ6V2dUb0NNMzhiSTZveDZpXzQzeWxiUmpsaGc1MUlabE5BM0pZWXQ3Q3NYYXl3Y1pkbTBxeW94cjZueHdZZFFEbXVBNE44VnFIMTZmZXl6M3VR?oc=5",
-            "publishedAt": 1795881780000,
+            "title": "தஞ்சாவூர்: கோவில் நிலத்தில் வைக்கப்பட்டு இருந்த பெரியார் சிலை அகற்றம்..! - Daily Thanthi",
+            "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQeEV3NGJOM0Z1b1hRc2FGMkRXdHFBeFJpcE1TbG9UbmpjOU1ZYW9sT2lMajY0LUd6a2ZLTTc1UlNzUmVaVWJkNHZybS1qcnhxcnVQbU11WFJZNW5sSTFfWllnVzhPUW9fUkZCSHhfZW9FX0hYZFJsQ09uMW1ZWFpqci1rX25TV2RMSFYyV1hQNFBmLUlqOGNSZlA0bWVtaVVGTW1B0gGwAUFVX3lxTE5ZQVZlazc4RUZkWlE2N1hXVUFlR0N0WDY5eXVib3JtNUx1UndHUDQyWFl2cDB1TnJhdXE5Q0RJa0l0WWVvSi1iME45T19wNFM0Qm5XQWwwbzRnM1hjUmtOOFVkeEFmT0lxM20yQXZJVWhnWFg1VEVmQmVneXVIZTNPTWIxNzd0R216eFJuSko3RnFEaEp2aVpISk9iXzE2dklJZHVxQ1JXNC15UURIVkJY?oc=5",
+            "publishedAt": 1795929435000,
             "publisherUrl": "https://www.dailythanthi.com",
             "acquiredVia": "google-news-publisher-discovery"
           }
@@ -426,7 +475,7 @@
           "currentCount": 10
         }
       ],
-      "currentCount": 22
+      "currentCount": 29
     },
     "INDIAN_EXPRESS": {
       "feeds": [
