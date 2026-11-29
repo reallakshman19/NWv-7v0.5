@@ -1,20 +1,23 @@
 {
   "categoryCounts": {
+    "alerts": 1,
+    "civic": 1,
     "events": 85,
     "festivals": 3,
-    "movies": 23,
-    "shopping": 2,
+    "movies": 24,
+    "shopping": 1,
     "sports": 2
   },
   "contentClassCounts": {
-    "upahead_event": 113,
-    "upahead_offer": 2
+    "upahead_alert": 2,
+    "upahead_event": 114,
+    "upahead_offer": 1
   },
-  "contentHash": "b8cdcd1f0827",
+  "contentHash": "2533e6eddfe3",
   "contractVersion": "upahead-lifecycle-v1",
   "errors": [],
-  "fetchedAt": 1795937088498,
-  "generatedAt": 1795937097522,
+  "fetchedAt": 1795974572663,
+  "generatedAt": 1795974582205,
   "horizon": {
     "alertFallbackHours": 24,
     "eventPastGraceHours": 24,
@@ -22,27 +25,30 @@
     "offerFallbackHours": 48,
     "plannerPastGraceHours": 6
   },
-  "itemCount": 115,
+  "itemCount": 117,
   "lifecycleSummary": {
     "categoryCounts": {
+      "alerts": 1,
+      "civic": 1,
       "events": 85,
       "festivals": 3,
-      "movies": 23,
-      "shopping": 2,
+      "movies": 24,
+      "shopping": 1,
       "sports": 2
     },
     "contentClassCounts": {
-      "upahead_event": 113,
-      "upahead_offer": 2
+      "upahead_alert": 2,
+      "upahead_event": 114,
+      "upahead_offer": 1
     },
     "horizonViolationCount": 0,
     "horizonViolationSample": [],
-    "itemCount": 115,
-    "plannerEligibleByLifecycleCount": 106,
-    "visibleItemCount": 115
+    "itemCount": 117,
+    "plannerEligibleByLifecycleCount": 84,
+    "visibleItemCount": 117
   },
-  "pendingItemCount": 17,
-  "plannerEligibleByLifecycleCount": 106,
+  "pendingItemCount": 18,
+  "plannerEligibleByLifecycleCount": 84,
   "schemaVersion": 1,
   "status": "WARN",
   "thresholds": {
@@ -52,12 +58,10 @@
     "minVisibleItems": 3,
     "plannerPastGraceHours": 6
   },
-  "visibleItemCount": 115,
+  "visibleItemCount": 117,
   "warnings": [
-    "1 acquisition sources failed; coverage is partial",
-    "alerts: no currently active items",
+    "2 acquisition sources failed; coverage is partial",
     "weather_alerts: no currently active items",
-    "airlines: no currently active items",
-    "civic: no currently active items"
+    "airlines: no currently active items"
   ]
 }
