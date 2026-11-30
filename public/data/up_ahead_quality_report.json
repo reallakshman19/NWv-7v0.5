@@ -2,22 +2,23 @@
   "categoryCounts": {
     "alerts": 1,
     "civic": 1,
-    "events": 52,
+    "events": 54,
     "festivals": 2,
-    "movies": 11,
+    "movies": 13,
     "shopping": 1,
-    "sports": 1
+    "sports": 1,
+    "weather_alerts": 3
   },
   "contentClassCounts": {
-    "upahead_alert": 2,
-    "upahead_event": 66,
+    "upahead_alert": 5,
+    "upahead_event": 70,
     "upahead_offer": 1
   },
-  "contentHash": "c0249325d033",
+  "contentHash": "886bd2f79c7d",
   "contractVersion": "upahead-lifecycle-v1",
   "errors": [],
-  "fetchedAt": 1795997498572,
-  "generatedAt": 1795997507644,
+  "fetchedAt": 1796026984238,
+  "generatedAt": 1796026994073,
   "horizon": {
     "alertFallbackHours": 24,
     "eventPastGraceHours": 24,
@@ -25,30 +26,31 @@
     "offerFallbackHours": 48,
     "plannerPastGraceHours": 6
   },
-  "itemCount": 69,
+  "itemCount": 76,
   "lifecycleSummary": {
     "categoryCounts": {
       "alerts": 1,
       "civic": 1,
-      "events": 52,
+      "events": 54,
       "festivals": 2,
-      "movies": 11,
+      "movies": 13,
       "shopping": 1,
-      "sports": 1
+      "sports": 1,
+      "weather_alerts": 3
     },
     "contentClassCounts": {
-      "upahead_alert": 2,
-      "upahead_event": 66,
+      "upahead_alert": 5,
+      "upahead_event": 70,
       "upahead_offer": 1
     },
     "horizonViolationCount": 0,
     "horizonViolationSample": [],
-    "itemCount": 69,
-    "plannerEligibleByLifecycleCount": 64,
-    "visibleItemCount": 69
+    "itemCount": 76,
+    "plannerEligibleByLifecycleCount": 70,
+    "visibleItemCount": 76
   },
   "pendingItemCount": 17,
-  "plannerEligibleByLifecycleCount": 64,
+  "plannerEligibleByLifecycleCount": 70,
   "schemaVersion": 1,
   "status": "WARN",
   "thresholds": {
@@ -58,10 +60,10 @@
     "minVisibleItems": 3,
     "plannerPastGraceHours": 6
   },
-  "visibleItemCount": 69,
+  "visibleItemCount": 76,
   "warnings": [
-    "2 acquisition sources failed; coverage is partial",
-    "weather_alerts: no currently active items",
+    "1 future occurrences rejected by storage limits",
+    "1 acquisition sources failed; coverage is partial",
     "airlines: no currently active items"
   ]
 }
