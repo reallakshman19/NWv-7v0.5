@@ -1,28 +1,24 @@
 # Sections Prefetch Quality Report
 
-- Status: **WARN**
+- Status: **PASS**
 - Schema: `2`
-- Content hash: `6310277d3d9e`
+- Content hash: `05acab66cd96`
 - Sections: `10`
-- Stories: `290`
-- Source groups: `15`
+- Stories: `300`
+- Source groups: `16`
 - Retain hours: `36`
 
 ## Section health
 
 | Section | Stories | Sources | Thin |
 |---|---:|---:|---|
-| topStories | 30 | 2 | False |
+| topStories | 30 | 4 | False |
 | india | 30 | 3 | False |
 | tn | 30 | 2 | False |
 | trichy | 30 | 3 | False |
 | muscat | 30 | 3 | False |
 | world | 30 | 4 | False |
-| business | 30 | 4 | False |
+| business | 30 | 5 | False |
 | technology | 30 | 3 | False |
-| sports | 30 | 3 | False |
-| entertainment | 20 | 1 | True |
-
-## Warnings
-
-- Section entertainment has weak source diversity: 1 source group(s)
+| sports | 30 | 4 | False |
+| entertainment | 30 | 2 | False |
