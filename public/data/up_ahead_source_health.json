@@ -1,316 +1,316 @@
 {
-  "lastChecked": 1796318290551,
+  "lastChecked": 1796377230444,
   "sources": {
     "movies:India:https://www.hindustantimes.com/feeds/rss/entertainment/tamil-cinema/rssfeed.xml": {
       "category": "movies",
       "source": "Hindustan Times Tamil",
       "city": "India",
       "url": "https://www.hindustantimes.com/feeds/rss/entertainment/tamil-cinema/rssfeed.xml",
-      "checkedAt": 1796318290551,
+      "checkedAt": 1796377230444,
       "ok": true,
-      "items": 1,
-      "lastSuccess": 1796318290551
+      "items": 2,
+      "lastSuccess": 1796377230444
     },
     "movies:India:https://www.hindustantimes.com/feeds/rss/entertainment/bollywood/rssfeed.xml": {
       "category": "movies",
       "source": "Hindustan Times Bollywood",
       "city": "India",
       "url": "https://www.hindustantimes.com/feeds/rss/entertainment/bollywood/rssfeed.xml",
-      "checkedAt": 1796318290551,
+      "checkedAt": 1796377230444,
       "ok": true,
-      "items": 10,
-      "lastSuccess": 1796318290551
+      "items": 14,
+      "lastSuccess": 1796377230444
     },
     "movies:India:https://news.google.com/rss/search?q=%28Tamil+movie+OR+Tamil+OTT%29+%28release+OR+releasing+OR+premiere%29+when%3A7d&hl=en-IN&gl=IN&ceid=IN%3Aen": {
       "category": "movies",
       "source": "Google News Tamil Releases",
       "city": "India",
       "url": "https://news.google.com/rss/search?q=%28Tamil+movie+OR+Tamil+OTT%29+%28release+OR+releasing+OR+premiere%29+when%3A7d&hl=en-IN&gl=IN&ceid=IN%3Aen",
-      "checkedAt": 1796318290551,
+      "checkedAt": 1796377230444,
       "ok": true,
-      "items": 54,
-      "lastSuccess": 1796318290551
+      "items": 82,
+      "lastSuccess": 1796377230444
     },
     "movies:India:https://news.google.com/rss/search?q=%28Hindi+movie+OR+Hindi+OTT%29+%28release+OR+releasing+OR+premiere%29+when%3A7d&hl=en-IN&gl=IN&ceid=IN%3Aen": {
       "category": "movies",
       "source": "Google News Hindi Releases",
       "city": "India",
       "url": "https://news.google.com/rss/search?q=%28Hindi+movie+OR+Hindi+OTT%29+%28release+OR+releasing+OR+premiere%29+when%3A7d&hl=en-IN&gl=IN&ceid=IN%3Aen",
-      "checkedAt": 1796318290551,
+      "checkedAt": 1796377230444,
       "ok": true,
-      "items": 69,
-      "lastSuccess": 1796318290551
+      "items": 34,
+      "lastSuccess": 1796377230444
     },
     "events:Chennai:https://news.google.com/rss/search?q=Chennai+%28event+OR+concert+OR+exhibition+OR+workshop+OR+expo+OR+fair%29+when%3A7d&hl=en-IN&gl=IN&ceid=IN%3Aen": {
       "category": "events",
       "source": "Google News Chennai Events",
       "city": "Chennai",
       "url": "https://news.google.com/rss/search?q=Chennai+%28event+OR+concert+OR+exhibition+OR+workshop+OR+expo+OR+fair%29+when%3A7d&hl=en-IN&gl=IN&ceid=IN%3Aen",
-      "checkedAt": 1796318290551,
+      "checkedAt": 1796377230444,
       "ok": true,
-      "items": 9,
-      "lastSuccess": 1796318290551
+      "items": 8,
+      "lastSuccess": 1796377230444
     },
     "events:Muscat:https://news.google.com/rss/search?q=Muscat+%28event+OR+concert+OR+exhibition+OR+workshop+OR+expo+OR+fair%29+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen": {
       "category": "events",
       "source": "Google News Muscat Events",
       "city": "Muscat",
       "url": "https://news.google.com/rss/search?q=Muscat+%28event+OR+concert+OR+exhibition+OR+workshop+OR+expo+OR+fair%29+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen",
-      "checkedAt": 1796318290551,
+      "checkedAt": 1796377230444,
       "ok": true,
       "items": 14,
-      "lastSuccess": 1796318290551
+      "lastSuccess": 1796377230444
     },
     "events:Trichy:https://news.google.com/rss/search?q=Trichy+%28event+OR+concert+OR+exhibition+OR+workshop+OR+expo+OR+fair%29+when%3A7d&hl=en-IN&gl=IN&ceid=IN%3Aen": {
       "category": "events",
       "source": "Google News Trichy Events",
       "city": "Trichy",
       "url": "https://news.google.com/rss/search?q=Trichy+%28event+OR+concert+OR+exhibition+OR+workshop+OR+expo+OR+fair%29+when%3A7d&hl=en-IN&gl=IN&ceid=IN%3Aen",
-      "checkedAt": 1796318290551,
+      "checkedAt": 1796377230444,
       "ok": true,
       "items": 0,
-      "lastSuccess": 1796318290551
+      "lastSuccess": 1796377230444
     },
     "alerts:Chennai:https://news.google.com/rss/search?q=Chennai+%28%22power+cut%22+OR+%22power+shutdown%22+OR+%22water+supply%22+OR+%22road+closure%22+OR+advisory%29+when%3A7d&hl=en-IN&gl=IN&ceid=IN%3Aen": {
       "category": "alerts",
       "source": "Google News Chennai Alerts",
       "city": "Chennai",
       "url": "https://news.google.com/rss/search?q=Chennai+%28%22power+cut%22+OR+%22power+shutdown%22+OR+%22water+supply%22+OR+%22road+closure%22+OR+advisory%29+when%3A7d&hl=en-IN&gl=IN&ceid=IN%3Aen",
-      "checkedAt": 1796318290551,
+      "checkedAt": 1796377230444,
       "ok": true,
-      "items": 10,
-      "lastSuccess": 1796318290551
+      "items": 11,
+      "lastSuccess": 1796377230444
     },
     "alerts:Chennai:https://timesofindia.indiatimes.com/rssfeeds/2950623.cms": {
       "category": "alerts",
       "source": "Times of India Chennai",
       "city": "Chennai",
       "url": "https://timesofindia.indiatimes.com/rssfeeds/2950623.cms",
-      "checkedAt": 1796318290551,
+      "checkedAt": 1796377230444,
       "ok": true,
       "items": 0,
-      "lastSuccess": 1796318290551
+      "lastSuccess": 1796377230444
     },
     "alerts:Muscat:https://news.google.com/rss/search?q=Muscat+%28%22power+cut%22+OR+%22power+shutdown%22+OR+%22water+supply%22+OR+%22road+closure%22+OR+advisory%29+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen": {
       "category": "alerts",
       "source": "Google News Muscat Alerts",
       "city": "Muscat",
       "url": "https://news.google.com/rss/search?q=Muscat+%28%22power+cut%22+OR+%22power+shutdown%22+OR+%22water+supply%22+OR+%22road+closure%22+OR+advisory%29+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen",
-      "checkedAt": 1796318290551,
+      "checkedAt": 1796377230444,
       "ok": true,
       "items": 0,
-      "lastSuccess": 1796318290551
+      "lastSuccess": 1796377230444
     },
     "alerts:Muscat:https://timesofoman.com/feed": {
       "category": "alerts",
       "source": "Times of Oman",
       "city": "Muscat",
       "url": "https://timesofoman.com/feed",
-      "checkedAt": 1796318290551,
+      "checkedAt": 1796377230444,
       "ok": true,
       "items": 0,
-      "lastSuccess": 1796318290551
+      "lastSuccess": 1796377230444
     },
     "alerts:Trichy:https://news.google.com/rss/search?q=Trichy+%28%22power+cut%22+OR+%22power+shutdown%22+OR+%22water+supply%22+OR+%22road+closure%22+OR+advisory%29+when%3A7d&hl=en-IN&gl=IN&ceid=IN%3Aen": {
       "category": "alerts",
       "source": "Google News Trichy Alerts",
       "city": "Trichy",
       "url": "https://news.google.com/rss/search?q=Trichy+%28%22power+cut%22+OR+%22power+shutdown%22+OR+%22water+supply%22+OR+%22road+closure%22+OR+advisory%29+when%3A7d&hl=en-IN&gl=IN&ceid=IN%3Aen",
-      "checkedAt": 1796318290551,
+      "checkedAt": 1796377230444,
       "ok": true,
       "items": 0,
-      "lastSuccess": 1796318290551
+      "lastSuccess": 1796377230444
     },
     "weather_alerts:Chennai:https://news.google.com/rss/search?q=Chennai+%28%22weather+warning%22+OR+%22rain+alert%22+OR+cyclone+OR+%22heavy+rain%22%29+when%3A7d&hl=en-IN&gl=IN&ceid=IN%3Aen": {
       "category": "weather_alerts",
       "source": "Google News Chennai Weather",
       "city": "Chennai",
       "url": "https://news.google.com/rss/search?q=Chennai+%28%22weather+warning%22+OR+%22rain+alert%22+OR+cyclone+OR+%22heavy+rain%22%29+when%3A7d&hl=en-IN&gl=IN&ceid=IN%3Aen",
-      "checkedAt": 1796318290551,
+      "checkedAt": 1796377230444,
       "ok": true,
-      "items": 14,
-      "lastSuccess": 1796318290551
+      "items": 7,
+      "lastSuccess": 1796377230444
     },
     "weather_alerts:Chennai:https://timesofindia.indiatimes.com/rssfeeds/2950623.cms": {
       "category": "weather_alerts",
       "source": "Times of India Chennai",
       "city": "Chennai",
       "url": "https://timesofindia.indiatimes.com/rssfeeds/2950623.cms",
-      "checkedAt": 1796318290551,
+      "checkedAt": 1796377230444,
       "ok": true,
       "items": 0,
-      "lastSuccess": 1796318290551
+      "lastSuccess": 1796377230444
     },
     "weather_alerts:Muscat:https://news.google.com/rss/search?q=Muscat+%28%22weather+warning%22+OR+%22rain+alert%22+OR+cyclone+OR+%22heavy+rain%22%29+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen": {
       "category": "weather_alerts",
       "source": "Google News Muscat Weather",
       "city": "Muscat",
       "url": "https://news.google.com/rss/search?q=Muscat+%28%22weather+warning%22+OR+%22rain+alert%22+OR+cyclone+OR+%22heavy+rain%22%29+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen",
-      "checkedAt": 1796318290551,
+      "checkedAt": 1796377230444,
       "ok": true,
       "items": 0,
-      "lastSuccess": 1796318290551
+      "lastSuccess": 1796377230444
     },
     "weather_alerts:Muscat:https://timesofoman.com/feed": {
       "category": "weather_alerts",
       "source": "Times of Oman",
       "city": "Muscat",
       "url": "https://timesofoman.com/feed",
-      "checkedAt": 1796318290551,
+      "checkedAt": 1796377230444,
       "ok": true,
       "items": 0,
-      "lastSuccess": 1796318290551
+      "lastSuccess": 1796377230444
     },
     "weather_alerts:Trichy:https://news.google.com/rss/search?q=Trichy+%28%22weather+warning%22+OR+%22rain+alert%22+OR+cyclone+OR+%22heavy+rain%22%29+when%3A7d&hl=en-IN&gl=IN&ceid=IN%3Aen": {
       "category": "weather_alerts",
       "source": "Google News Trichy Weather",
       "city": "Trichy",
       "url": "https://news.google.com/rss/search?q=Trichy+%28%22weather+warning%22+OR+%22rain+alert%22+OR+cyclone+OR+%22heavy+rain%22%29+when%3A7d&hl=en-IN&gl=IN&ceid=IN%3Aen",
-      "checkedAt": 1796318290551,
+      "checkedAt": 1796377230444,
       "ok": true,
       "items": 0,
-      "lastSuccess": 1796318290551
+      "lastSuccess": 1796377230444
     },
     "shopping:online-india:https://news.google.com/rss/search?q=%28Amazon+India+OR+Flipkart%29+%28sale+OR+discount+OR+offer%29+%28India+OR+Indian%29+when%3A7d&hl=en-IN&gl=IN&ceid=IN%3Aen": {
       "category": "shopping",
       "source": "India online retailer discovery",
       "city": "online-india",
       "url": "https://news.google.com/rss/search?q=%28Amazon+India+OR+Flipkart%29+%28sale+OR+discount+OR+offer%29+%28India+OR+Indian%29+when%3A7d&hl=en-IN&gl=IN&ceid=IN%3Aen",
-      "checkedAt": 1796318290551,
+      "checkedAt": 1796377230444,
       "ok": true,
       "items": 4,
-      "lastSuccess": 1796318290551
+      "lastSuccess": 1796377230444
     },
     "shopping:online-oman:https://news.google.com/rss/search?q=%28Lulu+OR+Hypermax%29+Oman+%28online+OR+app+OR+delivery%29+%28sale+OR+discount+OR+offer%29+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen": {
       "category": "shopping",
       "source": "Oman online retailer discovery",
       "city": "online-oman",
       "url": "https://news.google.com/rss/search?q=%28Lulu+OR+Hypermax%29+Oman+%28online+OR+app+OR+delivery%29+%28sale+OR+discount+OR+offer%29+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen",
-      "checkedAt": 1796318290551,
+      "checkedAt": 1796377230444,
       "ok": true,
       "items": 0,
-      "lastSuccess": 1796318290551
+      "lastSuccess": 1796377230444
     },
     "shopping:Chennai:https://news.google.com/rss/search?q=Chennai+Lulu+%28sale+OR+discount+OR+offer%29+when%3A7d&hl=en-IN&gl=IN&ceid=IN%3Aen": {
       "category": "shopping",
       "source": "Chennai LuLu discovery",
       "city": "Chennai",
       "url": "https://news.google.com/rss/search?q=Chennai+Lulu+%28sale+OR+discount+OR+offer%29+when%3A7d&hl=en-IN&gl=IN&ceid=IN%3Aen",
-      "checkedAt": 1796318290551,
+      "checkedAt": 1796377230444,
       "ok": true,
       "items": 0,
-      "lastSuccess": 1796318290551
+      "lastSuccess": 1796377230444
     },
     "shopping:Muscat:https://news.google.com/rss/search?q=%28Muscat+OR+Seeb+OR+Ghubrah+OR+Mawaleh+OR+%22across+Oman%22%29+%28Lulu+OR+Hypermax+OR+%22Sharaf+DG%22+OR+%22eXtra+Oman%22%29+%28sale+OR+discount+OR+offer%29+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen": {
       "category": "shopping",
       "source": "Muscat retailer discovery",
       "city": "Muscat",
       "url": "https://news.google.com/rss/search?q=%28Muscat+OR+Seeb+OR+Ghubrah+OR+Mawaleh+OR+%22across+Oman%22%29+%28Lulu+OR+Hypermax+OR+%22Sharaf+DG%22+OR+%22eXtra+Oman%22%29+%28sale+OR+discount+OR+offer%29+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen",
-      "checkedAt": 1796318290551,
+      "checkedAt": 1796377230444,
       "ok": true,
       "items": 0,
-      "lastSuccess": 1796318290551
+      "lastSuccess": 1796377230444
     },
     "airlines:global:https://news.google.com/rss/search?q=%28IndiGo+OR+%22Air+India%22+OR+%22Oman+Air%22+OR+SalamAir%29+%28%22fare+sale%22+OR+%22booking+discount%22+OR+%22flight+offer%22%29+when%3A7d&hl=en-IN&gl=IN&ceid=IN%3Aen": {
       "category": "airlines",
       "source": "Google News Airline Offers",
       "city": "global",
       "url": "https://news.google.com/rss/search?q=%28IndiGo+OR+%22Air+India%22+OR+%22Oman+Air%22+OR+SalamAir%29+%28%22fare+sale%22+OR+%22booking+discount%22+OR+%22flight+offer%22%29+when%3A7d&hl=en-IN&gl=IN&ceid=IN%3Aen",
-      "checkedAt": 1796318290551,
+      "checkedAt": 1796377230444,
       "ok": true,
       "items": 0,
-      "lastSuccess": 1796318290551
+      "lastSuccess": 1796377230444
     },
     "sports:Chennai:https://news.google.com/rss/search?q=Chennai+%28fixture+OR+tournament+OR+%22match+schedule%22%29+when%3A7d&hl=en-IN&gl=IN&ceid=IN%3Aen": {
       "category": "sports",
       "source": "Google News Chennai Sports",
       "city": "Chennai",
       "url": "https://news.google.com/rss/search?q=Chennai+%28fixture+OR+tournament+OR+%22match+schedule%22%29+when%3A7d&hl=en-IN&gl=IN&ceid=IN%3Aen",
-      "checkedAt": 1796318290551,
+      "checkedAt": 1796377230444,
       "ok": true,
-      "items": 4,
-      "lastSuccess": 1796318290551
+      "items": 3,
+      "lastSuccess": 1796377230444
     },
     "sports:Muscat:https://news.google.com/rss/search?q=Muscat+%28fixture+OR+tournament+OR+%22match+schedule%22%29+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen": {
       "category": "sports",
       "source": "Google News Muscat Sports",
       "city": "Muscat",
       "url": "https://news.google.com/rss/search?q=Muscat+%28fixture+OR+tournament+OR+%22match+schedule%22%29+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen",
-      "checkedAt": 1796318290551,
+      "checkedAt": 1796377230444,
       "ok": true,
-      "items": 2,
-      "lastSuccess": 1796318290551
+      "items": 1,
+      "lastSuccess": 1796377230444
     },
     "civic:Chennai:https://news.google.com/rss/search?q=Chennai+%28shutdown+OR+%22traffic+diversion%22+OR+%22traffic+restriction%22+OR+%22truck+traffic%22+OR+%22traffic+ban%22+OR+%22water+interruption%22+OR+%22public+notice%22+OR+deadline%29+when%3A7d&hl=en-IN&gl=IN&ceid=IN%3Aen": {
       "category": "civic",
       "source": "Google News Chennai Civic",
       "city": "Chennai",
       "url": "https://news.google.com/rss/search?q=Chennai+%28shutdown+OR+%22traffic+diversion%22+OR+%22traffic+restriction%22+OR+%22truck+traffic%22+OR+%22traffic+ban%22+OR+%22water+interruption%22+OR+%22public+notice%22+OR+deadline%29+when%3A7d&hl=en-IN&gl=IN&ceid=IN%3Aen",
-      "checkedAt": 1796318290551,
+      "checkedAt": 1796377230444,
       "ok": true,
       "items": 8,
-      "lastSuccess": 1796318290551
+      "lastSuccess": 1796377230444
     },
     "civic:Chennai:https://timesofindia.indiatimes.com/rssfeeds/2950623.cms": {
       "category": "civic",
       "source": "Times of India Chennai",
       "city": "Chennai",
       "url": "https://timesofindia.indiatimes.com/rssfeeds/2950623.cms",
-      "checkedAt": 1796318290551,
+      "checkedAt": 1796377230444,
       "ok": true,
       "items": 0,
-      "lastSuccess": 1796318290551
+      "lastSuccess": 1796377230444
     },
     "civic:Muscat:https://news.google.com/rss/search?q=Muscat+%28shutdown+OR+%22traffic+diversion%22+OR+%22traffic+restriction%22+OR+%22truck+traffic%22+OR+%22traffic+ban%22+OR+%22water+interruption%22+OR+%22public+notice%22+OR+deadline%29+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen": {
       "category": "civic",
       "source": "Google News Muscat Civic",
       "city": "Muscat",
       "url": "https://news.google.com/rss/search?q=Muscat+%28shutdown+OR+%22traffic+diversion%22+OR+%22traffic+restriction%22+OR+%22truck+traffic%22+OR+%22traffic+ban%22+OR+%22water+interruption%22+OR+%22public+notice%22+OR+deadline%29+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen",
-      "checkedAt": 1796318290551,
+      "checkedAt": 1796377230444,
       "ok": true,
       "items": 0,
-      "lastSuccess": 1796318290551
+      "lastSuccess": 1796377230444
     },
     "civic:Muscat:https://timesofoman.com/feed": {
       "category": "civic",
       "source": "Times of Oman",
       "city": "Muscat",
       "url": "https://timesofoman.com/feed",
-      "checkedAt": 1796318290551,
+      "checkedAt": 1796377230444,
       "ok": true,
       "items": 0,
-      "lastSuccess": 1796318290551
+      "lastSuccess": 1796377230444
     },
     "civic:Muscat:https://www.omanobserver.om/rssFeed/1/47": {
       "category": "civic",
       "source": "Oman Observer ROP",
       "city": "Muscat",
       "url": "https://www.omanobserver.om/rssFeed/1/47",
-      "checkedAt": 1796318290551,
+      "checkedAt": 1796377230444,
       "ok": true,
       "items": 0,
-      "lastSuccess": 1796318290551
+      "lastSuccess": 1796377230444
     },
     "civic:Trichy:https://news.google.com/rss/search?q=Trichy+%28shutdown+OR+%22traffic+diversion%22+OR+%22traffic+restriction%22+OR+%22truck+traffic%22+OR+%22traffic+ban%22+OR+%22water+interruption%22+OR+%22public+notice%22+OR+deadline%29+when%3A7d&hl=en-IN&gl=IN&ceid=IN%3Aen": {
       "category": "civic",
       "source": "Google News Trichy Civic",
       "city": "Trichy",
       "url": "https://news.google.com/rss/search?q=Trichy+%28shutdown+OR+%22traffic+diversion%22+OR+%22traffic+restriction%22+OR+%22truck+traffic%22+OR+%22traffic+ban%22+OR+%22water+interruption%22+OR+%22public+notice%22+OR+deadline%29+when%3A7d&hl=en-IN&gl=IN&ceid=IN%3Aen",
-      "checkedAt": 1796318290551,
+      "checkedAt": 1796377230444,
       "ok": true,
       "items": 0,
-      "lastSuccess": 1796318290551
+      "lastSuccess": 1796377230444
     },
     "chennai-calendar": {
       "category": "events",
       "city": "Chennai",
       "source": "chennai2go",
       "url": "https://chennai2go.in/this-week",
-      "checkedAt": 1796318290551,
+      "checkedAt": 1796377230444,
       "ok": true,
       "items": 32,
-      "bodySha256": "c2342f02adc2453fc787bc7694a5cf52b74b01535cb80b250d4c51a72b209f1f",
-      "lastSuccess": 1796318290551,
+      "bodySha256": "0287b4adb2739a0aaff53054532d7076588ac9b94b59af0a5a39696d3978a8da",
+      "lastSuccess": 1796377230444,
       "status": "active",
       "message": "32 current dated event listing(s)."
     },
@@ -318,34 +318,36 @@
       "category": "events",
       "city": "Muscat",
       "source": "Experience Oman",
-      "url": "https://experienceoman.om/events?governorate=1519&startDate=2026-12-03&endDate=2026-12-10",
-      "checkedAt": 1796318290551,
+      "url": "https://experienceoman.om/events?governorate=1519&startDate=2026-12-04&endDate=2026-12-11",
+      "checkedAt": 1796377230444,
       "ok": true,
-      "items": 5,
-      "bodySha256": "fcb943f9782e4ee4546bb63d73e1b124a54c272b8d7b43a020227c90c624496d",
-      "lastSuccess": 1796318290551,
+      "items": 6,
+      "bodySha256": "f231e4b80c6c6cbdd31fb14af29af2f6aefe783b0499ebe11ca9ce79806e1e5c",
+      "lastSuccess": 1796377230444,
       "status": "active",
-      "message": "5 current dated event listing(s)."
+      "message": "6 current dated event listing(s)."
     },
     "imd-nowcast": {
       "category": "weather_alerts",
       "city": "Chennai",
       "source": "IMD Chennai",
       "url": "https://mausam.imd.gov.in/chennai/mcdata/nowcast.pdf",
-      "checkedAt": 1796318290551,
-      "ok": false,
+      "checkedAt": 1796377230444,
+      "ok": true,
       "items": 0,
-      "bodySha256": "69c782f49e3a8faf3520e2bcc7e6ffe597a6c742bbcea87a9bdb2d7ba078330d",
-      "status": "unavailable",
-      "error": "IMD dated Chennai bulletin unavailable",
-      "message": "Source could not be verified at this check."
+      "bodySha256": "36ac01bf3964c3ab67796dc5cbfd780d131b01dabd899d2a95b9c32153c3b9da",
+      "message": "Chennai severe weather warning: NIL",
+      "issuedAt": 1796374800000,
+      "validUntil": 1796385600000,
+      "status": "checked_empty",
+      "lastSuccess": 1796377230444
     },
     "tneb-shutdowns": {
       "category": "civic",
       "city": "Chennai",
       "source": "TNEB",
       "url": "https://tneb.tnebnet.org/cpro/today.html",
-      "checkedAt": 1796318290551,
+      "checkedAt": 1796377230444,
       "ok": false,
       "items": 0,
       "status": "unavailable",
@@ -357,34 +359,34 @@
       "city": "Muscat",
       "source": "Oman CAA Meteorology",
       "url": "https://met.caa.gov.om/en/home/",
-      "checkedAt": 1796318290551,
+      "checkedAt": 1796377230444,
       "ok": true,
       "items": 0,
-      "bodySha256": "667a3fa6885075def6597bab9982b507383a8ebf26254aa5b83eb1639b8a7b92",
+      "bodySha256": "d7606d89ce72f23b53e9c2319a54374fe30e3d29f1d597e2dbbc00fdd1340614",
       "status": "checked_empty",
       "message": "0 current dated Muscat warning(s) in the CAA public feed.",
-      "lastSuccess": 1796318290551
+      "lastSuccess": 1796377230444
     },
     "festivals:India:https://news.google.com/rss/search?q=India+%28%22public+holiday%22+OR+festival+OR+observance%29+date+when%3A7d&hl=en-IN&gl=IN&ceid=IN%3Aen": {
       "category": "festivals",
       "source": "Google News India Festivals",
       "ok": true,
-      "items": 5,
-      "lastSuccess": 1796318290551
+      "items": 3,
+      "lastSuccess": 1796377230444
     },
     "festivals:Oman:https://news.google.com/rss/search?q=Oman+%28%22public+holiday%22+OR+Eid+OR+%22National+Day%22%29+date+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen": {
       "category": "festivals",
       "source": "Google News Oman Festivals",
       "ok": true,
       "items": 0,
-      "lastSuccess": 1796318290551
+      "lastSuccess": 1796377230444
     },
     "festivals:India:https://news.google.com/rss/search?q=%22Tamil+Nadu%22+%28festival+OR+%22public+holiday%22+OR+observance%29+date+when%3A7d&hl=en-IN&gl=IN&ceid=IN%3Aen": {
       "category": "festivals",
       "source": "Google News TN Festivals",
       "ok": true,
       "items": 2,
-      "lastSuccess": 1796318290551
+      "lastSuccess": 1796377230444
     }
   }
 }
