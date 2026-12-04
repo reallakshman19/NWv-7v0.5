@@ -2,22 +2,21 @@
   "categoryCounts": {
     "alerts": 2,
     "civic": 1,
-    "events": 64,
-    "festivals": 2,
-    "movies": 34,
-    "shopping": 1,
-    "sports": 4
+    "events": 56,
+    "festivals": 4,
+    "movies": 39,
+    "sports": 4,
+    "weather_alerts": 1
   },
   "contentClassCounts": {
-    "upahead_alert": 3,
-    "upahead_event": 104,
-    "upahead_offer": 1
+    "upahead_alert": 4,
+    "upahead_event": 103
   },
-  "contentHash": "0273cfe26921",
+  "contentHash": "c6b51c1c3675",
   "contractVersion": "upahead-lifecycle-v1",
   "errors": [],
-  "fetchedAt": 1796377230444,
-  "generatedAt": 1796377240103,
+  "fetchedAt": 1796417318818,
+  "generatedAt": 1796417329326,
   "horizon": {
     "alertFallbackHours": 24,
     "eventPastGraceHours": 24,
@@ -25,30 +24,29 @@
     "offerFallbackHours": 48,
     "plannerPastGraceHours": 6
   },
-  "itemCount": 108,
+  "itemCount": 107,
   "lifecycleSummary": {
     "categoryCounts": {
       "alerts": 2,
       "civic": 1,
-      "events": 64,
-      "festivals": 2,
-      "movies": 34,
-      "shopping": 1,
-      "sports": 4
+      "events": 56,
+      "festivals": 4,
+      "movies": 39,
+      "sports": 4,
+      "weather_alerts": 1
     },
     "contentClassCounts": {
-      "upahead_alert": 3,
-      "upahead_event": 104,
-      "upahead_offer": 1
+      "upahead_alert": 4,
+      "upahead_event": 103
     },
     "horizonViolationCount": 0,
     "horizonViolationSample": [],
-    "itemCount": 108,
-    "plannerEligibleByLifecycleCount": 97,
-    "visibleItemCount": 108
+    "itemCount": 107,
+    "plannerEligibleByLifecycleCount": 98,
+    "visibleItemCount": 107
   },
   "pendingItemCount": 17,
-  "plannerEligibleByLifecycleCount": 97,
+  "plannerEligibleByLifecycleCount": 98,
   "schemaVersion": 1,
   "status": "WARN",
   "thresholds": {
@@ -58,10 +56,10 @@
     "minVisibleItems": 3,
     "plannerPastGraceHours": 6
   },
-  "visibleItemCount": 108,
+  "visibleItemCount": 107,
   "warnings": [
     "1 acquisition sources failed; coverage is partial",
-    "weather_alerts: no currently active items",
+    "shopping: no currently active items",
     "airlines: no currently active items"
   ]
 }
