@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "fetchedAt": 1796417318818,
-  "contentHash": "c6b51c1c3675",
+  "fetchedAt": 1796439263963,
+  "contentHash": "247bbeb07ac5",
   "items": [
     {
       "title": "New OTT Releases This Week (November 30 to December 6, 2026): Panchayat Season 5, Scene, Dalimb, O Saathi Re and More",
@@ -35,46 +35,6 @@
         "contentClass": "upahead_event",
         "displayUntil": 1796601600000,
         "archiveUntil": 1797206400000,
-        "retentionReason": "expiryAt",
-        "isVisible": true,
-        "isActionValid": true,
-        "withinSevenDayHorizon": true,
-        "plannerPastGraceHours": 6,
-        "plannerEligibleByLifecycle": true
-      }
-    },
-    {
-      "title": "Vijay Sethupathi’s Train Movie to Release Worldwide on December 4, 2026; IMP Films Acquires Kerala Distribution Rights for Mysskin’s Tamil Action Thriller",
-      "summary": "Vijay Sethupathi’s Train Movie to Release Worldwide on December 4, 2026; IMP Films Acquires Kerala Distribution Rights for Mysskin’s Tamil Action Thriller    Kerala TV",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBZQWpWLWR4WTdLem1FV1FCVHR5SjNwaTVxMTZNMVE4RlFSSmw2dHA1d3ZzVXJxeENIZW9DRmpGQU11Nm0yVzRCcWJpVUYxM1h1WEtXcHA4dU1rcmpCajZhWmRDSzFxbVROYmgtOXJJRdIBdEFVX3lxTE5uMmt2QWhLQnJOUWp3SkRqVVpnNnFCdFZWN0g0UUdPcjg3enZfTXFuSWtvX2hUNUFjOE1tSTRGdDkyRFAxcThRX05lbUNwalhCM0E1WlRWYllobU91VHZhM2RZTU1kVDVLRTRtU0FKQTJseUpn?oc=5",
-      "source": "Kerala TV",
-      "sourceUrl": "https://www.keralatv.in",
-      "sourceAuthority": "retailer_or_news",
-      "sourceGroup": "google_news",
-      "category": "movies",
-      "publishedAt": 1796410197000,
-      "eventStartAt": 1796342400000,
-      "eventEndAt": null,
-      "expiryAt": 1796428800000,
-      "dateConfidence": "exact",
-      "dateSource": "title_or_summary",
-      "datePrecision": "day",
-      "eventDateKey": "2026-12-04",
-      "acquisitionLocation": "India",
-      "city": "Kerala",
-      "region": "india",
-      "localityScore": 0.5,
-      "language": "en",
-      "id": "b12bbf29662377ec",
-      "suppressionReason": null,
-      "actionabilityScore": 0.5,
-      "plannerEligible": true,
-      "observedAt": 1796417318818,
-      "contentClass": "upahead_event",
-      "lifecycle": {
-        "contentClass": "upahead_event",
-        "displayUntil": 1796428800000,
-        "archiveUntil": 1797033600000,
         "retentionReason": "expiryAt",
         "isVisible": true,
         "isActionValid": true,
@@ -479,46 +439,6 @@
       }
     },
     {
-      "title": "Maatrubhumi and Eetha review, release highlights: Salman Khan and Shraddha Kapoor's films clash at box office",
-      "summary": "Maatrubhumi and Eetha release highlights: After several hurdles and confusion over their release dates, Salman Khan and Shraddha Kapoor's films have finally been released in theatres on December 4. The two films hit theatres as the box-office buzz around Ramayana begins to settle.",
-      "url": "https://www.hindustantimes.com/entertainment/bollywood/matrubhumi-eetha-review-release-live-updates-salman-khan-chitrangada-singh-shraddha-kapoor-box-office-collection-101796356198725.html",
-      "source": "Hindustan Times Bollywood",
-      "sourceUrl": "https://www.hindustantimes.com/entertainment/bollywood/matrubhumi-eetha-review-release-live-updates-salman-khan-chitrangada-singh-shraddha-kapoor-box-office-collection-101796356198725.html",
-      "sourceAuthority": "retailer_or_news",
-      "sourceGroup": "hindustan_times",
-      "category": "movies",
-      "publishedAt": 1796359444000,
-      "eventStartAt": 1796342400000,
-      "eventEndAt": null,
-      "expiryAt": 1796428800000,
-      "dateConfidence": "inferred",
-      "dateSource": "title_or_summary",
-      "datePrecision": "day",
-      "eventDateKey": "2026-12-04",
-      "acquisitionLocation": "India",
-      "city": null,
-      "region": "india",
-      "localityScore": 0.5,
-      "language": "en",
-      "id": "395e7fb036a3079a",
-      "suppressionReason": null,
-      "actionabilityScore": 0.3,
-      "plannerEligible": true,
-      "observedAt": 1796417318818,
-      "contentClass": "upahead_event",
-      "lifecycle": {
-        "contentClass": "upahead_event",
-        "displayUntil": 1796428800000,
-        "archiveUntil": 1797033600000,
-        "retentionReason": "expiryAt",
-        "isVisible": true,
-        "isActionValid": true,
-        "withinSevenDayHorizon": true,
-        "plannerPastGraceHours": 6,
-        "plannerEligibleByLifecycle": true
-      }
-    },
-    {
       "title": "OTT releases this week: December 4 to December 10",
       "summary": "OTT releases this week: December 4 to December 10    IndulgExpress",
       "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOOHg3SGp4SjkxOGNJTXBXeHUtaTdhTXA1R1p3aEppM2xIemdJUU9GajJPOGg5Z1FTRUFiMF85QjRaUzJCZl96dkZpbHQ5VnRLRS1JVWh4SlFncUxpM242Snp0VEtkZ0VPNTdidjZYdUYxb3BqUWdYak5VZ1Y4b3NHVFlhUHk2LS00QUx2VHZtYl94SUctclI4MjZjcHBkTFNJU0xuUHhqeHg1NVRx0gG6AUFVX3lxTE9HQ3h2X1dmMXpIU0FyLUxCUmFILWVKVEMwdHhJbkh6dERRUm9lRF81U3E0ZGtNRGY3d3ZNY2Nvamg0SkRDV1loT1pFWmphVlQ5cmJpR1VpSWEyMEZ0QlpwSFFKSVRDcEUtVXRDRmRhbk9pOWRkTmFuZHJVa0FBVExNbzQwamlGZGJsTEd6cUJRVTQ0dm53ZVlhSW40dVZWdmhuVzdZYnlnSkx5dkEtM0hnUHJ1NXlWTElldw?oc=5",
@@ -550,241 +470,6 @@
         "contentClass": "upahead_event",
         "displayUntil": 1796947200000,
         "archiveUntil": 1797552000000,
-        "retentionReason": "expiryAt",
-        "isVisible": true,
-        "isActionValid": true,
-        "withinSevenDayHorizon": true,
-        "plannerPastGraceHours": 6,
-        "plannerEligibleByLifecycle": true
-      }
-    },
-    {
-      "title": "OTT releases this week (December 3-4, 2026): Imtiaz Ali's 'O Saathi Re' to Suriya's 'Scene' and 'Panchaya",
-      "summary": "OTT releases this week (December 3-4, 2026): Imtiaz Ali's 'O Saathi Re' to Suriya's 'Scene' and 'Panchaya    The Times of India",
-      "url": "https://news.google.com/rss/articles/CBMiggNBVV95cUxPZHQ4VHpjZEp4WWc3RmFBa3l1aUp2Wk5acnhST1BFcVo3eDF5SlVxTDNmeVp0WGwydXpkckJWbXdMS1dBTk1MMElMQlQweU51bUxqWG8yeng2dGR1dGhvTjdTaXlsZ0ZVaWtvaVE3bk5scWE5d2x3MnRBMzY1eHlheXI1ZW1oVlhhQ0dtemZ1NzM0X3hGUlhKZzlWYUN4YlFkbkdpazlDYWtfQzl5NmVCbTFvVUYxbHJnSXV5WmR2bmtpWTVIY0FVSnM0dVM0bEpxYTFhRmtvTWtrZnc3dHA2T2FwaVRDbGNibEMwQnFMTFZQQS16dVB6WXdxT1VLTElHSkxTaUlzMUl2cDdtdEgyQlQybHJBU0NNbzVKa3l2ZkdLaEg1WUFFM1ZZREtSQ1h3RWxCekVJbF9QWEs4NzVyTDd1M1FrZTRDTzEtQlRSSERCSGZuSEdxZmhIMXRCb1psM2c0Y1FWYWJQQVc2cmltenJkUTc0X3JRZUFjVjU4blhZQdIBhwNBVV95cUxPQWpST1B5c1UzWHltV0dLQWo2Z3pkZDI5dEUzYXk1ZDVYbkp6WWdXRFQwT1hQM3RuQTNCT0NLWWsyQmVyRi1KZ041OGYxeEhLcWpJUm5IQ0hqSnNJS1VPMmszQUcxQlY5dkp2M01TTGVCaXJjcl81dDZTdzJIOGh6VkM5dEdNX2hJQXp3eTBrRjBOY0s4d3psTG5jRUlFX251UHNMcVZVOHItc1JYbTVnc3Y0YlYtTjF3RVVta0hjS1BkMmlUS0I2dGt5cEtZLWYxZ0lEVHd5anJwM1FfX1g2RVdzUTlwN0prNXJacEhUZGRYQ0ozTnB5aFdiWXloM3kyMFB0cmxhVF93TFFJUUE2MzRPVHh5NlhuRVk1SWlqdkEtYlpEbU1Pck84ZHBoNFFZVEN5eUo3Sy1YNWJocnA0SkNVdENrSWhiWkM2c00ydTN2M05ud0ppdjFPa2F1OFoxZkhaYWp3czJlWXFjN0NnVUlURGdFZVkxNF9mZkNmalNienphRzE4?oc=5",
-      "source": "The Times of India",
-      "sourceUrl": "https://timesofindia.indiatimes.com",
-      "sourceAuthority": "retailer_or_news",
-      "sourceGroup": "google_news",
-      "category": "movies",
-      "publishedAt": 1796344980000,
-      "eventStartAt": 1796256000000,
-      "eventEndAt": 1796428800000,
-      "expiryAt": 1796428800000,
-      "dateConfidence": "range",
-      "dateSource": "title_or_summary",
-      "datePrecision": "day",
-      "eventDateKey": "2026-12-03",
-      "acquisitionLocation": "India",
-      "city": null,
-      "region": "india",
-      "localityScore": 0.5,
-      "language": "en",
-      "id": "9910a9ff5c1defe9",
-      "suppressionReason": null,
-      "actionabilityScore": 0.5,
-      "plannerEligible": true,
-      "observedAt": 1796417318818,
-      "contentClass": "upahead_event",
-      "lifecycle": {
-        "contentClass": "upahead_event",
-        "displayUntil": 1796428800000,
-        "archiveUntil": 1797033600000,
-        "retentionReason": "expiryAt",
-        "isVisible": true,
-        "isActionValid": true,
-        "withinSevenDayHorizon": true,
-        "plannerPastGraceHours": 6,
-        "plannerEligibleByLifecycle": true
-      }
-    },
-    {
-      "title": "Bhopal Events Today 4 December 2026: Religious Gatherings, Trade Fair, Art Festival & Storytelling Fill the City - Dainik Jagran MP CG",
-      "summary": "Bhopal Events Today 4 December 2026: Religious Gatherings, Trade Fair, Art Festival & Storytelling Fill the City    Dainik Jagran MP CG",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNNXpJWDdZZV9RUjlWOXdXdXhLcEh6YVJrZmd4ZjVrX0Y3VHhUMVB3SGJmSWlTckUzWmstYm5lbWhaNWtNYXRhRFpzLXhRVmRDazMza2Q4WVM2d1hTa0Mxc3hFNXNrZER3OV84MmN3TWFVWnlOMTZWQVlkRWtqT2hEekM1RkRRMmxaSlFaaTVrZm5GaE5FNGRrZGVGNnRPTmJWY1VqVk9tbEdrVnUybkdaM2VYbFBaeDdlZTQw?oc=5",
-      "source": "Google News India Festivals",
-      "sourceGroup": "google_news",
-      "category": "festivals",
-      "publishedAt": 1796322610000,
-      "eventStartAt": 1796342400000,
-      "eventEndAt": null,
-      "expiryAt": 1796428800000,
-      "dateConfidence": "exact",
-      "dateSource": "title",
-      "city": null,
-      "region": "india",
-      "localityScore": 0.5,
-      "language": "en",
-      "id": "3cab914ccb9ab8be",
-      "suppressionReason": null,
-      "actionabilityScore": 0.5,
-      "plannerEligible": false,
-      "observedAt": 1796417318818,
-      "contentClass": "upahead_event",
-      "lifecycle": {
-        "contentClass": "upahead_event",
-        "displayUntil": 1796428800000,
-        "archiveUntil": 1797033600000,
-        "retentionReason": "expiryAt",
-        "isVisible": true,
-        "isActionValid": true,
-        "withinSevenDayHorizon": true,
-        "plannerPastGraceHours": 6,
-        "plannerEligibleByLifecycle": false
-      }
-    },
-    {
-      "title": "Salman Khan dismisses rumours that Maatrubhumi is postponed, says that the film will release on December 4 as planned",
-      "summary": "There were reports which claimed that Maatrubhumi: May War Rest in Peace will not hit theatres on December 4 and has been postponed.",
-      "url": "https://www.hindustantimes.com/entertainment/bollywood/salman-khan-dismisses-rumours-that-maatrubhumi-is-postponed-says-that-the-film-will-release-on-december-4-as-planned-101796314164409.html",
-      "source": "Hindustan Times Bollywood",
-      "sourceUrl": "https://www.hindustantimes.com/entertainment/bollywood/salman-khan-dismisses-rumours-that-maatrubhumi-is-postponed-says-that-the-film-will-release-on-december-4-as-planned-101796314164409.html",
-      "sourceAuthority": "retailer_or_news",
-      "sourceGroup": "hindustan_times",
-      "category": "movies",
-      "publishedAt": 1796314832000,
-      "eventStartAt": 1796342400000,
-      "eventEndAt": null,
-      "expiryAt": 1796428800000,
-      "dateConfidence": "inferred",
-      "dateSource": "title_or_summary",
-      "datePrecision": "day",
-      "eventDateKey": "2026-12-04",
-      "acquisitionLocation": "India",
-      "city": null,
-      "region": "india",
-      "localityScore": 0.5,
-      "language": "en",
-      "id": "45308ad961b8e022",
-      "suppressionReason": null,
-      "actionabilityScore": 0.5,
-      "plannerEligible": true,
-      "observedAt": 1796417318818,
-      "contentClass": "upahead_event",
-      "lifecycle": {
-        "contentClass": "upahead_event",
-        "displayUntil": 1796428800000,
-        "archiveUntil": 1797033600000,
-        "retentionReason": "expiryAt",
-        "isVisible": true,
-        "isActionValid": true,
-        "withinSevenDayHorizon": true,
-        "plannerPastGraceHours": 6,
-        "plannerEligibleByLifecycle": true
-      }
-    },
-    {
-      "title": "Exclusive| ‘Bulls**t’: Maatrubhumi director Apoorva Lakhia dismisses rumors; Salman Khan's war drama to release on December 4",
-      "summary": "Salman Khan’s Maatrubhumi: May War Rest in Peace is all set to release on December 4.",
-      "url": "https://www.hindustantimes.com/htcity/cinema/salman-khans-maatrubhumi-may-war-rest-in-peace-not-releasing-in-theatres-anymore-on-december-4-101796307738572.html",
-      "source": "Hindustan Times Bollywood",
-      "sourceUrl": "https://www.hindustantimes.com/htcity/cinema/salman-khans-maatrubhumi-may-war-rest-in-peace-not-releasing-in-theatres-anymore-on-december-4-101796307738572.html",
-      "sourceAuthority": "retailer_or_news",
-      "sourceGroup": "hindustan_times",
-      "category": "movies",
-      "publishedAt": 1796308425000,
-      "eventStartAt": 1796342400000,
-      "eventEndAt": null,
-      "expiryAt": 1796428800000,
-      "dateConfidence": "inferred",
-      "dateSource": "title_or_summary",
-      "datePrecision": "day",
-      "eventDateKey": "2026-12-04",
-      "acquisitionLocation": "India",
-      "city": null,
-      "region": "india",
-      "localityScore": 0.5,
-      "language": "en",
-      "id": "71d312fb47ecc35d",
-      "suppressionReason": null,
-      "actionabilityScore": 0.5,
-      "plannerEligible": true,
-      "observedAt": 1796417318818,
-      "contentClass": "upahead_event",
-      "lifecycle": {
-        "contentClass": "upahead_event",
-        "displayUntil": 1796428800000,
-        "archiveUntil": 1797033600000,
-        "retentionReason": "expiryAt",
-        "isVisible": true,
-        "isActionValid": true,
-        "withinSevenDayHorizon": true,
-        "plannerPastGraceHours": 6,
-        "plannerEligibleByLifecycle": true
-      }
-    },
-    {
-      "title": "This Week Malayalam OTT Releases (4 December) – Orijinal Streaming on ManoramaMAX, Prime Video, Lionsgate Play and More",
-      "summary": "This Week Malayalam OTT Releases (4 December) – Orijinal Streaming on ManoramaMAX, Prime Video, Lionsgate Play and More    Kerala TV",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPMmVHOExjX1NCaHphTy1fbHBnOUtnWFlNYmJQQ2dOMWF4S3VlSVp6Ym5IZTllYUNyTFRIYlNPM1U0YWVZX0tVSE91azZzYVh5WVg4ZEFia0Q4T2RLXzltS29YMmdtSldjUTlNaW1aNE90YnFmbGFNaXVEN0xOa1lJRnIwd9IBgwFBVV95cUxPMmVHOExjX1NCaHphTy1fbHBnOUtnWFlNYmJQQ2dOMWF4S3VlSVp6Ym5IZTllYUNyTFRIYlNPM1U0YWVZX0tVSE91azZzYVh5WVg4ZEFia0Q4T2RLXzltS29YMmdtSldjUTlNaW1aNE90YnFmbGFNaXVEN0xOa1lJRnIwdw?oc=5",
-      "source": "Kerala TV",
-      "sourceUrl": "https://www.keralatv.in",
-      "sourceAuthority": "retailer_or_news",
-      "sourceGroup": "google_news",
-      "category": "movies",
-      "publishedAt": 1796304425000,
-      "eventStartAt": 1796342400000,
-      "eventEndAt": null,
-      "expiryAt": 1796428800000,
-      "dateConfidence": "inferred",
-      "dateSource": "title_or_summary",
-      "datePrecision": "day",
-      "eventDateKey": "2026-12-04",
-      "acquisitionLocation": "India",
-      "city": "Kerala",
-      "region": "india",
-      "localityScore": 0.5,
-      "language": "en",
-      "id": "cecee9912e5cb9b9",
-      "suppressionReason": null,
-      "actionabilityScore": 0.5,
-      "plannerEligible": true,
-      "observedAt": 1796377230444,
-      "contentClass": "upahead_event",
-      "lifecycle": {
-        "contentClass": "upahead_event",
-        "displayUntil": 1796428800000,
-        "archiveUntil": 1797033600000,
-        "retentionReason": "expiryAt",
-        "isVisible": true,
-        "isActionValid": true,
-        "withinSevenDayHorizon": true,
-        "plannerPastGraceHours": 6,
-        "plannerEligibleByLifecycle": true
-      }
-    },
-    {
-      "title": "New Hindi and English Theatrical Releases December 4, 2026",
-      "summary": "New Hindi and English Theatrical Releases December 4, 2026    Baap of Movies",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5HcHhyeW5DX3NrQVdKRUh4ZG50bHZQXzYtaXpsLWdiRnZHcHpFaTlIVHp3SnZURWNzbzVUQWNnUWlRaUhPaU1HQ20yNzFxZHNCOERQdUlhWkpXTUdldHJiQjdkYnloMjl2bklFUDBfLXVXOE8yMElOQmtjTVZ4RGs?oc=5",
-      "source": "Baap of Movies",
-      "sourceUrl": "https://baapofmovies.com",
-      "sourceAuthority": "retailer_or_news",
-      "sourceGroup": "google_news",
-      "category": "movies",
-      "publishedAt": 1796295199000,
-      "eventStartAt": 1796342400000,
-      "eventEndAt": null,
-      "expiryAt": 1796428800000,
-      "dateConfidence": "exact",
-      "dateSource": "title_or_summary",
-      "datePrecision": "day",
-      "eventDateKey": "2026-12-04",
-      "acquisitionLocation": "India",
-      "city": null,
-      "region": "india",
-      "localityScore": 0.5,
-      "language": "en",
-      "id": "0f32f85025f33b5f",
-      "suppressionReason": null,
-      "actionabilityScore": 0.5,
-      "plannerEligible": true,
-      "observedAt": 1796417318818,
-      "contentClass": "upahead_event",
-      "lifecycle": {
-        "contentClass": "upahead_event",
-        "displayUntil": 1796428800000,
-        "archiveUntil": 1797033600000,
         "retentionReason": "expiryAt",
         "isVisible": true,
         "isActionValid": true,
@@ -934,7 +619,7 @@
       "suppressionReason": null,
       "actionabilityScore": 0.5,
       "plannerEligible": true,
-      "observedAt": 1796417318818,
+      "observedAt": 1796439263963,
       "contentClass": "upahead_event",
       "lifecycle": {
         "contentClass": "upahead_event",
@@ -1020,166 +705,6 @@
         "contentClass": "upahead_event",
         "displayUntil": 1797033600000,
         "archiveUntil": 1797638400000,
-        "retentionReason": "expiryAt",
-        "isVisible": true,
-        "isActionValid": true,
-        "withinSevenDayHorizon": true,
-        "plannerPastGraceHours": 6,
-        "plannerEligibleByLifecycle": true
-      }
-    },
-    {
-      "title": "Chaalchitra: The Sacred Frame OTT Release Date – Netflix to Stream the Series from 4 December in Hindi, Tamil and Telugu",
-      "summary": "Chaalchitra: The Sacred Frame OTT Release Date – Netflix to Stream the Series from 4 December in Hindi, Tamil and Telugu    Kerala TV",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNRXVzRFU1YVBBV0RqZ2NvazNzSEtMOF9UQXRlRFo4blpVVVdNdFpXYU9SYWhzZ1ZaNnZWS3FvbXVMZGxBelJISFBic2JCVURoOS1JcUkzLXBPODJvNDFicmp1MEY4Wjg5QVNKR2RiQUZlcU96MW9UdThMNFdyemRfckItd3PSAYoBQVVfeXFMUHgtV01jdV9nanZ4TGVvXzJOWkxzUy0tNW1fQVVFZVdoTmozNVVJbTJtZUtNUG1BbHcyWFZJTkVHNEw4cUZEekZtbG9EY29rMEN0aVVUaURONDZhdEhXVjZSSVk3VkQ5LUFVUXdlQTU1dDZjQ2ZVYjJmVkU3RzVudDI5dTc3dlltYXd3?oc=5",
-      "source": "Kerala TV",
-      "sourceUrl": "https://www.keralatv.in",
-      "sourceAuthority": "retailer_or_news",
-      "sourceGroup": "google_news",
-      "category": "movies",
-      "publishedAt": 1796222550000,
-      "eventStartAt": 1796342400000,
-      "eventEndAt": null,
-      "expiryAt": 1796428800000,
-      "dateConfidence": "inferred",
-      "dateSource": "title_or_summary",
-      "datePrecision": "day",
-      "eventDateKey": "2026-12-04",
-      "acquisitionLocation": "India",
-      "city": "Kerala",
-      "region": "india",
-      "localityScore": 0.5,
-      "language": "en",
-      "id": "894bd7f17b851130",
-      "suppressionReason": null,
-      "actionabilityScore": 0.5,
-      "plannerEligible": true,
-      "observedAt": 1796417318818,
-      "contentClass": "upahead_event",
-      "lifecycle": {
-        "contentClass": "upahead_event",
-        "displayUntil": 1796428800000,
-        "archiveUntil": 1797033600000,
-        "retentionReason": "expiryAt",
-        "isVisible": true,
-        "isActionValid": true,
-        "withinSevenDayHorizon": true,
-        "plannerPastGraceHours": 6,
-        "plannerEligibleByLifecycle": true
-      }
-    },
-    {
-      "title": "Theatre and OTT Releases This Week: Maatrubhumi vs Eetha, Vrushakarma, Train, Panchayat Season 5, Scene and More | Movies Releasing on December 4: Bollywood, Tamil, Telugu, Malayalam, Kannada and Hollywood | This Week's OTT Releases: Panc",
-      "summary": "Theatre and OTT Releases This Week: Maatrubhumi vs Eetha, Vrushakarma, Train, Panchayat Season 5, Scene and More | Movies Releasing on December 4: Bollywood, Tamil, Telugu, Malayalam, Kannada and Hollywood | This Week's OTT Releases: Panc    Filmibeat",
-      "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxPcXNPRFNsUC1XbEczNWphMVdJVDZXUDlNbkxGXzI2NXNMVDR1V3U1WW00MldtSXc1VFJsaDM0SGRiNDNqU3cxSVM3RjlqY1lySkhPVlR1N3dPajdVWGQ0cmJhRlE5YVp6blpLNnpPQXUtVjFQc0xINXc0WGFGWk9qenoyY21saEpHSkNnRzdJYjljZ1dRaFJQVjdUcVluMmJEb2haZC1uZkZGVGxLb18tRDR2aEtGNTZUR2JTWWZwc21hZ1RIQ3lTZ2VFMEh3alRFcXpMc1VSS0NsNGhCLXlvbGFoQmNYa3QtRFJwLUxFUnY3emlVTllyVGV0QV9HazRFbElYODZzdzQ?oc=5",
-      "source": "Filmibeat",
-      "sourceUrl": "https://www.filmibeat.com",
-      "sourceAuthority": "retailer_or_news",
-      "sourceGroup": "google_news",
-      "category": "movies",
-      "publishedAt": 1796222377000,
-      "eventStartAt": 1796342400000,
-      "eventEndAt": null,
-      "expiryAt": 1796428800000,
-      "dateConfidence": "inferred",
-      "dateSource": "title_or_summary",
-      "datePrecision": "day",
-      "eventDateKey": "2026-12-04",
-      "acquisitionLocation": "India",
-      "city": null,
-      "region": "india",
-      "localityScore": 0.5,
-      "language": "en",
-      "id": "d3e98d5a534c5c9d",
-      "suppressionReason": null,
-      "actionabilityScore": 0.5,
-      "plannerEligible": true,
-      "observedAt": 1796417318818,
-      "contentClass": "upahead_event",
-      "lifecycle": {
-        "contentClass": "upahead_event",
-        "displayUntil": 1796428800000,
-        "archiveUntil": 1797033600000,
-        "retentionReason": "expiryAt",
-        "isVisible": true,
-        "isActionValid": true,
-        "withinSevenDayHorizon": true,
-        "plannerPastGraceHours": 6,
-        "plannerEligibleByLifecycle": true
-      }
-    },
-    {
-      "title": "Your Weekend Watchlist Is Sorted: 5 Malayalam and Tamil OTT Releases Landing on December 4",
-      "summary": "Your Weekend Watchlist Is Sorted: 5 Malayalam and Tamil OTT Releases Landing on December 4    TechnoSports Media Group",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE56ejNkdGFNVURURTFNazZabl80SEYxSTVTdkhKMGhETG4yeHNabEVJMno2MXhDVzV4UHlrMzlhSkotZFpESEV6WjBfZW14MzZ4dVZrclhtRHY3ZzBjZWJzRQ?oc=5",
-      "source": "TechnoSports Media Group",
-      "sourceUrl": "https://technosports.co.in",
-      "sourceAuthority": "retailer_or_news",
-      "sourceGroup": "google_news",
-      "category": "movies",
-      "publishedAt": 1796220463000,
-      "eventStartAt": 1796342400000,
-      "eventEndAt": null,
-      "expiryAt": 1796428800000,
-      "dateConfidence": "inferred",
-      "dateSource": "title_or_summary",
-      "datePrecision": "day",
-      "eventDateKey": "2026-12-04",
-      "acquisitionLocation": "India",
-      "city": null,
-      "region": "india",
-      "localityScore": 0.5,
-      "language": "en",
-      "id": "c674e8f2e7b705e1",
-      "suppressionReason": null,
-      "actionabilityScore": 0.5,
-      "plannerEligible": true,
-      "observedAt": 1796417318818,
-      "contentClass": "upahead_event",
-      "lifecycle": {
-        "contentClass": "upahead_event",
-        "displayUntil": 1796428800000,
-        "archiveUntil": 1797033600000,
-        "retentionReason": "expiryAt",
-        "isVisible": true,
-        "isActionValid": true,
-        "withinSevenDayHorizon": true,
-        "plannerPastGraceHours": 6,
-        "plannerEligibleByLifecycle": true
-      }
-    },
-    {
-      "title": "OTT Releases This Week (December 2–4, 2026): Hindi, South & English Movies and Series To Watch on Netflix, Prime Video, JioHotstar & More",
-      "summary": "OTT Releases This Week (December 2–4, 2026): Hindi, South & English Movies and Series To Watch on Netflix, Prime Video, JioHotstar & More    IWMBuzz",
-      "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxOOWNTT1ZKeGVSMHZCNGxSUF9IYjlVRm9hbVVISzUta3pkdmtBZERSMklsOUxrYmVGX3JJeHlEYlNqeW9CRVhTaXZWcnVwNFFRM1JyZFlXRUtmRGluWV85Z05TSnFLWFVkWU5zSmQwOHd3dm9WTkNQUVN4MnozdnpRQUk3WkVjbjQyQjBhbjU0SWhBRDhEM3JDb3pfLUszNnlKalVEZnYxSEJLUmF6cDNOTV9XNDZIVmZCOGNodTZ3bThOTTFZTUJMTUVKYVRVaXRBV0FfLWVycnlTOFZYcFMxeWtsd2E0OUZPRlhkUVczSXhiMVI4YlFucTh0ek9vc1RBWkJMYTZ1eHk4SmRCX1ZR?oc=5",
-      "source": "IWMBuzz",
-      "sourceUrl": "https://www.iwmbuzz.com",
-      "sourceAuthority": "retailer_or_news",
-      "sourceGroup": "google_news",
-      "category": "movies",
-      "publishedAt": 1796218251000,
-      "eventStartAt": 1796169600000,
-      "eventEndAt": 1796428800000,
-      "expiryAt": 1796428800000,
-      "dateConfidence": "range",
-      "dateSource": "title_or_summary",
-      "datePrecision": "day",
-      "eventDateKey": "2026-12-02",
-      "acquisitionLocation": "India",
-      "city": null,
-      "region": "india",
-      "localityScore": 0.5,
-      "language": "en",
-      "id": "c84af3bc641a0235",
-      "suppressionReason": null,
-      "actionabilityScore": 0.5,
-      "plannerEligible": true,
-      "observedAt": 1796417318818,
-      "contentClass": "upahead_event",
-      "lifecycle": {
-        "contentClass": "upahead_event",
-        "displayUntil": 1796428800000,
-        "archiveUntil": 1797033600000,
         "retentionReason": "expiryAt",
         "isVisible": true,
         "isActionValid": true,
@@ -1389,46 +914,6 @@
       }
     },
     {
-      "title": "Suriya’s blockbuster Scene to stream on Netflix from December 4 after  ₹268 crore worldwide box office run",
-      "summary": "Scene will premiere on Netflix on December 4, almost a month after its theatrical release on November 6.",
-      "url": "https://www.hindustantimes.com/entertainment/tamil-cinema/suriya-blockbuster-scene-to-stream-on-netflix-from-december-4-after-268-crore-worldwide-box-office-run-ott-release-date-announced-101796111282175.html",
-      "source": "Hindustan Times Tamil",
-      "sourceUrl": "https://www.hindustantimes.com/entertainment/tamil-cinema/suriya-blockbuster-scene-to-stream-on-netflix-from-december-4-after-268-crore-worldwide-box-office-run-ott-release-date-announced-101796111282175.html",
-      "sourceAuthority": "retailer_or_news",
-      "sourceGroup": "hindustan_times",
-      "category": "movies",
-      "publishedAt": 1796113824000,
-      "eventStartAt": 1796342400000,
-      "eventEndAt": null,
-      "expiryAt": 1796428800000,
-      "dateConfidence": "inferred",
-      "dateSource": "title_or_summary",
-      "datePrecision": "day",
-      "eventDateKey": "2026-12-04",
-      "acquisitionLocation": "India",
-      "city": null,
-      "region": "india",
-      "localityScore": 0.5,
-      "language": "en",
-      "id": "c3339c23c8e6799c",
-      "suppressionReason": null,
-      "actionabilityScore": 0.5,
-      "plannerEligible": true,
-      "observedAt": 1796224059958,
-      "contentClass": "upahead_event",
-      "lifecycle": {
-        "contentClass": "upahead_event",
-        "displayUntil": 1796428800000,
-        "archiveUntil": 1797033600000,
-        "retentionReason": "expiryAt",
-        "isVisible": true,
-        "isActionValid": true,
-        "withinSevenDayHorizon": true,
-        "plannerPastGraceHours": 6,
-        "plannerEligibleByLifecycle": true
-      }
-    },
-    {
       "title": "December 2026 Calendar For Movies And OTT: Every Big Release From Dec 1 To 31 You Can't Miss",
       "summary": "December 2026 Calendar For Movies And OTT: Every Big Release From Dec 1 To 31 You Can't Miss    Herzindagi",
       "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNMDEyWjJZUXFXYTJsQVgzMmJlSDczS3lvY3FQNmRfUW5SVGtxbmIzVEVNa1hlN0FIWnhLVGJCdG1CTU9QMVpXS3dlNDRXQmtDOUZDM001TUdnSTQta1hQaGthMWI3MkZyeXFjTWdnOVUtWXpSNFNXRHlZaTZhS0haU1R5U2E3NFZrSEVnSlNEclMySzlmbUJia3lPT0pPdmJfSVRuQ3NuRUVfODJJeVBFRWs0SEZqbl9TWU9hcDBHUUFoM1hRMFNYUnNYWEs2ZVRDX2NvNWwtc9IB3gFBVV95cUxOTWlLeDViNjloMkVCbER2VUUtMjN2WEh3aFJKWm9rR1ZvS241MzNMYTRUTlJKNVNTOXNJaVZsSkxFWEJad0VlUEVsQ3NVQkxnRTRtS0w4MzFFRXBmRUdfRERxU2thcENMX0xDU05xSjZjSjNTcVpaMWM4YnBTV0RydEoxX0RCOGVzUUJVbXBXMW9memdWdUJGbU11Tk5oRU1DVUR6eGpaenp2bGNOSGhZSkgwanQwN1Fva0Zfd2NHcmtzOUdDdE9IQVBuZEtvTDYzTERPSTA5MmxXaWRoTVE?oc=5",
@@ -1460,46 +945,6 @@
         "contentClass": "upahead_event",
         "displayUntil": 1798761600000,
         "archiveUntil": 1799366400000,
-        "retentionReason": "expiryAt",
-        "isVisible": true,
-        "isActionValid": true,
-        "withinSevenDayHorizon": true,
-        "plannerPastGraceHours": 6,
-        "plannerEligibleByLifecycle": true
-      }
-    },
-    {
-      "title": "DeSu7 OTT Release Date: Dev and Subhashree Ganguly’s Bengali Action Drama to Stream on Sony LIV from December 4",
-      "summary": "DeSu7 OTT Release Date: Dev and Subhashree Ganguly’s Bengali Action Drama to Stream on Sony LIV from December 4    Kerala TV",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBhQVU2bXpTbGpvamMyNEt2NTVkdlFkclBjWkFFQVJ5T2ZQWTdSWTVITkVENE52dy11R2JFeHR0bUJrNjhFbEplUHpmc0R3bklRQlBEem1UaUcwYnZKMnZyWmVGTW9DeDVXRjk1SV9RcW1uNzZL0gF0QVVfeXFMUGFBVTZtelNsam9qYzI0S3Y1NWR2UWRyUGNaQUVBUnlPZlBZN1JZNUhORUQ0TnZ3LXVHYkV4dHRtQms2OEVsSmVQemZzRHduSVFCUER6bVRpRzBidkoydnJaZUZNb0N4NVdGOTVJX1FxbW43Nks?oc=5",
-      "source": "Kerala TV",
-      "sourceUrl": "https://www.keralatv.in",
-      "sourceAuthority": "retailer_or_news",
-      "sourceGroup": "google_news",
-      "category": "movies",
-      "publishedAt": 1796102484000,
-      "eventStartAt": 1796342400000,
-      "eventEndAt": null,
-      "expiryAt": 1796428800000,
-      "dateConfidence": "inferred",
-      "dateSource": "title_or_summary",
-      "datePrecision": "day",
-      "eventDateKey": "2026-12-04",
-      "acquisitionLocation": "India",
-      "city": "Kerala",
-      "region": "india",
-      "localityScore": 0.5,
-      "language": "en",
-      "id": "bbfc422ca0b0ad69",
-      "suppressionReason": null,
-      "actionabilityScore": 0.5,
-      "plannerEligible": true,
-      "observedAt": 1796318290551,
-      "contentClass": "upahead_event",
-      "lifecycle": {
-        "contentClass": "upahead_event",
-        "displayUntil": 1796428800000,
-        "archiveUntil": 1797033600000,
         "retentionReason": "expiryAt",
         "isVisible": true,
         "isActionValid": true,
@@ -1669,46 +1114,6 @@
       }
     },
     {
-      "title": "Scene OTT release: Suriya's film to stream on Netflix from December 4",
-      "summary": "Scene OTT release: Suriya's film to stream on Netflix from December 4    Movie Crow",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPUThNR0hDd0N6dkJia0RIRmktQVRqek5PZUR2VTM5dmFYb3ZCLUFNeWs3RTZUX3V1aE1zanpfb3RYSXg1QTJpenk0dFJqOElhRDBOVlhXSkxieFh4bTFvd3Iydjhqcklvc0ZLSERBdW5CcG1IanoyVnJmRnhSczFDU0lhelV4dHBmM0JSVjlhSVAzNHNKS2s5bERNU2h4dFp6RVdiSUZLUQ?oc=5",
-      "source": "Movie Crow",
-      "sourceUrl": "https://www.moviecrow.com",
-      "sourceAuthority": "retailer_or_news",
-      "sourceGroup": "google_news",
-      "category": "movies",
-      "publishedAt": 1796037547000,
-      "eventStartAt": 1796342400000,
-      "eventEndAt": null,
-      "expiryAt": 1796428800000,
-      "dateConfidence": "inferred",
-      "dateSource": "title_or_summary",
-      "datePrecision": "day",
-      "eventDateKey": "2026-12-04",
-      "acquisitionLocation": "India",
-      "city": null,
-      "region": "india",
-      "localityScore": 0.5,
-      "language": "en",
-      "id": "81826ae6d14cbcc0",
-      "suppressionReason": null,
-      "actionabilityScore": 0.5,
-      "plannerEligible": true,
-      "observedAt": 1796417318818,
-      "contentClass": "upahead_event",
-      "lifecycle": {
-        "contentClass": "upahead_event",
-        "displayUntil": 1796428800000,
-        "archiveUntil": 1797033600000,
-        "retentionReason": "expiryAt",
-        "isVisible": true,
-        "isActionValid": true,
-        "withinSevenDayHorizon": true,
-        "plannerPastGraceHours": 6,
-        "plannerEligibleByLifecycle": true
-      }
-    },
-    {
       "title": "OTT Releases This Week (Nov 30–Dec 6): New Movies and Web Series to Watch",
       "summary": "OTT Releases This Week (Nov 30–Dec 6): New Movies and Web Series to Watch    Sakshi Post",
       "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOUWtSeDg3UmY4ekFIUmluRno2cURDU2xOWmQ3QWs2WVRJT1BxSUFoX1QzdVJQaWk4cjA5Qzkwa2lTWEpfcUhvaHBDRnhBRTFHWWVTZ1hjdU1PNGFHaFFNUjY4S1VQbjdxbVhnU2praXI5V0pGcWFpZFF1NlBLNlRXR0NOQkZsTFU0dlhCWFNDMVdyOVFrN1NwamRfdkdaNjRaVlJ0R09ESUNJV3oxT3J0RFFkekFVUQ?oc=5",
@@ -1740,86 +1145,6 @@
         "contentClass": "upahead_event",
         "displayUntil": 1796601600000,
         "archiveUntil": 1797206400000,
-        "retentionReason": "expiryAt",
-        "isVisible": true,
-        "isActionValid": true,
-        "withinSevenDayHorizon": true,
-        "plannerPastGraceHours": 6,
-        "plannerEligibleByLifecycle": true
-      }
-    },
-    {
-      "title": "Scene OTT Release Date: Suriya Film on Netflix, Dec 4",
-      "summary": "Scene OTT Release Date: Suriya Film on Netflix, Dec 4    Baap of Movies",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9PMENaVmZZQUwtbkJ3TEVWc0c0dWRVQS1PdWdkcWxiQzZ5R0c3T1NtNFRycWZCNENxMnRITEoxaFp1Y2lCSHFiLU9XcnBrbnpCVExKSFFHZlFJOUNw?oc=5",
-      "source": "Baap of Movies",
-      "sourceUrl": "https://baapofmovies.com",
-      "sourceAuthority": "retailer_or_news",
-      "sourceGroup": "google_news",
-      "category": "movies",
-      "publishedAt": 1795964924000,
-      "eventStartAt": 1796342400000,
-      "eventEndAt": null,
-      "expiryAt": 1796428800000,
-      "dateConfidence": "inferred",
-      "dateSource": "title_or_summary",
-      "datePrecision": "day",
-      "eventDateKey": "2026-12-04",
-      "acquisitionLocation": "India",
-      "city": null,
-      "region": "india",
-      "localityScore": 0.5,
-      "language": "en",
-      "id": "819037602d9e2032",
-      "suppressionReason": null,
-      "actionabilityScore": 0.5,
-      "plannerEligible": true,
-      "observedAt": 1796318290551,
-      "contentClass": "upahead_event",
-      "lifecycle": {
-        "contentClass": "upahead_event",
-        "displayUntil": 1796428800000,
-        "archiveUntil": 1797033600000,
-        "retentionReason": "expiryAt",
-        "isVisible": true,
-        "isActionValid": true,
-        "withinSevenDayHorizon": true,
-        "plannerPastGraceHours": 6,
-        "plannerEligibleByLifecycle": true
-      }
-    },
-    {
-      "title": "Secret Soldier OTT Release Date Confirmed, Movie to Stream on Sun NXT From 4 December as Next Week Releases",
-      "summary": "Secret Soldier OTT Release Date Confirmed, Movie to Stream on Sun NXT From 4 December as Next Week Releases    Kerala TV",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFB1dzM1a3lLVU11RGtXTW1QMEc2cDJwVFhucEpZODZmdEQ2NEVJLXMyMVFnS1ZKU01CTjh0Um82WmRvMHFPMDEzc3dWal9uTzhxRmEzU0pZSWVoNmlSWlpadDh1NXN6OVRHSHlNR3hrQXVTUdIBd0FVX3lxTE5SYmFxUkVTLUNyM1diNldfbm1RUXlQdC1rdkw0dUtnOVFlTWxwUWptRTNJN3FnVmVITEdDTkJlY0ZxZElUalNDT0Z0Zm5PdEtTUVZ4a016MUphU1RDU2FlOVkxeEM4aWpIWmNNZ3JRZkJ6VEJKZlJZ?oc=5",
-      "source": "Kerala TV",
-      "sourceUrl": "https://www.keralatv.in",
-      "sourceAuthority": "retailer_or_news",
-      "sourceGroup": "google_news",
-      "category": "movies",
-      "publishedAt": 1795958948000,
-      "eventStartAt": 1796342400000,
-      "eventEndAt": null,
-      "expiryAt": 1796428800000,
-      "dateConfidence": "inferred",
-      "dateSource": "title_or_summary",
-      "datePrecision": "day",
-      "eventDateKey": "2026-12-04",
-      "acquisitionLocation": "India",
-      "city": "Kerala",
-      "region": "india",
-      "localityScore": 0.5,
-      "language": "en",
-      "id": "f4a8f78f3525d6c6",
-      "suppressionReason": null,
-      "actionabilityScore": 0.5,
-      "plannerEligible": true,
-      "observedAt": 1796026984238,
-      "contentClass": "upahead_event",
-      "lifecycle": {
-        "contentClass": "upahead_event",
-        "displayUntil": 1796428800000,
-        "archiveUntil": 1797033600000,
         "retentionReason": "expiryAt",
         "isVisible": true,
         "isActionValid": true,
@@ -1984,46 +1309,6 @@
       }
     },
     {
-      "title": "Salman Khan says there's ‘no way’ Maatrubhumi would clash with Shah Rukh Khan and Suhana's King; okay to face off Avengers Doomsday, Dune 3",
-      "summary": "Salman Khan explained why he wanted Maatrubhumi to release on December 4 and stated that he did not want to clash with some Indian films.",
-      "url": "https://www.hindustantimes.com/entertainment/bollywood/salman-khan-says-theres-no-way-maatrubhumi-would-clash-with-shah-rukh-khan-and-suhanas-king-okay-to-face-off-avengers-doomsday-dune-3-101795231462010.html",
-      "source": "Hindustan Times Bollywood",
-      "sourceUrl": "https://www.hindustantimes.com/entertainment/bollywood/salman-khan-says-theres-no-way-maatrubhumi-would-clash-with-shah-rukh-khan-and-suhanas-king-okay-to-face-off-avengers-doomsday-dune-3-101795231462010.html",
-      "sourceAuthority": "retailer_or_news",
-      "sourceGroup": "hindustan_times",
-      "category": "movies",
-      "publishedAt": 1795233153000,
-      "eventStartAt": 1796342400000,
-      "eventEndAt": null,
-      "expiryAt": 1796428800000,
-      "dateConfidence": "inferred",
-      "dateSource": "title_or_summary",
-      "datePrecision": "day",
-      "eventDateKey": "2026-12-04",
-      "acquisitionLocation": "India",
-      "city": null,
-      "region": "india",
-      "localityScore": 0.5,
-      "language": "en",
-      "id": "90dac37d197767d4",
-      "suppressionReason": null,
-      "actionabilityScore": 0.3,
-      "plannerEligible": false,
-      "observedAt": 1795390590021,
-      "contentClass": "upahead_event",
-      "lifecycle": {
-        "contentClass": "upahead_event",
-        "displayUntil": 1796428800000,
-        "archiveUntil": 1797033600000,
-        "retentionReason": "expiryAt",
-        "isVisible": true,
-        "isActionValid": true,
-        "withinSevenDayHorizon": true,
-        "plannerPastGraceHours": 6,
-        "plannerEligibleByLifecycle": false
-      }
-    },
-    {
       "title": "Mr Bhaarath Movie Theatrical Release on 11 December 2026; JioHotstar Secures OTT Rights and Star Vijay Acquires Satellite Rights",
       "summary": "Mr Bhaarath Movie Theatrical Release on 11 December 2026; JioHotstar Secures OTT Rights and Star Vijay Acquires Satellite Rights    Kerala TV",
       "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBhbHg3VFVFZ1pqUkdoOU1vSVRxU3JqZG1VVUo2bmVJMEhYN2dOX29nWldMS21Rc2R4VHhNbWRxWFJHRl92NjF1T19EWHE2R2xTbHVpejhHTllIeUExakh2djQzc0hBNzQ5c1hKdVNGbWxmemPSAXhBVV95cUxOYXdTN0QwazgwaVROMi0yM19BcG9VRFdINTJia01TS05jcERaSEtCdndyamZNYU1NenBCMUZxekw0NV9iVC1yTDhhM1NPRktodEhGcXZHZFpzWGtPeDhYeTJ2Xy1GQWFOTG0wZHgxT2ZRMFpTSVFoVWc?oc=5",
@@ -2055,46 +1340,6 @@
         "contentClass": "upahead_event",
         "displayUntil": 1797033600000,
         "archiveUntil": 1797638400000,
-        "retentionReason": "expiryAt",
-        "isVisible": true,
-        "isActionValid": true,
-        "withinSevenDayHorizon": true,
-        "plannerPastGraceHours": 6,
-        "plannerEligibleByLifecycle": false
-      }
-    },
-    {
-      "title": "Dalimb OTT Release Date Confirmed – Jitendra Kumar’s Psychological Thriller Premieres on ZEE5 on 04 December 2026",
-      "summary": "Dalimb OTT Release Date Confirmed – Jitendra Kumar’s Psychological Thriller Premieres on ZEE5 on 04 December 2026    Kerala TV",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5rOU9OLUJsUFhBWDNnMmdqZEtDOFhaTjJkcWw4N2h4TkJkS0ZwVXBQS01SVGtwcmxEbU9xOFJBMHdSOWJnLXFVNWdtVkJDWVR3WDFNUTAtMGQybW12eGJlQW5zcEMwVjZWclN4a1hoVkhwdldIR0Vn0gF8QVVfeXFMUHM0bWdnazFEeW1FMmozZHlVRk13cUlVeFNFTTJISGxZUm1IVVl0MC05MTFXLUREWEt4QnVRSHNZRFo2NmdUbVBKQU1oaDNRbU9HU1IxbXJBOWZfV1p0RjhRZXdKTTBpNFpnSHRaemNfUU90YnYtOE1OX2Z4dA?oc=5",
-      "source": "Kerala TV",
-      "sourceUrl": "https://www.keralatv.in",
-      "sourceAuthority": "retailer_or_news",
-      "sourceGroup": "google_news",
-      "category": "movies",
-      "publishedAt": 1795011418000,
-      "eventStartAt": 1796342400000,
-      "eventEndAt": null,
-      "expiryAt": 1796428800000,
-      "dateConfidence": "exact",
-      "dateSource": "title_or_summary",
-      "datePrecision": "day",
-      "eventDateKey": "2026-12-04",
-      "acquisitionLocation": "India",
-      "city": "Kerala",
-      "region": "india",
-      "localityScore": 0.5,
-      "language": "en",
-      "id": "4edf21cb418d1d11",
-      "suppressionReason": null,
-      "actionabilityScore": 0.5,
-      "plannerEligible": false,
-      "observedAt": 1795595476414,
-      "contentClass": "upahead_event",
-      "lifecycle": {
-        "contentClass": "upahead_event",
-        "displayUntil": 1796428800000,
-        "archiveUntil": 1797033600000,
         "retentionReason": "expiryAt",
         "isVisible": true,
         "isActionValid": true,
@@ -2384,50 +1629,6 @@
       }
     },
     {
-      "id": "3654f2a2c536699ae059b429",
-      "title": "Spacetoon Concert – Muscat",
-      "url": "https://experienceoman.om/events/spacetoon-concert-muscat",
-      "source": "Experience Oman",
-      "sourceUrl": "https://experienceoman.om/events/spacetoon-concert-muscat",
-      "sourceGroup": "oman-calendar",
-      "sourceAuthority": "official",
-      "city": "Muscat",
-      "region": "oman",
-      "localityScore": 1,
-      "affectedLocations": [
-        "Muscat"
-      ],
-      "category": "events",
-      "publishedAt": null,
-      "observedAt": 1796377230444,
-      "dateSource": "structured_source",
-      "dateConfidence": "exact",
-      "suppressionReason": null,
-      "displayEligible": true,
-      "actionabilityScore": 0.8,
-      "language": "en",
-      "eventStartAt": 1796410800000,
-      "eventEndAt": 1796425200000,
-      "expiryAt": 1796425200000,
-      "datePrecision": "time",
-      "eventDateKey": "2026-12-04",
-      "venue": "Madinat Al Irfan Theater, Oman Convention & Exhibition Centre (OCEC)",
-      "summary": "Get ready for a magical evening with Rasha Rizk, the legendary Golden Voice of Spacetoon! Relive the golden days of childhood through iconic songs, unforgettable memories, and beloved childhood anthems in a nostalgic concert filled with music, emotion, and joy.",
-      "plannerEligible": true,
-      "contentClass": "upahead_event",
-      "lifecycle": {
-        "contentClass": "upahead_event",
-        "displayUntil": 1796425200000,
-        "archiveUntil": 1797030000000,
-        "retentionReason": "expiryAt",
-        "isVisible": true,
-        "isActionValid": true,
-        "withinSevenDayHorizon": true,
-        "plannerPastGraceHours": 6,
-        "plannerEligibleByLifecycle": true
-      }
-    },
-    {
       "id": "4a39ac1000f50575618fbff9",
       "title": "Beach Resin Art",
       "url": "https://chennai2go.in/event/beach-resin-art-20261129-4b53d9",
@@ -2635,7 +1836,7 @@
       ],
       "category": "events",
       "publishedAt": null,
-      "observedAt": 1796417318818,
+      "observedAt": 1796439263963,
       "dateSource": "structured_source",
       "dateConfidence": "exact",
       "suppressionReason": null,
@@ -3015,7 +2216,7 @@
       ],
       "category": "events",
       "publishedAt": null,
-      "observedAt": 1796417318818,
+      "observedAt": 1796439263963,
       "dateSource": "structured_source",
       "dateConfidence": "exact",
       "suppressionReason": null,
@@ -3063,7 +2264,7 @@
       ],
       "category": "events",
       "publishedAt": null,
-      "observedAt": 1796417318818,
+      "observedAt": 1796439263963,
       "dateSource": "structured_source",
       "dateConfidence": "exact",
       "suppressionReason": null,
@@ -3111,7 +2312,7 @@
       ],
       "category": "events",
       "publishedAt": null,
-      "observedAt": 1796417318818,
+      "observedAt": 1796439263963,
       "dateSource": "structured_source",
       "dateConfidence": "exact",
       "suppressionReason": null,
@@ -3159,7 +2360,7 @@
       ],
       "category": "events",
       "publishedAt": null,
-      "observedAt": 1796417318818,
+      "observedAt": 1796439263963,
       "dateSource": "structured_source",
       "dateConfidence": "exact",
       "suppressionReason": null,
@@ -3207,7 +2408,7 @@
       ],
       "category": "events",
       "publishedAt": null,
-      "observedAt": 1796417318818,
+      "observedAt": 1796439263963,
       "dateSource": "structured_source",
       "dateConfidence": "exact",
       "suppressionReason": null,
@@ -3255,7 +2456,7 @@
       ],
       "category": "events",
       "publishedAt": null,
-      "observedAt": 1796417318818,
+      "observedAt": 1796439263963,
       "dateSource": "structured_source",
       "dateConfidence": "exact",
       "suppressionReason": null,
@@ -3347,7 +2548,7 @@
       ],
       "category": "events",
       "publishedAt": null,
-      "observedAt": 1796417318818,
+      "observedAt": 1796439263963,
       "dateSource": "structured_source",
       "dateConfidence": "exact",
       "suppressionReason": null,
@@ -3395,7 +2596,7 @@
       ],
       "category": "events",
       "publishedAt": null,
-      "observedAt": 1796417318818,
+      "observedAt": 1796439263963,
       "dateSource": "structured_source",
       "dateConfidence": "exact",
       "suppressionReason": null,
@@ -3443,7 +2644,7 @@
       ],
       "category": "events",
       "publishedAt": null,
-      "observedAt": 1796417318818,
+      "observedAt": 1796439263963,
       "dateSource": "structured_source",
       "dateConfidence": "exact",
       "suppressionReason": null,
@@ -3491,7 +2692,7 @@
       ],
       "category": "events",
       "publishedAt": null,
-      "observedAt": 1796417318818,
+      "observedAt": 1796439263963,
       "dateSource": "structured_source",
       "dateConfidence": "exact",
       "suppressionReason": null,
@@ -3587,7 +2788,7 @@
       ],
       "category": "events",
       "publishedAt": null,
-      "observedAt": 1796417318818,
+      "observedAt": 1796439263963,
       "dateSource": "structured_source",
       "dateConfidence": "exact",
       "suppressionReason": null,
@@ -3635,7 +2836,7 @@
       ],
       "category": "events",
       "publishedAt": null,
-      "observedAt": 1796417318818,
+      "observedAt": 1796439263963,
       "dateSource": "structured_source",
       "dateConfidence": "exact",
       "suppressionReason": null,
@@ -3683,7 +2884,7 @@
       ],
       "category": "events",
       "publishedAt": null,
-      "observedAt": 1796417318818,
+      "observedAt": 1796439263963,
       "dateSource": "structured_source",
       "dateConfidence": "exact",
       "suppressionReason": null,
@@ -3731,7 +2932,7 @@
       ],
       "category": "events",
       "publishedAt": null,
-      "observedAt": 1796417318818,
+      "observedAt": 1796439263963,
       "dateSource": "structured_source",
       "dateConfidence": "exact",
       "suppressionReason": null,
@@ -3779,7 +2980,7 @@
       ],
       "category": "events",
       "publishedAt": null,
-      "observedAt": 1796417318818,
+      "observedAt": 1796439263963,
       "dateSource": "structured_source",
       "dateConfidence": "exact",
       "suppressionReason": null,
@@ -3827,7 +3028,7 @@
       ],
       "category": "events",
       "publishedAt": null,
-      "observedAt": 1796417318818,
+      "observedAt": 1796439263963,
       "dateSource": "structured_source",
       "dateConfidence": "exact",
       "suppressionReason": null,
@@ -3875,7 +3076,7 @@
       ],
       "category": "events",
       "publishedAt": null,
-      "observedAt": 1796417318818,
+      "observedAt": 1796439263963,
       "dateSource": "structured_source",
       "dateConfidence": "exact",
       "suppressionReason": null,
@@ -3923,7 +3124,7 @@
       ],
       "category": "events",
       "publishedAt": null,
-      "observedAt": 1796417318818,
+      "observedAt": 1796439263963,
       "dateSource": "structured_source",
       "dateConfidence": "exact",
       "suppressionReason": null,
@@ -3971,7 +3172,7 @@
       ],
       "category": "events",
       "publishedAt": null,
-      "observedAt": 1796417318818,
+      "observedAt": 1796439263963,
       "dateSource": "structured_source",
       "dateConfidence": "exact",
       "suppressionReason": null,
@@ -4019,7 +3220,7 @@
       ],
       "category": "events",
       "publishedAt": null,
-      "observedAt": 1796417318818,
+      "observedAt": 1796439263963,
       "dateSource": "structured_source",
       "dateConfidence": "exact",
       "suppressionReason": null,
@@ -4067,7 +3268,7 @@
       ],
       "category": "events",
       "publishedAt": null,
-      "observedAt": 1796417318818,
+      "observedAt": 1796439263963,
       "dateSource": "structured_source",
       "dateConfidence": "exact",
       "suppressionReason": null,
@@ -4115,7 +3316,7 @@
       ],
       "category": "events",
       "publishedAt": null,
-      "observedAt": 1796417318818,
+      "observedAt": 1796439263963,
       "dateSource": "structured_source",
       "dateConfidence": "exact",
       "suppressionReason": null,
@@ -4159,7 +3360,7 @@
       ],
       "category": "events",
       "publishedAt": null,
-      "observedAt": 1796417318818,
+      "observedAt": 1796439263963,
       "dateSource": "structured_source",
       "dateConfidence": "exact",
       "suppressionReason": null,
@@ -4207,7 +3408,7 @@
       ],
       "category": "events",
       "publishedAt": null,
-      "observedAt": 1796417318818,
+      "observedAt": 1796439263963,
       "dateSource": "structured_source",
       "dateConfidence": "exact",
       "suppressionReason": null,
@@ -4255,7 +3456,7 @@
       ],
       "category": "events",
       "publishedAt": null,
-      "observedAt": 1796417318818,
+      "observedAt": 1796439263963,
       "dateSource": "structured_source",
       "dateConfidence": "exact",
       "suppressionReason": null,
@@ -4303,7 +3504,7 @@
       ],
       "category": "events",
       "publishedAt": null,
-      "observedAt": 1796417318818,
+      "observedAt": 1796439263963,
       "dateSource": "structured_source",
       "dateConfidence": "exact",
       "suppressionReason": null,
@@ -4351,7 +3552,7 @@
       ],
       "category": "events",
       "publishedAt": null,
-      "observedAt": 1796417318818,
+      "observedAt": 1796439263963,
       "dateSource": "structured_source",
       "dateConfidence": "exact",
       "suppressionReason": null,
@@ -4399,7 +3600,7 @@
       ],
       "category": "events",
       "publishedAt": null,
-      "observedAt": 1796417318818,
+      "observedAt": 1796439263963,
       "dateSource": "structured_source",
       "dateConfidence": "exact",
       "suppressionReason": null,
@@ -4447,7 +3648,7 @@
       ],
       "category": "events",
       "publishedAt": null,
-      "observedAt": 1796417318818,
+      "observedAt": 1796439263963,
       "dateSource": "structured_source",
       "dateConfidence": "exact",
       "suppressionReason": null,
@@ -4495,7 +3696,7 @@
       ],
       "category": "events",
       "publishedAt": null,
-      "observedAt": 1796417318818,
+      "observedAt": 1796439263963,
       "dateSource": "structured_source",
       "dateConfidence": "exact",
       "suppressionReason": null,
@@ -4543,7 +3744,7 @@
       ],
       "category": "events",
       "publishedAt": null,
-      "observedAt": 1796417318818,
+      "observedAt": 1796439263963,
       "dateSource": "structured_source",
       "dateConfidence": "exact",
       "suppressionReason": null,
@@ -4639,7 +3840,7 @@
       ],
       "category": "events",
       "publishedAt": null,
-      "observedAt": 1796417318818,
+      "observedAt": 1796439263963,
       "dateSource": "structured_source",
       "dateConfidence": "exact",
       "suppressionReason": null,
@@ -4666,11 +3867,155 @@
         "plannerPastGraceHours": 6,
         "plannerEligibleByLifecycle": true
       }
+    },
+    {
+      "id": "8d4e4014f59e6044eb1c904a",
+      "title": "UWA India Chennai Campus Counseling Session",
+      "url": "https://chennai2go.in/event/uwa-india-chennai-campus-counseling-session-20261205-444c3c",
+      "source": "chennai2go",
+      "sourceUrl": "https://chennai2go.in/event/uwa-india-chennai-campus-counseling-session-20261205-444c3c",
+      "sourceGroup": "chennai-calendar",
+      "sourceAuthority": "event_listing",
+      "city": "Chennai",
+      "region": "tn",
+      "localityScore": 1,
+      "affectedLocations": [
+        "Chennai"
+      ],
+      "category": "events",
+      "publishedAt": null,
+      "observedAt": 1796439263963,
+      "dateSource": "structured_source",
+      "dateConfidence": "exact",
+      "suppressionReason": null,
+      "displayEligible": true,
+      "actionabilityScore": 0.8,
+      "language": "en",
+      "eventStartAt": 1796446800000,
+      "eventEndAt": 1796581800000,
+      "expiryAt": 1796581800000,
+      "eventDateKey": "2026-12-05",
+      "datePrecision": "time",
+      "eventDateEndKey": "2026-12-06",
+      "eventDateEndExclusiveKey": "2026-12-07",
+      "eventEndPrecision": "day",
+      "expirySource": "event_day_display_boundary",
+      "venue": "The University of Western Australia India – Chennai campus",
+      "summary": "The University of Western Australia India – Chennai campus, Chennai. 10:30 AM. Runs until Sun 6 Dec. Confirm availability with the organiser; end time not provided.",
+      "plannerEligible": true,
+      "contentClass": "upahead_event",
+      "lifecycle": {
+        "contentClass": "upahead_event",
+        "displayUntil": 1796581800000,
+        "archiveUntil": 1797186600000,
+        "retentionReason": "expiryAt",
+        "isVisible": true,
+        "isActionValid": true,
+        "withinSevenDayHorizon": true,
+        "plannerPastGraceHours": 6,
+        "plannerEligibleByLifecycle": true
+      }
+    },
+    {
+      "id": "592c2abcec24d905384155e5",
+      "title": "December 6",
+      "url": "https://chennai2go.in/event/december-6-20261206-67b67f",
+      "source": "chennai2go",
+      "sourceUrl": "https://chennai2go.in/event/december-6-20261206-67b67f",
+      "sourceGroup": "chennai-calendar",
+      "sourceAuthority": "event_listing",
+      "city": "Chennai",
+      "region": "tn",
+      "localityScore": 1,
+      "affectedLocations": [
+        "Chennai"
+      ],
+      "category": "events",
+      "publishedAt": null,
+      "observedAt": 1796439263963,
+      "dateSource": "structured_source",
+      "dateConfidence": "exact",
+      "suppressionReason": null,
+      "displayEligible": true,
+      "actionabilityScore": 0.8,
+      "language": "en",
+      "eventStartAt": 1796524200000,
+      "eventEndAt": null,
+      "expiryAt": 1796581800000,
+      "eventDateKey": "2026-12-06",
+      "datePrecision": "time",
+      "eventDateEndKey": null,
+      "eventDateEndExclusiveKey": null,
+      "eventEndPrecision": "day",
+      "expirySource": "event_day_display_boundary",
+      "venue": "ACA",
+      "summary": "ACA, Chennai. 8:00 AM. Confirm availability with the organiser; end time not provided.",
+      "plannerEligible": true,
+      "contentClass": "upahead_event",
+      "lifecycle": {
+        "contentClass": "upahead_event",
+        "displayUntil": 1796581800000,
+        "archiveUntil": 1797186600000,
+        "retentionReason": "expiryAt",
+        "isVisible": true,
+        "isActionValid": true,
+        "withinSevenDayHorizon": true,
+        "plannerPastGraceHours": 6,
+        "plannerEligibleByLifecycle": true
+      }
+    },
+    {
+      "id": "bcd5dc10e7fc7055812a6050",
+      "title": "Sunday Morning Service",
+      "url": "https://chennai2go.in/event/sunday-morning-service-20261206-fc1de5",
+      "source": "chennai2go",
+      "sourceUrl": "https://chennai2go.in/event/sunday-morning-service-20261206-fc1de5",
+      "sourceGroup": "chennai-calendar",
+      "sourceAuthority": "event_listing",
+      "city": "Chennai",
+      "region": "tn",
+      "localityScore": 1,
+      "affectedLocations": [
+        "Chennai"
+      ],
+      "category": "events",
+      "publishedAt": null,
+      "observedAt": 1796439263963,
+      "dateSource": "structured_source",
+      "dateConfidence": "exact",
+      "suppressionReason": null,
+      "displayEligible": true,
+      "actionabilityScore": 0.8,
+      "language": "en",
+      "eventStartAt": 1796524200000,
+      "eventEndAt": null,
+      "expiryAt": 1796581800000,
+      "eventDateKey": "2026-12-06",
+      "datePrecision": "time",
+      "eventDateEndKey": null,
+      "eventDateEndExclusiveKey": null,
+      "eventEndPrecision": "day",
+      "expirySource": "event_day_display_boundary",
+      "venue": "ACA",
+      "summary": "ACA, Chennai. 8:00 AM. Confirm availability with the organiser; end time not provided.",
+      "plannerEligible": true,
+      "contentClass": "upahead_event",
+      "lifecycle": {
+        "contentClass": "upahead_event",
+        "displayUntil": 1796581800000,
+        "archiveUntil": 1797186600000,
+        "retentionReason": "expiryAt",
+        "isVisible": true,
+        "isActionValid": true,
+        "withinSevenDayHorizon": true,
+        "plannerPastGraceHours": 6,
+        "plannerEligibleByLifecycle": true
+      }
     }
   ],
   "quarantinedItems": [],
   "contractVersion": "upahead-lifecycle-v1",
-  "generatedAt": 1796417318818,
+  "generatedAt": 1796439263963,
   "horizon": {
     "lookaheadDays": 7,
     "eventPastGraceHours": 24,
@@ -5235,7 +4580,7 @@
       "suppressionReason": null,
       "actionabilityScore": 0.5,
       "plannerEligible": false,
-      "observedAt": 1796417318818,
+      "observedAt": 1796439263963,
       "contentClass": "upahead_event",
       "lifecycle": {
         "contentClass": "upahead_event",
@@ -5336,27 +4681,267 @@
     "historyDays": 7
   },
   "lifecycleSummary": {
-    "itemCount": 107,
-    "visibleItemCount": 107,
-    "plannerEligibleByLifecycleCount": 98,
+    "itemCount": 90,
+    "visibleItemCount": 90,
+    "plannerEligibleByLifecycleCount": 84,
     "categoryCounts": {
       "alerts": 2,
       "civic": 1,
-      "events": 56,
-      "festivals": 4,
-      "movies": 39,
+      "events": 58,
+      "festivals": 3,
+      "movies": 21,
       "sports": 4,
       "weather_alerts": 1
     },
     "contentClassCounts": {
       "upahead_alert": 4,
-      "upahead_event": 103
+      "upahead_event": 86
     },
     "horizonViolationCount": 0,
     "horizonViolationSample": []
   },
-  "lifecyclePrunedCount": 179,
+  "lifecyclePrunedCount": 30,
   "retiredRevisions": [
+    {
+      "identity": [
+        "movies",
+        "40fa8ca6882851e2"
+      ],
+      "revisionAt": 1796439263963,
+      "retiredAt": 1796439263963
+    },
+    {
+      "identity": [
+        "movies",
+        "627364537365e539"
+      ],
+      "revisionAt": 1796439263963,
+      "retiredAt": 1796439263963
+    },
+    {
+      "identity": [
+        "movies",
+        "d6a05a7017ced1e0"
+      ],
+      "revisionAt": 1796439263963,
+      "retiredAt": 1796439263963
+    },
+    {
+      "identity": [
+        "movies",
+        "67d135f06b79e619"
+      ],
+      "revisionAt": 1796439263963,
+      "retiredAt": 1796439263963
+    },
+    {
+      "identity": [
+        "movies",
+        "be5deb7622421c70"
+      ],
+      "revisionAt": 1796439263963,
+      "retiredAt": 1796439263963
+    },
+    {
+      "identity": [
+        "movies",
+        "d89173c4b01792f5"
+      ],
+      "revisionAt": 1796439263963,
+      "retiredAt": 1796439263963
+    },
+    {
+      "identity": [
+        "movies",
+        "2348e16e49a09256"
+      ],
+      "revisionAt": 1796439263963,
+      "retiredAt": 1796439263963
+    },
+    {
+      "identity": [
+        "movies",
+        "488f4e089bcd1bc4"
+      ],
+      "revisionAt": 1796439263963,
+      "retiredAt": 1796439263963
+    },
+    {
+      "identity": [
+        "movies",
+        "30820bcfff2b46c5"
+      ],
+      "revisionAt": 1796439263963,
+      "retiredAt": 1796439263963
+    },
+    {
+      "identity": [
+        "movies",
+        "bd4bb8119b4ae572"
+      ],
+      "revisionAt": 1796439263963,
+      "retiredAt": 1796439263963
+    },
+    {
+      "identity": [
+        "movies",
+        "b12bbf29662377ec"
+      ],
+      "revisionAt": 1796417318818,
+      "retiredAt": 1796439263963
+    },
+    {
+      "identity": [
+        "movies",
+        "395e7fb036a3079a"
+      ],
+      "revisionAt": 1796439263963,
+      "retiredAt": 1796439263963
+    },
+    {
+      "identity": [
+        "movies",
+        "9910a9ff5c1defe9"
+      ],
+      "revisionAt": 1796417318818,
+      "retiredAt": 1796439263963
+    },
+    {
+      "identity": [
+        "festivals",
+        "3cab914ccb9ab8be"
+      ],
+      "revisionAt": 1796417318818,
+      "retiredAt": 1796439263963
+    },
+    {
+      "identity": [
+        "movies",
+        "45308ad961b8e022"
+      ],
+      "revisionAt": 1796439263963,
+      "retiredAt": 1796439263963
+    },
+    {
+      "identity": [
+        "movies",
+        "71d312fb47ecc35d"
+      ],
+      "revisionAt": 1796439263963,
+      "retiredAt": 1796439263963
+    },
+    {
+      "identity": [
+        "movies",
+        "cecee9912e5cb9b9"
+      ],
+      "revisionAt": 1796377230444,
+      "retiredAt": 1796439263963
+    },
+    {
+      "identity": [
+        "movies",
+        "0f32f85025f33b5f"
+      ],
+      "revisionAt": 1796417318818,
+      "retiredAt": 1796439263963
+    },
+    {
+      "identity": [
+        "movies",
+        "894bd7f17b851130"
+      ],
+      "revisionAt": 1796417318818,
+      "retiredAt": 1796439263963
+    },
+    {
+      "identity": [
+        "movies",
+        "d3e98d5a534c5c9d"
+      ],
+      "revisionAt": 1796417318818,
+      "retiredAt": 1796439263963
+    },
+    {
+      "identity": [
+        "movies",
+        "c674e8f2e7b705e1"
+      ],
+      "revisionAt": 1796417318818,
+      "retiredAt": 1796439263963
+    },
+    {
+      "identity": [
+        "movies",
+        "c84af3bc641a0235"
+      ],
+      "revisionAt": 1796417318818,
+      "retiredAt": 1796439263963
+    },
+    {
+      "identity": [
+        "movies",
+        "c3339c23c8e6799c"
+      ],
+      "revisionAt": 1796224059958,
+      "retiredAt": 1796439263963
+    },
+    {
+      "identity": [
+        "movies",
+        "bbfc422ca0b0ad69"
+      ],
+      "revisionAt": 1796318290551,
+      "retiredAt": 1796439263963
+    },
+    {
+      "identity": [
+        "movies",
+        "81826ae6d14cbcc0"
+      ],
+      "revisionAt": 1796417318818,
+      "retiredAt": 1796439263963
+    },
+    {
+      "identity": [
+        "movies",
+        "819037602d9e2032"
+      ],
+      "revisionAt": 1796318290551,
+      "retiredAt": 1796439263963
+    },
+    {
+      "identity": [
+        "movies",
+        "f4a8f78f3525d6c6"
+      ],
+      "revisionAt": 1796026984238,
+      "retiredAt": 1796439263963
+    },
+    {
+      "identity": [
+        "movies",
+        "90dac37d197767d4"
+      ],
+      "revisionAt": 1795390590021,
+      "retiredAt": 1796439263963
+    },
+    {
+      "identity": [
+        "movies",
+        "4edf21cb418d1d11"
+      ],
+      "revisionAt": 1795595476414,
+      "retiredAt": 1796439263963
+    },
+    {
+      "identity": [
+        "events",
+        "3654f2a2c536699ae059b429"
+      ],
+      "revisionAt": 1796377230444,
+      "retiredAt": 1796439263963
+    },
     {
       "identity": [
         "movies",
@@ -5856,38 +5441,6 @@
     {
       "identity": [
         "movies",
-        "40fa8ca6882851e2"
-      ],
-      "revisionAt": 1796417318818,
-      "retiredAt": 1796417318818
-    },
-    {
-      "identity": [
-        "movies",
-        "627364537365e539"
-      ],
-      "revisionAt": 1796417318818,
-      "retiredAt": 1796417318818
-    },
-    {
-      "identity": [
-        "movies",
-        "d6a05a7017ced1e0"
-      ],
-      "revisionAt": 1796417318818,
-      "retiredAt": 1796417318818
-    },
-    {
-      "identity": [
-        "movies",
-        "67d135f06b79e619"
-      ],
-      "revisionAt": 1796417318818,
-      "retiredAt": 1796417318818
-    },
-    {
-      "identity": [
-        "movies",
         "08a15212de4b8068"
       ],
       "revisionAt": 1796417318818,
@@ -6097,38 +5650,6 @@
       "identity": [
         "events",
         "58bbc65d67281c0f"
-      ],
-      "revisionAt": 1796417318818,
-      "retiredAt": 1796417318818
-    },
-    {
-      "identity": [
-        "movies",
-        "be5deb7622421c70"
-      ],
-      "revisionAt": 1796417318818,
-      "retiredAt": 1796417318818
-    },
-    {
-      "identity": [
-        "movies",
-        "d89173c4b01792f5"
-      ],
-      "revisionAt": 1796417318818,
-      "retiredAt": 1796417318818
-    },
-    {
-      "identity": [
-        "movies",
-        "2348e16e49a09256"
-      ],
-      "revisionAt": 1796417318818,
-      "retiredAt": 1796417318818
-    },
-    {
-      "identity": [
-        "movies",
-        "488f4e089bcd1bc4"
       ],
       "revisionAt": 1796417318818,
       "retiredAt": 1796417318818
@@ -6635,22 +6156,6 @@
         "f5eb39f01d4d4131b6fe526a"
       ],
       "revisionAt": 1796377230444,
-      "retiredAt": 1796417318818
-    },
-    {
-      "identity": [
-        "movies",
-        "30820bcfff2b46c5"
-      ],
-      "revisionAt": 1796417318818,
-      "retiredAt": 1796417318818
-    },
-    {
-      "identity": [
-        "movies",
-        "bd4bb8119b4ae572"
-      ],
-      "revisionAt": 1796417318818,
       "retiredAt": 1796417318818
     },
     {
@@ -10812,452 +10317,244 @@
       ],
       "revisionAt": 1795851932870,
       "retiredAt": 1795851932870
-    },
-    {
-      "identity": [
-        "events",
-        "f40bfbe5be9c3001"
-      ],
-      "revisionAt": 1795814723551,
-      "retiredAt": 1795814723551
-    },
-    {
-      "identity": [
-        "civic",
-        "b26dd6a83e19b40a"
-      ],
-      "revisionAt": 1795814723551,
-      "retiredAt": 1795814723551
-    },
-    {
-      "identity": [
-        "sports",
-        "e1ba58117a92406d"
-      ],
-      "revisionAt": 1795814723551,
-      "retiredAt": 1795814723551
-    },
-    {
-      "identity": [
-        "weather_alerts",
-        "2fa2d7e2c213451e"
-      ],
-      "revisionAt": 1795814723551,
-      "retiredAt": 1795814723551
-    },
-    {
-      "identity": [
-        "events",
-        "b70fe098547e9db1"
-      ],
-      "revisionAt": 1795814723551,
-      "retiredAt": 1795814723551
-    },
-    {
-      "identity": [
-        "festivals",
-        "f3eae46b61cf7cf6"
-      ],
-      "revisionAt": 1795814723551,
-      "retiredAt": 1795814723551
-    },
-    {
-      "identity": [
-        "weather_alerts",
-        "98ff3dec43b38856"
-      ],
-      "revisionAt": 1795814723551,
-      "retiredAt": 1795814723551
-    },
-    {
-      "identity": [
-        "civic",
-        "be4cdb2a13b0e793"
-      ],
-      "revisionAt": 1795814723551,
-      "retiredAt": 1795814723551
-    },
-    {
-      "identity": [
-        "sports",
-        "4631fcc55bdbcad3"
-      ],
-      "revisionAt": 1795814723551,
-      "retiredAt": 1795814723551
-    },
-    {
-      "identity": [
-        "movies",
-        "d3462e906c9e513c"
-      ],
-      "revisionAt": 1795814723551,
-      "retiredAt": 1795814723551
-    },
-    {
-      "identity": [
-        "weather_alerts",
-        "38b675145959a83b"
-      ],
-      "revisionAt": 1795468890186,
-      "retiredAt": 1795814723551
-    },
-    {
-      "identity": [
-        "events",
-        "fbfdad5f790573f3147daddf"
-      ],
-      "revisionAt": 1795781718794,
-      "retiredAt": 1795814723551
-    },
-    {
-      "identity": [
-        "events",
-        "297cf310a5c734c5d40cad1b"
-      ],
-      "revisionAt": 1795781718794,
-      "retiredAt": 1795814723551
-    },
-    {
-      "identity": [
-        "events",
-        "a1ae66cbf620160020b0d88a"
-      ],
-      "revisionAt": 1795781718794,
-      "retiredAt": 1795814723551
-    },
-    {
-      "identity": [
-        "events",
-        "b29fccda58609e74c839ab48"
-      ],
-      "revisionAt": 1795743856610,
-      "retiredAt": 1795814723551
-    },
-    {
-      "identity": [
-        "events",
-        "193c87fba587a3fda8c9afbd"
-      ],
-      "revisionAt": 1795743856610,
-      "retiredAt": 1795814723551
-    },
-    {
-      "identity": [
-        "events",
-        "551928b5c509d0977136b035"
-      ],
-      "revisionAt": 1795743856610,
-      "retiredAt": 1795814723551
-    },
-    {
-      "identity": [
-        "events",
-        "7e5d150a83102486adf8dc41"
-      ],
-      "revisionAt": 1795743856610,
-      "retiredAt": 1795814723551
-    },
-    {
-      "identity": [
-        "events",
-        "14a5b27776fc9cac1269df27"
-      ],
-      "revisionAt": 1795781718794,
-      "retiredAt": 1795814723551
-    },
-    {
-      "identity": [
-        "events",
-        "e5b394056d3aaa627db5cf12"
-      ],
-      "revisionAt": 1795711938482,
-      "retiredAt": 1795814723551
-    },
-    {
-      "identity": [
-        "events",
-        "1befe5190c6d31013136b385"
-      ],
-      "revisionAt": 1795743856610,
-      "retiredAt": 1795814723551
-    },
-    {
-      "identity": [
-        "events",
-        "609e7740a722b1e04c3edd36"
-      ],
-      "revisionAt": 1795743856610,
-      "retiredAt": 1795814723551
-    },
-    {
-      "identity": [
-        "events",
-        "baf604109c6226a30da23add"
-      ],
-      "revisionAt": 1795664006255,
-      "retiredAt": 1795814723551
-    },
-    {
-      "identity": [
-        "events",
-        "baf936a91dbc989ccafb18aa"
-      ],
-      "revisionAt": 1795743856610,
-      "retiredAt": 1795814723551
-    },
-    {
-      "identity": [
-        "events",
-        "d03fda55f884b535075e25cd"
-      ],
-      "revisionAt": 1795781718794,
-      "retiredAt": 1795814723551
-    },
-    {
-      "identity": [
-        "events",
-        "b29c343ad47bf3395f8a9e6d"
-      ],
-      "revisionAt": 1795781718794,
-      "retiredAt": 1795814723551
     }
   ],
   "acquisitionSummary": {
     "attemptedSources": 38,
-    "successfulSources": 37,
-    "failedSources": 1,
-    "returnedItems": 263,
+    "successfulSources": 13,
+    "failedSources": 25,
+    "returnedItems": 51,
     "byCategory": {
       "movies": {
         "attemptedSources": 4,
-        "successfulSources": 4,
-        "failedSources": 0,
-        "returnedItems": 154,
-        "checkedAt": 1796417318818,
+        "successfulSources": 2,
+        "failedSources": 2,
+        "returnedItems": 15,
+        "checkedAt": 1796439263963,
         "byLocation": {
           "India": {
             "attemptedSources": 4,
-            "successfulSources": 4,
-            "failedSources": 0,
-            "returnedItems": 154,
-            "checkedAt": 1796417318818
+            "successfulSources": 2,
+            "failedSources": 2,
+            "returnedItems": 15,
+            "checkedAt": 1796439263963
           }
         },
-        "activeItems": 39
+        "activeItems": 21
       },
       "events": {
         "attemptedSources": 5,
-        "successfulSources": 5,
-        "failedSources": 0,
-        "returnedItems": 59,
-        "checkedAt": 1796417318818,
+        "successfulSources": 2,
+        "failedSources": 3,
+        "returnedItems": 36,
+        "checkedAt": 1796439263963,
         "byLocation": {
           "Chennai": {
             "attemptedSources": 2,
-            "successfulSources": 2,
-            "failedSources": 0,
-            "returnedItems": 40,
-            "checkedAt": 1796417318818
+            "successfulSources": 1,
+            "failedSources": 1,
+            "returnedItems": 32,
+            "checkedAt": 1796439263963
           },
           "Muscat": {
             "attemptedSources": 2,
-            "successfulSources": 2,
-            "failedSources": 0,
-            "returnedItems": 19,
-            "checkedAt": 1796417318818
+            "successfulSources": 1,
+            "failedSources": 1,
+            "returnedItems": 4,
+            "checkedAt": 1796439263963
           },
           "Trichy": {
             "attemptedSources": 1,
-            "successfulSources": 1,
-            "failedSources": 0,
+            "successfulSources": 0,
+            "failedSources": 1,
             "returnedItems": 0,
-            "checkedAt": 1796417318818
+            "checkedAt": 1796439263963
           }
         },
-        "activeItems": 56
+        "activeItems": 58
       },
       "alerts": {
         "attemptedSources": 5,
-        "successfulSources": 5,
-        "failedSources": 0,
-        "returnedItems": 10,
-        "checkedAt": 1796417318818,
+        "successfulSources": 2,
+        "failedSources": 3,
+        "returnedItems": 0,
+        "checkedAt": 1796439263963,
         "byLocation": {
           "Chennai": {
             "attemptedSources": 2,
-            "successfulSources": 2,
-            "failedSources": 0,
-            "returnedItems": 10,
-            "checkedAt": 1796417318818
+            "successfulSources": 1,
+            "failedSources": 1,
+            "returnedItems": 0,
+            "checkedAt": 1796439263963
           },
           "Muscat": {
             "attemptedSources": 2,
-            "successfulSources": 2,
-            "failedSources": 0,
+            "successfulSources": 1,
+            "failedSources": 1,
             "returnedItems": 0,
-            "checkedAt": 1796417318818
+            "checkedAt": 1796439263963
           },
           "Trichy": {
             "attemptedSources": 1,
-            "successfulSources": 1,
-            "failedSources": 0,
+            "successfulSources": 0,
+            "failedSources": 1,
             "returnedItems": 0,
-            "checkedAt": 1796417318818
+            "checkedAt": 1796439263963
           }
         },
         "activeItems": 2
       },
       "weather_alerts": {
         "attemptedSources": 7,
-        "successfulSources": 7,
-        "failedSources": 0,
-        "returnedItems": 9,
-        "checkedAt": 1796417318818,
+        "successfulSources": 4,
+        "failedSources": 3,
+        "returnedItems": 0,
+        "checkedAt": 1796439263963,
         "byLocation": {
           "Chennai": {
             "attemptedSources": 3,
-            "successfulSources": 3,
-            "failedSources": 0,
-            "returnedItems": 9,
-            "checkedAt": 1796417318818
+            "successfulSources": 2,
+            "failedSources": 1,
+            "returnedItems": 0,
+            "checkedAt": 1796439263963
           },
           "Muscat": {
             "attemptedSources": 3,
-            "successfulSources": 3,
-            "failedSources": 0,
+            "successfulSources": 2,
+            "failedSources": 1,
             "returnedItems": 0,
-            "checkedAt": 1796417318818
+            "checkedAt": 1796439263963
           },
           "Trichy": {
             "attemptedSources": 1,
-            "successfulSources": 1,
-            "failedSources": 0,
+            "successfulSources": 0,
+            "failedSources": 1,
             "returnedItems": 0,
-            "checkedAt": 1796417318818
+            "checkedAt": 1796439263963
           }
         },
         "activeItems": 1
       },
       "shopping": {
         "attemptedSources": 4,
-        "successfulSources": 4,
-        "failedSources": 0,
-        "returnedItems": 6,
-        "checkedAt": 1796417318818,
+        "successfulSources": 0,
+        "failedSources": 4,
+        "returnedItems": 0,
+        "checkedAt": 1796439263963,
         "byLocation": {
           "online-india": {
             "attemptedSources": 1,
-            "successfulSources": 1,
-            "failedSources": 0,
-            "returnedItems": 6,
-            "checkedAt": 1796417318818
+            "successfulSources": 0,
+            "failedSources": 1,
+            "returnedItems": 0,
+            "checkedAt": 1796439263963
           },
           "online-oman": {
             "attemptedSources": 1,
-            "successfulSources": 1,
-            "failedSources": 0,
+            "successfulSources": 0,
+            "failedSources": 1,
             "returnedItems": 0,
-            "checkedAt": 1796417318818
+            "checkedAt": 1796439263963
           },
           "Chennai": {
             "attemptedSources": 1,
-            "successfulSources": 1,
-            "failedSources": 0,
+            "successfulSources": 0,
+            "failedSources": 1,
             "returnedItems": 0,
-            "checkedAt": 1796417318818
+            "checkedAt": 1796439263963
           },
           "Muscat": {
             "attemptedSources": 1,
-            "successfulSources": 1,
-            "failedSources": 0,
+            "successfulSources": 0,
+            "failedSources": 1,
             "returnedItems": 0,
-            "checkedAt": 1796417318818
+            "checkedAt": 1796439263963
           }
         },
         "activeItems": 0
       },
       "airlines": {
         "attemptedSources": 1,
-        "successfulSources": 1,
-        "failedSources": 0,
+        "successfulSources": 0,
+        "failedSources": 1,
         "returnedItems": 0,
-        "checkedAt": 1796417318818,
+        "checkedAt": 1796439263963,
         "byLocation": {
           "global": {
             "attemptedSources": 1,
-            "successfulSources": 1,
-            "failedSources": 0,
+            "successfulSources": 0,
+            "failedSources": 1,
             "returnedItems": 0,
-            "checkedAt": 1796417318818
+            "checkedAt": 1796439263963
           }
         },
         "activeItems": 0
       },
       "sports": {
         "attemptedSources": 2,
-        "successfulSources": 2,
-        "failedSources": 0,
-        "returnedItems": 9,
-        "checkedAt": 1796417318818,
+        "successfulSources": 0,
+        "failedSources": 2,
+        "returnedItems": 0,
+        "checkedAt": 1796439263963,
         "byLocation": {
           "Chennai": {
             "attemptedSources": 1,
-            "successfulSources": 1,
-            "failedSources": 0,
-            "returnedItems": 4,
-            "checkedAt": 1796417318818
+            "successfulSources": 0,
+            "failedSources": 1,
+            "returnedItems": 0,
+            "checkedAt": 1796439263963
           },
           "Muscat": {
             "attemptedSources": 1,
-            "successfulSources": 1,
-            "failedSources": 0,
-            "returnedItems": 5,
-            "checkedAt": 1796417318818
+            "successfulSources": 0,
+            "failedSources": 1,
+            "returnedItems": 0,
+            "checkedAt": 1796439263963
           }
         },
         "activeItems": 4
       },
       "civic": {
         "attemptedSources": 7,
-        "successfulSources": 6,
-        "failedSources": 1,
-        "returnedItems": 7,
-        "checkedAt": 1796417318818,
+        "successfulSources": 3,
+        "failedSources": 4,
+        "returnedItems": 0,
+        "checkedAt": 1796439263963,
         "byLocation": {
           "Chennai": {
             "attemptedSources": 3,
-            "successfulSources": 2,
-            "failedSources": 1,
-            "returnedItems": 7,
-            "checkedAt": 1796417318818
+            "successfulSources": 1,
+            "failedSources": 2,
+            "returnedItems": 0,
+            "checkedAt": 1796439263963
           },
           "Muscat": {
             "attemptedSources": 3,
-            "successfulSources": 3,
-            "failedSources": 0,
+            "successfulSources": 2,
+            "failedSources": 1,
             "returnedItems": 0,
-            "checkedAt": 1796417318818
+            "checkedAt": 1796439263963
           },
           "Trichy": {
             "attemptedSources": 1,
-            "successfulSources": 1,
-            "failedSources": 0,
+            "successfulSources": 0,
+            "failedSources": 1,
             "returnedItems": 0,
-            "checkedAt": 1796417318818
+            "checkedAt": 1796439263963
           }
         },
         "activeItems": 1
       },
       "festivals": {
         "attemptedSources": 3,
-        "successfulSources": 3,
-        "failedSources": 0,
-        "returnedItems": 9,
-        "checkedAt": 1796417318818,
-        "activeItems": 4
+        "successfulSources": 0,
+        "failedSources": 3,
+        "returnedItems": 0,
+        "checkedAt": 1796439263963,
+        "activeItems": 3
       }
     },
-    "checkedAt": 1796417318818,
+    "checkedAt": 1796439263963,
     "status": "partial"
   },
   "sourceStatuses": {
@@ -11266,11 +10563,11 @@
       "city": "Chennai",
       "source": "chennai2go",
       "url": "https://chennai2go.in/this-week",
-      "checkedAt": 1796417318818,
+      "checkedAt": 1796439263963,
       "ok": true,
       "items": 32,
-      "bodySha256": "0287b4adb2739a0aaff53054532d7076588ac9b94b59af0a5a39696d3978a8da",
-      "lastSuccess": 1796417318818,
+      "bodySha256": "4a11394c0ce5200ab6e559b916119fabb4523a7d10528fff136516de77d997f1",
+      "lastSuccess": 1796439263963,
       "status": "active",
       "message": "32 current dated event listing(s)."
     },
@@ -11279,11 +10576,11 @@
       "city": "Muscat",
       "source": "Experience Oman",
       "url": "https://experienceoman.om/events?governorate=1519&startDate=2026-12-05&endDate=2026-12-12",
-      "checkedAt": 1796417318818,
+      "checkedAt": 1796439263963,
       "ok": true,
       "items": 4,
-      "bodySha256": "92482d49efe65191f106fbc609b2547f89b68d4d811d6a1b73696dc962a0a893",
-      "lastSuccess": 1796417318818,
+      "bodySha256": "3b2cc6a9d2aee97a939644875aa599bb347de7594778a99bef39b6617aa968c8",
+      "lastSuccess": 1796439263963,
       "status": "active",
       "message": "4 current dated event listing(s)."
     },
@@ -11292,22 +10589,22 @@
       "city": "Chennai",
       "source": "IMD Chennai",
       "url": "https://mausam.imd.gov.in/chennai/mcdata/nowcast.pdf",
-      "checkedAt": 1796417318818,
+      "checkedAt": 1796439263963,
       "ok": true,
       "items": 0,
-      "bodySha256": "a395354a6e7d7d199ceee6dfb614024ef28b91d63f06f21387125d6e829ca3f5",
+      "bodySha256": "ad71ab406594ca6c6c423dfbaac75526a2b70c10cd54fc82847929781e967e1c",
       "message": "Chennai severe weather warning: NIL",
-      "issuedAt": 1796407200000,
-      "validUntil": 1796428800000,
+      "issuedAt": 1796428800000,
+      "validUntil": 1796439600000,
       "status": "checked_empty",
-      "lastSuccess": 1796417318818
+      "lastSuccess": 1796439263963
     },
     "tneb-shutdowns": {
       "category": "civic",
       "city": "Chennai",
       "source": "TNEB",
       "url": "https://tneb.tnebnet.org/cpro/today.html",
-      "checkedAt": 1796417318818,
+      "checkedAt": 1796439263963,
       "ok": false,
       "items": 0,
       "status": "unavailable",
@@ -11319,13 +10616,13 @@
       "city": "Muscat",
       "source": "Oman CAA Meteorology",
       "url": "https://met.caa.gov.om/en/home/",
-      "checkedAt": 1796417318818,
+      "checkedAt": 1796439263963,
       "ok": true,
       "items": 0,
-      "bodySha256": "18f1bbad267213113affe1be179fd8333a6f91baa130312b18a0e7ef862694a0",
+      "bodySha256": "9b974aa3faaf7b6354d326bd4a308dd54a1c2b5927db7a88e033fa21e2dbc96e",
       "status": "checked_empty",
       "message": "0 current dated Muscat warning(s) in the CAA public feed.",
-      "lastSuccess": 1796417318818
+      "lastSuccess": 1796439263963
     }
   }
 }

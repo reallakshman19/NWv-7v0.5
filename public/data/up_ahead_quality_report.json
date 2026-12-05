@@ -2,21 +2,21 @@
   "categoryCounts": {
     "alerts": 2,
     "civic": 1,
-    "events": 56,
-    "festivals": 4,
-    "movies": 39,
+    "events": 58,
+    "festivals": 3,
+    "movies": 21,
     "sports": 4,
     "weather_alerts": 1
   },
   "contentClassCounts": {
     "upahead_alert": 4,
-    "upahead_event": 103
+    "upahead_event": 86
   },
-  "contentHash": "c6b51c1c3675",
+  "contentHash": "247bbeb07ac5",
   "contractVersion": "upahead-lifecycle-v1",
   "errors": [],
-  "fetchedAt": 1796417318818,
-  "generatedAt": 1796417329326,
+  "fetchedAt": 1796439263963,
+  "generatedAt": 1796439395528,
   "horizon": {
     "alertFallbackHours": 24,
     "eventPastGraceHours": 24,
@@ -24,29 +24,29 @@
     "offerFallbackHours": 48,
     "plannerPastGraceHours": 6
   },
-  "itemCount": 107,
+  "itemCount": 90,
   "lifecycleSummary": {
     "categoryCounts": {
       "alerts": 2,
       "civic": 1,
-      "events": 56,
-      "festivals": 4,
-      "movies": 39,
+      "events": 58,
+      "festivals": 3,
+      "movies": 21,
       "sports": 4,
       "weather_alerts": 1
     },
     "contentClassCounts": {
       "upahead_alert": 4,
-      "upahead_event": 103
+      "upahead_event": 86
     },
     "horizonViolationCount": 0,
     "horizonViolationSample": [],
-    "itemCount": 107,
-    "plannerEligibleByLifecycleCount": 98,
-    "visibleItemCount": 107
+    "itemCount": 90,
+    "plannerEligibleByLifecycleCount": 84,
+    "visibleItemCount": 90
   },
   "pendingItemCount": 17,
-  "plannerEligibleByLifecycleCount": 98,
+  "plannerEligibleByLifecycleCount": 84,
   "schemaVersion": 1,
   "status": "WARN",
   "thresholds": {
@@ -56,10 +56,12 @@
     "minVisibleItems": 3,
     "plannerPastGraceHours": 6
   },
-  "visibleItemCount": 107,
+  "visibleItemCount": 90,
   "warnings": [
-    "1 acquisition sources failed; coverage is partial",
-    "shopping: no currently active items",
-    "airlines: no currently active items"
+    "25 acquisition sources failed; coverage is partial",
+    "shopping: acquisition unavailable",
+    "airlines: acquisition unavailable",
+    "sports: acquisition unavailable",
+    "festivals: acquisition unavailable"
   ]
 }
