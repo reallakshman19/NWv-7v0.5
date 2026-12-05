@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "fetchedAt": 1796439263963,
-  "contentHash": "247bbeb07ac5",
+  "fetchedAt": 1796471715459,
+  "contentHash": "c97ed2f51e74",
   "items": [
     {
       "title": "New OTT Releases This Week (November 30 to December 6, 2026): Panchayat Season 5, Scene, Dalimb, O Saathi Re and More",
@@ -12,7 +12,7 @@
       "sourceAuthority": "retailer_or_news",
       "sourceGroup": "google_news",
       "category": "movies",
-      "publishedAt": 1796414201000,
+      "publishedAt": 1796468317000,
       "eventStartAt": 1795996800000,
       "eventEndAt": 1796601600000,
       "expiryAt": 1796601600000,
@@ -29,12 +29,252 @@
       "suppressionReason": null,
       "actionabilityScore": 0.5,
       "plannerEligible": true,
-      "observedAt": 1796417318818,
+      "observedAt": 1796471715459,
       "contentClass": "upahead_event",
       "lifecycle": {
         "contentClass": "upahead_event",
         "displayUntil": 1796601600000,
         "archiveUntil": 1797206400000,
+        "retentionReason": "expiryAt",
+        "isVisible": true,
+        "isActionValid": true,
+        "withinSevenDayHorizon": true,
+        "plannerPastGraceHours": 6,
+        "plannerEligibleByLifecycle": true
+      }
+    },
+    {
+      "title": "5 new Hindi movies and OTT series releasing from December 7 to 13, 2026",
+      "summary": "5 new Hindi movies and OTT series releasing from December 7 to 13, 2026    Lifestyle Asia Hong Kong",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOOVdsTzJTRndQbllnZFRiQ0sxV3owWFo1TS01NVNFRE94cGZRYmZlUDJtZzZ5eWI1ZXhSeG9ENGlWMXhnSUQzVnpOdjBtYlFhY0NtSWNyc19UYmZOTk01TGtfcHN5cDgxQTBzb3N3WXY5LTlPUnpnSGxUZjVpc3hYRDRyNS1xUWpuT2JwRVB3bG05bWlWVDZ5cVhReXFoX0ZQVG4xS0tpQ3gtQzZLVDg1OHVBal9USEJSUVlIUWRpeUtrWExuUWU2cFFyampCZmMw?oc=5",
+      "source": "Lifestyle Asia Hong Kong",
+      "sourceUrl": "https://www.lifestyleasia.com",
+      "sourceAuthority": "retailer_or_news",
+      "sourceGroup": "google_news",
+      "category": "movies",
+      "publishedAt": 1796467024000,
+      "eventStartAt": 1796601600000,
+      "eventEndAt": 1797206400000,
+      "expiryAt": 1797206400000,
+      "dateConfidence": "range",
+      "dateSource": "title_or_summary",
+      "datePrecision": "day",
+      "eventDateKey": "2026-12-07",
+      "acquisitionLocation": "India",
+      "city": null,
+      "region": "india",
+      "localityScore": 0.5,
+      "language": "en",
+      "id": "2873bbf23a000193",
+      "suppressionReason": null,
+      "actionabilityScore": 0.5,
+      "plannerEligible": true,
+      "observedAt": 1796471715459,
+      "contentClass": "upahead_event",
+      "lifecycle": {
+        "contentClass": "upahead_event",
+        "displayUntil": 1797206400000,
+        "archiveUntil": 1797811200000,
+        "retentionReason": "expiryAt",
+        "isVisible": true,
+        "isActionValid": true,
+        "withinSevenDayHorizon": true,
+        "plannerPastGraceHours": 6,
+        "plannerEligibleByLifecycle": true
+      }
+    },
+    {
+      "title": "OTT Releases This Week - 5th Dec to 11th Dec",
+      "summary": "OTT Releases This Week - 5th Dec to 11th Dec    Vi",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5ETE5Sd05UQTd0RG41b0I3SGxTcWJvLXk0QlRZWFp0XzJDeHMxZU9UMUtpZ0dhb1JMcFdzcWJXRWRRX1ZYYjd2SUtfTVdKaGM4ZkpzWW14bjNkNFk?oc=5",
+      "source": "Vi",
+      "sourceUrl": "https://www.myvi.in",
+      "sourceAuthority": "retailer_or_news",
+      "sourceGroup": "google_news",
+      "category": "movies",
+      "publishedAt": 1796460226000,
+      "eventStartAt": 1796428800000,
+      "eventEndAt": 1797033600000,
+      "expiryAt": 1797033600000,
+      "dateConfidence": "range",
+      "dateSource": "title_or_summary",
+      "datePrecision": "day",
+      "eventDateKey": "2026-12-05",
+      "acquisitionLocation": "India",
+      "city": null,
+      "region": "india",
+      "localityScore": 0.5,
+      "language": "en",
+      "id": "c94217fd51fc2f7c",
+      "suppressionReason": null,
+      "actionabilityScore": 0.5,
+      "plannerEligible": true,
+      "observedAt": 1796471715459,
+      "contentClass": "upahead_event",
+      "lifecycle": {
+        "contentClass": "upahead_event",
+        "displayUntil": 1797033600000,
+        "archiveUntil": 1797638400000,
+        "retentionReason": "expiryAt",
+        "isVisible": true,
+        "isActionValid": true,
+        "withinSevenDayHorizon": true,
+        "plannerPastGraceHours": 6,
+        "plannerEligibleByLifecycle": true
+      }
+    },
+    {
+      "title": "OTT Releases This Week Tamil (இந்த வாரம் தமிழ் OTT வெளியீல்கள்) – 5th Dec to 11th Dec",
+      "summary": "OTT Releases This Week Tamil (இந்த வாரம் தமிழ் OTT வெளியீல்கள்) – 5th Dec to 11th Dec    Vi",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE42ZEFUcnIxZVlZaW9xblltTVU5LXVGZVBVWGtDbHJFZ09LRm1ianBvczlEOHlQdDBVODRtT3BPeUcxVFFidGdpT0xzMVc4cG1UYkgyUzhDTlo1M3NOX3ZkRlhiQQ?oc=5",
+      "source": "Vi",
+      "sourceUrl": "https://www.myvi.in",
+      "sourceAuthority": "retailer_or_news",
+      "sourceGroup": "google_news",
+      "category": "movies",
+      "publishedAt": 1796455055000,
+      "eventStartAt": 1796428800000,
+      "eventEndAt": 1797033600000,
+      "expiryAt": 1797033600000,
+      "dateConfidence": "range",
+      "dateSource": "title_or_summary",
+      "datePrecision": "day",
+      "eventDateKey": "2026-12-05",
+      "acquisitionLocation": "India",
+      "city": null,
+      "region": "india",
+      "localityScore": 0.5,
+      "language": "en",
+      "id": "16b613bb867ee4c7",
+      "suppressionReason": null,
+      "actionabilityScore": 0.5,
+      "plannerEligible": true,
+      "observedAt": 1796471715459,
+      "contentClass": "upahead_event",
+      "lifecycle": {
+        "contentClass": "upahead_event",
+        "displayUntil": 1797033600000,
+        "archiveUntil": 1797638400000,
+        "retentionReason": "expiryAt",
+        "isVisible": true,
+        "isActionValid": true,
+        "withinSevenDayHorizon": true,
+        "plannerPastGraceHours": 6,
+        "plannerEligibleByLifecycle": true
+      }
+    },
+    {
+      "title": "Chennai Power Cut Today - TNEB Power Shutdown In Chennai, Tamil Nadu",
+      "summary": "Chennai Power Cut Today - TNEB Power Shutdown In Chennai, Tamil Nadu    Oneindia",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE10Q01DSkdWMEdQemNZVG5OV2pXcmpzMjJXa29fUnFVR01PajgtRWh5ejhKMTRucGtDYXJOQXJQT3Jfclp4V0RycTdONzU5N2dIRTZ3ZUxuZnQ0VFpNd0RjQg?oc=5",
+      "source": "Oneindia",
+      "sourceUrl": "https://www.oneindia.com",
+      "sourceAuthority": "news_report",
+      "sourceGroup": "google_news",
+      "category": "alerts",
+      "publishedAt": 1796454028000,
+      "eventStartAt": 1796428800000,
+      "eventEndAt": null,
+      "expiryAt": 1796495400000,
+      "dateConfidence": "inferred",
+      "dateSource": "title_or_summary",
+      "datePrecision": "day",
+      "eventDateKey": "2026-12-05",
+      "acquisitionLocation": "Chennai",
+      "city": "Chennai",
+      "region": "tn",
+      "localityScore": 1.0,
+      "language": "en",
+      "id": "cc336048af34f24d",
+      "suppressionReason": null,
+      "actionabilityScore": 0.7,
+      "plannerEligible": true,
+      "observedAt": 1796471715459,
+      "contentClass": "upahead_alert",
+      "lifecycle": {
+        "contentClass": "upahead_alert",
+        "displayUntil": 1796495400000,
+        "archiveUntil": 1797100200000,
+        "retentionReason": "expiryAt",
+        "isVisible": true,
+        "isActionValid": true,
+        "withinSevenDayHorizon": true,
+        "plannerPastGraceHours": 6,
+        "plannerEligibleByLifecycle": true
+      }
+    },
+    {
+      "title": "Chennai Power Cut Today - TNEB Power Shutdown In Chennai, Tamil Nadu",
+      "summary": "Chennai Power Cut Today - TNEB Power Shutdown In Chennai, Tamil Nadu    Oneindia",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE10Q01DSkdWMEdQemNZVG5OV2pXcmpzMjJXa29fUnFVR01PajgtRWh5ejhKMTRucGtDYXJOQXJQT3Jfclp4V0RycTdONzU5N2dIRTZ3ZUxuZnQ0VFpNd0RjQg?oc=5",
+      "source": "Oneindia",
+      "sourceUrl": "https://www.oneindia.com",
+      "sourceAuthority": "news_report",
+      "sourceGroup": "google_news",
+      "category": "civic",
+      "publishedAt": 1796454028000,
+      "eventStartAt": 1796428800000,
+      "eventEndAt": null,
+      "expiryAt": 1796495400000,
+      "dateConfidence": "inferred",
+      "dateSource": "title_or_summary",
+      "datePrecision": "day",
+      "eventDateKey": "2026-12-05",
+      "acquisitionLocation": "Chennai",
+      "city": "Chennai",
+      "region": "tn",
+      "localityScore": 1.0,
+      "language": "en",
+      "id": "cc336048af34f24d",
+      "suppressionReason": null,
+      "actionabilityScore": 0.7,
+      "plannerEligible": true,
+      "observedAt": 1796471715459,
+      "contentClass": "upahead_alert",
+      "lifecycle": {
+        "contentClass": "upahead_alert",
+        "displayUntil": 1796495400000,
+        "archiveUntil": 1797100200000,
+        "retentionReason": "expiryAt",
+        "isVisible": true,
+        "isActionValid": true,
+        "withinSevenDayHorizon": true,
+        "plannerPastGraceHours": 6,
+        "plannerEligibleByLifecycle": true
+      }
+    },
+    {
+      "title": "December 2026 Calendar For Movies And OTT: Every Big Release From Dec 1 To 31 You Can't Miss",
+      "summary": "December 2026 Calendar For Movies And OTT: Every Big Release From Dec 1 To 31 You Can't Miss    Herzindagi",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNMDEyWjJZUXFXYTJsQVgzMmJlSDczS3lvY3FQNmRfUW5SVGtxbmIzVEVNa1hlN0FIWnhLVGJCdG1CTU9QMVpXS3dlNDRXQmtDOUZDM001TUdnSTQta1hQaGthMWI3MkZyeXFjTWdnOVUtWXpSNFNXRHlZaTZhS0haU1R5U2E3NFZrSEVnSlNEclMySzlmbUJia3lPT0pPdmJfSVRuQ3NuRUVfODJJeVBFRWs0SEZqbl9TWU9hcDBHUUFoM1hRMFNYUnNYWEs2ZVRDX2NvNWwtc9IB3gFBVV95cUxOTWlLeDViNjloMkVCbER2VUUtMjN2WEh3aFJKWm9rR1ZvS241MzNMYTRUTlJKNVNTOXNJaVZsSkxFWEJad0VlUEVsQ3NVQkxnRTRtS0w4MzFFRXBmRUdfRERxU2thcENMX0xDU05xSjZjSjNTcVpaMWM4YnBTV0RydEoxX0RCOGVzUUJVbXBXMW9memdWdUJGbU11Tk5oRU1DVUR6eGpaenp2bGNOSGhZSkgwanQwN1Fva0Zfd2NHcmtzOUdDdE9IQVBuZEtvTDYzTERPSTA5MmxXaWRoTVE?oc=5",
+      "source": "Herzindagi",
+      "sourceUrl": "https://www.herzindagi.com",
+      "sourceAuthority": "retailer_or_news",
+      "sourceGroup": "google_news",
+      "category": "movies",
+      "publishedAt": 1796441626000,
+      "eventStartAt": 1796083200000,
+      "eventEndAt": 1798761600000,
+      "expiryAt": 1798761600000,
+      "dateConfidence": "range",
+      "dateSource": "title_or_summary",
+      "datePrecision": "day",
+      "eventDateKey": "2026-12-01",
+      "acquisitionLocation": "India",
+      "city": null,
+      "region": "india",
+      "localityScore": 0.5,
+      "language": "en",
+      "id": "33183f2ef15b7ad4",
+      "suppressionReason": null,
+      "actionabilityScore": 0.5,
+      "plannerEligible": true,
+      "observedAt": 1796471715459,
+      "contentClass": "upahead_event",
+      "lifecycle": {
+        "contentClass": "upahead_event",
+        "displayUntil": 1798761600000,
+        "archiveUntil": 1799366400000,
         "retentionReason": "expiryAt",
         "isVisible": true,
         "isActionValid": true,
@@ -69,7 +309,7 @@
       "suppressionReason": null,
       "actionabilityScore": 0.5,
       "plannerEligible": true,
-      "observedAt": 1796417318818,
+      "observedAt": 1796471715459,
       "contentClass": "upahead_event",
       "lifecycle": {
         "contentClass": "upahead_event",
@@ -103,8 +343,8 @@
       "id": "279ee48c7f591f83",
       "suppressionReason": null,
       "actionabilityScore": 0.5,
-      "plannerEligible": true,
-      "observedAt": 1796417318818,
+      "plannerEligible": false,
+      "observedAt": 1796471715459,
       "contentClass": "upahead_event",
       "lifecycle": {
         "contentClass": "upahead_event",
@@ -115,47 +355,7 @@
         "isActionValid": true,
         "withinSevenDayHorizon": true,
         "plannerPastGraceHours": 6,
-        "plannerEligibleByLifecycle": true
-      }
-    },
-    {
-      "title": "OTT Releases This Week Tamil (இந்த வாரம் தமிழ் OTT வெளியீல்கள்) – 5th Dec to 11th Dec",
-      "summary": "OTT Releases This Week Tamil (இந்த வாரம் தமிழ் OTT வெளியீல்கள்) – 5th Dec to 11th Dec    Vi",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE42ZEFUcnIxZVlZaW9xblltTVU5LXVGZVBVWGtDbHJFZ09LRm1ianBvczlEOHlQdDBVODRtT3BPeUcxVFFidGdpT0xzMVc4cG1UYkgyUzhDTlo1M3NOX3ZkRlhiQQ?oc=5",
-      "source": "Vi",
-      "sourceUrl": "https://www.myvi.in",
-      "sourceAuthority": "retailer_or_news",
-      "sourceGroup": "google_news",
-      "category": "movies",
-      "publishedAt": 1796396986000,
-      "eventStartAt": 1796428800000,
-      "eventEndAt": 1797033600000,
-      "expiryAt": 1797033600000,
-      "dateConfidence": "range",
-      "dateSource": "title_or_summary",
-      "datePrecision": "day",
-      "eventDateKey": "2026-12-05",
-      "acquisitionLocation": "India",
-      "city": null,
-      "region": "india",
-      "localityScore": 0.5,
-      "language": "en",
-      "id": "16b613bb867ee4c7",
-      "suppressionReason": null,
-      "actionabilityScore": 0.5,
-      "plannerEligible": true,
-      "observedAt": 1796417318818,
-      "contentClass": "upahead_event",
-      "lifecycle": {
-        "contentClass": "upahead_event",
-        "displayUntil": 1797033600000,
-        "archiveUntil": 1797638400000,
-        "retentionReason": "expiryAt",
-        "isVisible": true,
-        "isActionValid": true,
-        "withinSevenDayHorizon": true,
-        "plannerPastGraceHours": 6,
-        "plannerEligibleByLifecycle": true
+        "plannerEligibleByLifecycle": false
       }
     },
     {
@@ -184,7 +384,7 @@
       "suppressionReason": null,
       "actionabilityScore": 0.5,
       "plannerEligible": true,
-      "observedAt": 1796417318818,
+      "observedAt": 1796471715459,
       "contentClass": "upahead_event",
       "lifecycle": {
         "contentClass": "upahead_event",
@@ -224,52 +424,12 @@
       "suppressionReason": null,
       "actionabilityScore": 0.5,
       "plannerEligible": true,
-      "observedAt": 1796417318818,
+      "observedAt": 1796471715459,
       "contentClass": "upahead_event",
       "lifecycle": {
         "contentClass": "upahead_event",
         "displayUntil": 1796601600000,
         "archiveUntil": 1797206400000,
-        "retentionReason": "expiryAt",
-        "isVisible": true,
-        "isActionValid": true,
-        "withinSevenDayHorizon": true,
-        "plannerPastGraceHours": 6,
-        "plannerEligibleByLifecycle": true
-      }
-    },
-    {
-      "title": "OTT Releases This Week - 5th Dec to 11th Dec",
-      "summary": "OTT Releases This Week - 5th Dec to 11th Dec    Vi",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5ETE5Sd05UQTd0RG41b0I3SGxTcWJvLXk0QlRZWFp0XzJDeHMxZU9UMUtpZ0dhb1JMcFdzcWJXRWRRX1ZYYjd2SUtfTVdKaGM4ZkpzWW14bjNkNFk?oc=5",
-      "source": "Vi",
-      "sourceUrl": "https://www.myvi.in",
-      "sourceAuthority": "retailer_or_news",
-      "sourceGroup": "google_news",
-      "category": "movies",
-      "publishedAt": 1796390273000,
-      "eventStartAt": 1796428800000,
-      "eventEndAt": 1797033600000,
-      "expiryAt": 1797033600000,
-      "dateConfidence": "range",
-      "dateSource": "title_or_summary",
-      "datePrecision": "day",
-      "eventDateKey": "2026-12-05",
-      "acquisitionLocation": "India",
-      "city": null,
-      "region": "india",
-      "localityScore": 0.5,
-      "language": "en",
-      "id": "c94217fd51fc2f7c",
-      "suppressionReason": null,
-      "actionabilityScore": 0.5,
-      "plannerEligible": true,
-      "observedAt": 1796417318818,
-      "contentClass": "upahead_event",
-      "lifecycle": {
-        "contentClass": "upahead_event",
-        "displayUntil": 1797033600000,
-        "archiveUntil": 1797638400000,
         "retentionReason": "expiryAt",
         "isVisible": true,
         "isActionValid": true,
@@ -304,7 +464,7 @@
       "suppressionReason": null,
       "actionabilityScore": 0.7,
       "plannerEligible": true,
-      "observedAt": 1796417318818,
+      "observedAt": 1796471715459,
       "contentClass": "upahead_alert",
       "lifecycle": {
         "contentClass": "upahead_alert",
@@ -344,7 +504,7 @@
       "suppressionReason": null,
       "actionabilityScore": 0.7,
       "plannerEligible": true,
-      "observedAt": 1796417318818,
+      "observedAt": 1796471715459,
       "contentClass": "upahead_alert",
       "lifecycle": {
         "contentClass": "upahead_alert",
@@ -384,7 +544,7 @@
       "suppressionReason": null,
       "actionabilityScore": 0.7,
       "plannerEligible": true,
-      "observedAt": 1796417318818,
+      "observedAt": 1796471715459,
       "contentClass": "upahead_alert",
       "lifecycle": {
         "contentClass": "upahead_alert",
@@ -399,43 +559,83 @@
       }
     },
     {
-      "title": "Heavy rain forecast in 15 Tamil Nadu districts, Chennai may receive evening showers",
-      "summary": "Heavy rain forecast in 15 Tamil Nadu districts, Chennai may receive evening showers    DD News",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNR0xmN0xIdWVyamhtZU1kQVFISUZKWUllcG9nZkdHOUhIU2JrV095bmJMdmpXM1ViaU96OGZnb1dYRlhBNkNBQ0xoTFdVOFNtazdyRTBIZjZ5c3BsSHZ6RXI2TTgxb0hCcTloNUdSM2I3b3NMN3RLS3FuazNZTG16TVNCbFJwd2ZzbUlncHR3UnNrXzl1Y1FIbC1fT1VWUTRYY1ZiY0JYd0xYUG50?oc=5",
-      "source": "DD News",
-      "sourceUrl": "https://ddnews.gov.in",
+      "title": "Chennai Power Cut On December 5: Over 100 Locations To Be Hit By Supply On Saturday",
+      "summary": "Chennai Power Cut On December 5: Over 100 Locations To Be Hit By Supply On Saturday    Oneindia",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOcm16S1RFTlpCa3ZndktDdXQ3NHdfLW4wSno3akNjNmxQRTZVY1JYVlY3cUpIU2pKMW9QeUc5RGhTWXhRNUNNcnZpdzViTUpGYWhsREVORzlsSU5YM3NaQ1NWMnN3cVVGdTBkaHhVeUlxSDFlUkM0Njd3MElzeGp6S2JZdTdqOGZPWW5RWVB1TlpZUmJGZHJnTWY1cWhSMjhWUEk4T1VOSmhLVVh4MXdiZmtIN0M1eWlWQVc0Sk5qc3Yza05ZSXhv?oc=5",
+      "source": "Oneindia",
+      "sourceUrl": "https://www.oneindia.com",
       "sourceAuthority": "news_report",
       "sourceGroup": "google_news",
-      "category": "weather_alerts",
-      "publishedAt": 1796373887000,
-      "eventStartAt": null,
+      "category": "civic",
+      "publishedAt": 1796376554000,
+      "eventStartAt": 1796428800000,
       "eventEndAt": null,
-      "expiryAt": 1796460287000,
-      "dateConfidence": "unknown",
-      "dateSource": "none",
-      "datePrecision": null,
-      "eventDateKey": null,
+      "expiryAt": 1796495400000,
+      "dateConfidence": "inferred",
+      "dateSource": "title_or_summary",
+      "datePrecision": "day",
+      "eventDateKey": "2026-12-05",
       "acquisitionLocation": "Chennai",
       "city": "Chennai",
       "region": "tn",
       "localityScore": 1.0,
       "language": "en",
-      "id": "1140d4e7c72ca3da",
+      "id": "9024e69df6d6cdba",
       "suppressionReason": null,
       "actionabilityScore": 0.7,
       "plannerEligible": true,
-      "observedAt": 1796417318818,
+      "observedAt": 1796471715459,
       "contentClass": "upahead_alert",
       "lifecycle": {
         "contentClass": "upahead_alert",
-        "displayUntil": 1796460287000,
-        "archiveUntil": 1797065087000,
+        "displayUntil": 1796495400000,
+        "archiveUntil": 1797100200000,
         "retentionReason": "expiryAt",
         "isVisible": true,
         "isActionValid": true,
         "withinSevenDayHorizon": true,
         "plannerPastGraceHours": 6,
-        "plannerEligibleByLifecycle": false
+        "plannerEligibleByLifecycle": true
+      }
+    },
+    {
+      "title": "New OTT releases this weekend: 6 new movies and shows coming on Netflix, JioHotstar, Prime Video and more",
+      "summary": "New OTT releases this weekend: 6 new movies and shows coming on Netflix, JioHotstar, Prime Video and more    The Economic Times",
+      "url": "https://news.google.com/rss/articles/CBMilwJBVV95cUxPNjBQV0xVUjNQREZ5UTFad01CaG5zZ09qaVNmZ2pjZGQ3RnBETldqQWRlRmRnbWNzblRpTUdDeU1HeEJrYXNNRkxPcjJ6b0dueHBGdTZweG1Jd0l2RmhGaWs2eXg4RW1PYzVkNnZ2WkRlTnhSTXBrYlhUUXRadGpEYURsM0FvWUhVZWxseXg5SnpFUWMyYUdLRHFYZWFoT3o1cmlwQUpPZ2Q3UUNPeWlBMlh1SVF5cDRQUHpEdXcyVDZ5cWtCcktUa2hnRC04TnRidzdPREE2SnVVcFFYODF6dS1Rd19rR3hUSG5pZ3lPTTRON01TdTlzbmZkLV9pWFRtc0ppRTN1VUVnMjI3WHRtcXpOajFSdlk?oc=5",
+      "source": "The Economic Times",
+      "sourceUrl": "https://m.economictimes.com",
+      "sourceAuthority": "retailer_or_news",
+      "sourceGroup": "google_news",
+      "category": "movies",
+      "publishedAt": 1796367935000,
+      "eventStartAt": 1796428800000,
+      "eventEndAt": 1796601600000,
+      "expiryAt": 1796601600000,
+      "dateConfidence": "range",
+      "dateSource": "title_or_summary",
+      "datePrecision": "day",
+      "eventDateKey": "2026-12-05",
+      "acquisitionLocation": "India",
+      "city": null,
+      "region": "india",
+      "localityScore": 0.5,
+      "language": "en",
+      "id": "2eb76c00ad4488b5",
+      "suppressionReason": null,
+      "actionabilityScore": 0.5,
+      "plannerEligible": true,
+      "observedAt": 1796471715459,
+      "contentClass": "upahead_event",
+      "lifecycle": {
+        "contentClass": "upahead_event",
+        "displayUntil": 1796601600000,
+        "archiveUntil": 1797206400000,
+        "retentionReason": "expiryAt",
+        "isVisible": true,
+        "isActionValid": true,
+        "withinSevenDayHorizon": true,
+        "plannerPastGraceHours": 6,
+        "plannerEligibleByLifecycle": true
       }
     },
     {
@@ -464,7 +664,7 @@
       "suppressionReason": null,
       "actionabilityScore": 0.5,
       "plannerEligible": true,
-      "observedAt": 1796417318818,
+      "observedAt": 1796471715459,
       "contentClass": "upahead_event",
       "lifecycle": {
         "contentClass": "upahead_event",
@@ -504,7 +704,7 @@
       "suppressionReason": null,
       "actionabilityScore": 0.5,
       "plannerEligible": true,
-      "observedAt": 1796417318818,
+      "observedAt": 1796471715459,
       "contentClass": "upahead_event",
       "lifecycle": {
         "contentClass": "upahead_event",
@@ -579,7 +779,7 @@
       "suppressionReason": null,
       "actionabilityScore": 0.5,
       "plannerEligible": true,
-      "observedAt": 1796417318818,
+      "observedAt": 1796471715459,
       "contentClass": "upahead_event",
       "lifecycle": {
         "contentClass": "upahead_event",
@@ -699,7 +899,7 @@
       "suppressionReason": null,
       "actionabilityScore": 0.5,
       "plannerEligible": true,
-      "observedAt": 1796417318818,
+      "observedAt": 1796471715459,
       "contentClass": "upahead_event",
       "lifecycle": {
         "contentClass": "upahead_event",
@@ -739,7 +939,7 @@
       "suppressionReason": null,
       "actionabilityScore": 0.5,
       "plannerEligible": true,
-      "observedAt": 1796417318818,
+      "observedAt": 1796471715459,
       "contentClass": "upahead_event",
       "lifecycle": {
         "contentClass": "upahead_event",
@@ -779,7 +979,7 @@
       "suppressionReason": null,
       "actionabilityScore": 0.5,
       "plannerEligible": true,
-      "observedAt": 1796417318818,
+      "observedAt": 1796471715459,
       "contentClass": "upahead_event",
       "lifecycle": {
         "contentClass": "upahead_event",
@@ -819,7 +1019,7 @@
       "suppressionReason": null,
       "actionabilityScore": 0.6,
       "plannerEligible": true,
-      "observedAt": 1796417318818,
+      "observedAt": 1796471715459,
       "contentClass": "upahead_event",
       "lifecycle": {
         "contentClass": "upahead_event",
@@ -859,7 +1059,7 @@
       "suppressionReason": null,
       "actionabilityScore": 0.5,
       "plannerEligible": true,
-      "observedAt": 1796417318818,
+      "observedAt": 1796471715459,
       "contentClass": "upahead_event",
       "lifecycle": {
         "contentClass": "upahead_event",
@@ -899,52 +1099,12 @@
       "suppressionReason": null,
       "actionabilityScore": 0.5,
       "plannerEligible": true,
-      "observedAt": 1796417318818,
+      "observedAt": 1796471715459,
       "contentClass": "upahead_event",
       "lifecycle": {
         "contentClass": "upahead_event",
         "displayUntil": 1797033600000,
         "archiveUntil": 1797638400000,
-        "retentionReason": "expiryAt",
-        "isVisible": true,
-        "isActionValid": true,
-        "withinSevenDayHorizon": true,
-        "plannerPastGraceHours": 6,
-        "plannerEligibleByLifecycle": true
-      }
-    },
-    {
-      "title": "December 2026 Calendar For Movies And OTT: Every Big Release From Dec 1 To 31 You Can't Miss",
-      "summary": "December 2026 Calendar For Movies And OTT: Every Big Release From Dec 1 To 31 You Can't Miss    Herzindagi",
-      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNMDEyWjJZUXFXYTJsQVgzMmJlSDczS3lvY3FQNmRfUW5SVGtxbmIzVEVNa1hlN0FIWnhLVGJCdG1CTU9QMVpXS3dlNDRXQmtDOUZDM001TUdnSTQta1hQaGthMWI3MkZyeXFjTWdnOVUtWXpSNFNXRHlZaTZhS0haU1R5U2E3NFZrSEVnSlNEclMySzlmbUJia3lPT0pPdmJfSVRuQ3NuRUVfODJJeVBFRWs0SEZqbl9TWU9hcDBHUUFoM1hRMFNYUnNYWEs2ZVRDX2NvNWwtc9IB3gFBVV95cUxOTWlLeDViNjloMkVCbER2VUUtMjN2WEh3aFJKWm9rR1ZvS241MzNMYTRUTlJKNVNTOXNJaVZsSkxFWEJad0VlUEVsQ3NVQkxnRTRtS0w4MzFFRXBmRUdfRERxU2thcENMX0xDU05xSjZjSjNTcVpaMWM4YnBTV0RydEoxX0RCOGVzUUJVbXBXMW9memdWdUJGbU11Tk5oRU1DVUR6eGpaenp2bGNOSGhZSkgwanQwN1Fva0Zfd2NHcmtzOUdDdE9IQVBuZEtvTDYzTERPSTA5MmxXaWRoTVE?oc=5",
-      "source": "Herzindagi",
-      "sourceUrl": "https://www.herzindagi.com",
-      "sourceAuthority": "retailer_or_news",
-      "sourceGroup": "google_news",
-      "category": "movies",
-      "publishedAt": 1796112000000,
-      "eventStartAt": 1796083200000,
-      "eventEndAt": 1798761600000,
-      "expiryAt": 1798761600000,
-      "dateConfidence": "range",
-      "dateSource": "title_or_summary",
-      "datePrecision": "day",
-      "eventDateKey": "2026-12-01",
-      "acquisitionLocation": "India",
-      "city": null,
-      "region": "india",
-      "localityScore": 0.5,
-      "language": "en",
-      "id": "33183f2ef15b7ad4",
-      "suppressionReason": null,
-      "actionabilityScore": 0.5,
-      "plannerEligible": true,
-      "observedAt": 1796417318818,
-      "contentClass": "upahead_event",
-      "lifecycle": {
-        "contentClass": "upahead_event",
-        "displayUntil": 1798761600000,
-        "archiveUntil": 1799366400000,
         "retentionReason": "expiryAt",
         "isVisible": true,
         "isActionValid": true,
@@ -979,7 +1139,7 @@
       "suppressionReason": null,
       "actionabilityScore": 0.5,
       "plannerEligible": true,
-      "observedAt": 1796417318818,
+      "observedAt": 1796471715459,
       "contentClass": "upahead_event",
       "lifecycle": {
         "contentClass": "upahead_event",
@@ -1019,7 +1179,7 @@
       "suppressionReason": null,
       "actionabilityScore": 0.5,
       "plannerEligible": true,
-      "observedAt": 1796377230444,
+      "observedAt": 1796471715459,
       "contentClass": "upahead_event",
       "lifecycle": {
         "contentClass": "upahead_event",
@@ -1139,7 +1299,7 @@
       "suppressionReason": null,
       "actionabilityScore": 0.5,
       "plannerEligible": true,
-      "observedAt": 1796026984238,
+      "observedAt": 1796471715459,
       "contentClass": "upahead_event",
       "lifecycle": {
         "contentClass": "upahead_event",
@@ -1836,7 +1996,7 @@
       ],
       "category": "events",
       "publishedAt": null,
-      "observedAt": 1796439263963,
+      "observedAt": 1796471715459,
       "dateSource": "structured_source",
       "dateConfidence": "exact",
       "suppressionReason": null,
@@ -2245,7 +2405,7 @@
         "isActionValid": true,
         "withinSevenDayHorizon": true,
         "plannerPastGraceHours": 6,
-        "plannerEligibleByLifecycle": true
+        "plannerEligibleByLifecycle": false
       }
     },
     {
@@ -2293,7 +2453,7 @@
         "isActionValid": true,
         "withinSevenDayHorizon": true,
         "plannerPastGraceHours": 6,
-        "plannerEligibleByLifecycle": true
+        "plannerEligibleByLifecycle": false
       }
     },
     {
@@ -2341,7 +2501,7 @@
         "isActionValid": true,
         "withinSevenDayHorizon": true,
         "plannerPastGraceHours": 6,
-        "plannerEligibleByLifecycle": true
+        "plannerEligibleByLifecycle": false
       }
     },
     {
@@ -2389,7 +2549,7 @@
         "isActionValid": true,
         "withinSevenDayHorizon": true,
         "plannerPastGraceHours": 6,
-        "plannerEligibleByLifecycle": true
+        "plannerEligibleByLifecycle": false
       }
     },
     {
@@ -2437,7 +2597,7 @@
         "isActionValid": true,
         "withinSevenDayHorizon": true,
         "plannerPastGraceHours": 6,
-        "plannerEligibleByLifecycle": true
+        "plannerEligibleByLifecycle": false
       }
     },
     {
@@ -2456,7 +2616,7 @@
       ],
       "category": "events",
       "publishedAt": null,
-      "observedAt": 1796439263963,
+      "observedAt": 1796471715459,
       "dateSource": "structured_source",
       "dateConfidence": "exact",
       "suppressionReason": null,
@@ -2577,7 +2737,7 @@
         "isActionValid": true,
         "withinSevenDayHorizon": true,
         "plannerPastGraceHours": 6,
-        "plannerEligibleByLifecycle": true
+        "plannerEligibleByLifecycle": false
       }
     },
     {
@@ -2625,7 +2785,7 @@
         "isActionValid": true,
         "withinSevenDayHorizon": true,
         "plannerPastGraceHours": 6,
-        "plannerEligibleByLifecycle": true
+        "plannerEligibleByLifecycle": false
       }
     },
     {
@@ -2673,7 +2833,7 @@
         "isActionValid": true,
         "withinSevenDayHorizon": true,
         "plannerPastGraceHours": 6,
-        "plannerEligibleByLifecycle": true
+        "plannerEligibleByLifecycle": false
       }
     },
     {
@@ -2721,7 +2881,7 @@
         "isActionValid": true,
         "withinSevenDayHorizon": true,
         "plannerPastGraceHours": 6,
-        "plannerEligibleByLifecycle": true
+        "plannerEligibleByLifecycle": false
       }
     },
     {
@@ -2769,7 +2929,7 @@
         "isActionValid": true,
         "withinSevenDayHorizon": true,
         "plannerPastGraceHours": 6,
-        "plannerEligibleByLifecycle": true
+        "plannerEligibleByLifecycle": false
       }
     },
     {
@@ -2865,7 +3025,7 @@
         "isActionValid": true,
         "withinSevenDayHorizon": true,
         "plannerPastGraceHours": 6,
-        "plannerEligibleByLifecycle": true
+        "plannerEligibleByLifecycle": false
       }
     },
     {
@@ -2913,7 +3073,7 @@
         "isActionValid": true,
         "withinSevenDayHorizon": true,
         "plannerPastGraceHours": 6,
-        "plannerEligibleByLifecycle": true
+        "plannerEligibleByLifecycle": false
       }
     },
     {
@@ -2961,7 +3121,7 @@
         "isActionValid": true,
         "withinSevenDayHorizon": true,
         "plannerPastGraceHours": 6,
-        "plannerEligibleByLifecycle": true
+        "plannerEligibleByLifecycle": false
       }
     },
     {
@@ -3009,7 +3169,7 @@
         "isActionValid": true,
         "withinSevenDayHorizon": true,
         "plannerPastGraceHours": 6,
-        "plannerEligibleByLifecycle": true
+        "plannerEligibleByLifecycle": false
       }
     },
     {
@@ -3105,7 +3265,7 @@
         "isActionValid": true,
         "withinSevenDayHorizon": true,
         "plannerPastGraceHours": 6,
-        "plannerEligibleByLifecycle": true
+        "plannerEligibleByLifecycle": false
       }
     },
     {
@@ -3153,7 +3313,7 @@
         "isActionValid": true,
         "withinSevenDayHorizon": true,
         "plannerPastGraceHours": 6,
-        "plannerEligibleByLifecycle": true
+        "plannerEligibleByLifecycle": false
       }
     },
     {
@@ -3201,7 +3361,7 @@
         "isActionValid": true,
         "withinSevenDayHorizon": true,
         "plannerPastGraceHours": 6,
-        "plannerEligibleByLifecycle": true
+        "plannerEligibleByLifecycle": false
       }
     },
     {
@@ -3249,7 +3409,7 @@
         "isActionValid": true,
         "withinSevenDayHorizon": true,
         "plannerPastGraceHours": 6,
-        "plannerEligibleByLifecycle": true
+        "plannerEligibleByLifecycle": false
       }
     },
     {
@@ -3297,7 +3457,7 @@
         "isActionValid": true,
         "withinSevenDayHorizon": true,
         "plannerPastGraceHours": 6,
-        "plannerEligibleByLifecycle": true
+        "plannerEligibleByLifecycle": false
       }
     },
     {
@@ -3316,7 +3476,7 @@
       ],
       "category": "events",
       "publishedAt": null,
-      "observedAt": 1796439263963,
+      "observedAt": 1796471715459,
       "dateSource": "structured_source",
       "dateConfidence": "exact",
       "suppressionReason": null,
@@ -3389,7 +3549,7 @@
         "isActionValid": true,
         "withinSevenDayHorizon": true,
         "plannerPastGraceHours": 6,
-        "plannerEligibleByLifecycle": true
+        "plannerEligibleByLifecycle": false
       }
     },
     {
@@ -3840,7 +4000,7 @@
       ],
       "category": "events",
       "publishedAt": null,
-      "observedAt": 1796439263963,
+      "observedAt": 1796471715459,
       "dateSource": "structured_source",
       "dateConfidence": "exact",
       "suppressionReason": null,
@@ -3932,7 +4092,7 @@
       ],
       "category": "events",
       "publishedAt": null,
-      "observedAt": 1796439263963,
+      "observedAt": 1796471715459,
       "dateSource": "structured_source",
       "dateConfidence": "exact",
       "suppressionReason": null,
@@ -3980,7 +4140,7 @@
       ],
       "category": "events",
       "publishedAt": null,
-      "observedAt": 1796439263963,
+      "observedAt": 1796471715459,
       "dateSource": "structured_source",
       "dateConfidence": "exact",
       "suppressionReason": null,
@@ -4011,11 +4171,1495 @@
         "plannerPastGraceHours": 6,
         "plannerEligibleByLifecycle": true
       }
+    },
+    {
+      "id": "14d32f982a3147c72f11f7bb",
+      "title": "Chennai Chess Connect",
+      "url": "https://chennai2go.in/event/chennai-chess-connect-20261206-2c9a3c",
+      "source": "chennai2go",
+      "sourceUrl": "https://chennai2go.in/event/chennai-chess-connect-20261206-2c9a3c",
+      "sourceGroup": "chennai-calendar",
+      "sourceAuthority": "event_listing",
+      "city": "Chennai",
+      "region": "tn",
+      "localityScore": 1,
+      "affectedLocations": [
+        "Chennai"
+      ],
+      "category": "events",
+      "publishedAt": null,
+      "observedAt": 1796471715459,
+      "dateSource": "structured_source",
+      "dateConfidence": "exact",
+      "suppressionReason": null,
+      "displayEligible": true,
+      "actionabilityScore": 0.8,
+      "language": "en",
+      "eventStartAt": 1796530500000,
+      "eventEndAt": null,
+      "expiryAt": 1796581800000,
+      "eventDateKey": "2026-12-06",
+      "datePrecision": "time",
+      "eventDateEndKey": null,
+      "eventDateEndExclusiveKey": null,
+      "eventEndPrecision": "day",
+      "expirySource": "event_day_display_boundary",
+      "venue": "Rotticious",
+      "summary": "Rotticious, Chennai. 9:45 AM. Confirm availability with the organiser; end time not provided.",
+      "plannerEligible": true,
+      "contentClass": "upahead_event",
+      "lifecycle": {
+        "contentClass": "upahead_event",
+        "displayUntil": 1796581800000,
+        "archiveUntil": 1797186600000,
+        "retentionReason": "expiryAt",
+        "isVisible": true,
+        "isActionValid": true,
+        "withinSevenDayHorizon": true,
+        "plannerPastGraceHours": 6,
+        "plannerEligibleByLifecycle": true
+      }
+    },
+    {
+      "id": "ba641e64b59727a92296f6b7",
+      "title": "Children Day Celebration Drawing Competition",
+      "url": "https://chennai2go.in/event/children-day-celebration-drawing-competition-20261206-c824c1",
+      "source": "chennai2go",
+      "sourceUrl": "https://chennai2go.in/event/children-day-celebration-drawing-competition-20261206-c824c1",
+      "sourceGroup": "chennai-calendar",
+      "sourceAuthority": "event_listing",
+      "city": "Chennai",
+      "region": "tn",
+      "localityScore": 1,
+      "affectedLocations": [
+        "Chennai"
+      ],
+      "category": "events",
+      "publishedAt": null,
+      "observedAt": 1796471715459,
+      "dateSource": "structured_source",
+      "dateConfidence": "exact",
+      "suppressionReason": null,
+      "displayEligible": true,
+      "actionabilityScore": 0.8,
+      "language": "en",
+      "eventStartAt": 1796531400000,
+      "eventEndAt": null,
+      "expiryAt": 1796581800000,
+      "eventDateKey": "2026-12-06",
+      "datePrecision": "time",
+      "eventDateEndKey": null,
+      "eventDateEndExclusiveKey": null,
+      "eventEndPrecision": "day",
+      "expirySource": "event_day_display_boundary",
+      "venue": "Decathlon Sports",
+      "summary": "Decathlon Sports, Chennai. 10:00 AM. Confirm availability with the organiser; end time not provided.",
+      "plannerEligible": true,
+      "contentClass": "upahead_event",
+      "lifecycle": {
+        "contentClass": "upahead_event",
+        "displayUntil": 1796581800000,
+        "archiveUntil": 1797186600000,
+        "retentionReason": "expiryAt",
+        "isVisible": true,
+        "isActionValid": true,
+        "withinSevenDayHorizon": true,
+        "plannerPastGraceHours": 6,
+        "plannerEligibleByLifecycle": true
+      }
+    },
+    {
+      "id": "4a3285108e08d19834997e08",
+      "title": "Face and Faceless Channel Creation Using AI",
+      "url": "https://chennai2go.in/event/face-and-faceless-channel-creation-using-ai-20261206-51f223",
+      "source": "chennai2go",
+      "sourceUrl": "https://chennai2go.in/event/face-and-faceless-channel-creation-using-ai-20261206-51f223",
+      "sourceGroup": "chennai-calendar",
+      "sourceAuthority": "event_listing",
+      "city": "Chennai",
+      "region": "tn",
+      "localityScore": 1,
+      "affectedLocations": [
+        "Chennai"
+      ],
+      "category": "events",
+      "publishedAt": null,
+      "observedAt": 1796471715459,
+      "dateSource": "structured_source",
+      "dateConfidence": "exact",
+      "suppressionReason": null,
+      "displayEligible": true,
+      "actionabilityScore": 0.8,
+      "language": "en",
+      "eventStartAt": 1796531400000,
+      "eventEndAt": null,
+      "expiryAt": 1796581800000,
+      "eventDateKey": "2026-12-06",
+      "datePrecision": "time",
+      "eventDateEndKey": null,
+      "eventDateEndExclusiveKey": null,
+      "eventEndPrecision": "day",
+      "expirySource": "event_day_display_boundary",
+      "venue": "Nakshatra Pre School",
+      "summary": "Nakshatra Pre School, Chennai. 10:00 AM. Confirm availability with the organiser; end time not provided.",
+      "plannerEligible": true,
+      "contentClass": "upahead_event",
+      "lifecycle": {
+        "contentClass": "upahead_event",
+        "displayUntil": 1796581800000,
+        "archiveUntil": 1797186600000,
+        "retentionReason": "expiryAt",
+        "isVisible": true,
+        "isActionValid": true,
+        "withinSevenDayHorizon": true,
+        "plannerPastGraceHours": 6,
+        "plannerEligibleByLifecycle": true
+      }
+    },
+    {
+      "id": "7dfd0e896d333ff6add52364",
+      "title": "State Level Yoga Competition",
+      "url": "https://chennai2go.in/event/state-level-yoga-competition-20261206-932fbc",
+      "source": "chennai2go",
+      "sourceUrl": "https://chennai2go.in/event/state-level-yoga-competition-20261206-932fbc",
+      "sourceGroup": "chennai-calendar",
+      "sourceAuthority": "event_listing",
+      "city": "Chennai",
+      "region": "tn",
+      "localityScore": 1,
+      "affectedLocations": [
+        "Chennai"
+      ],
+      "category": "events",
+      "publishedAt": null,
+      "observedAt": 1796471715459,
+      "dateSource": "structured_source",
+      "dateConfidence": "exact",
+      "suppressionReason": null,
+      "displayEligible": true,
+      "actionabilityScore": 0.8,
+      "language": "en",
+      "eventStartAt": 1796531400000,
+      "eventEndAt": null,
+      "expiryAt": 1796581800000,
+      "eventDateKey": "2026-12-06",
+      "datePrecision": "time",
+      "eventDateEndKey": null,
+      "eventDateEndExclusiveKey": null,
+      "eventEndPrecision": "day",
+      "expirySource": "event_day_display_boundary",
+      "venue": "Decathlon Sports - OMR Perungudi",
+      "summary": "Decathlon Sports - OMR Perungudi, Chennai. 10:00 AM. Confirm availability with the organiser; end time not provided.",
+      "plannerEligible": true,
+      "contentClass": "upahead_event",
+      "lifecycle": {
+        "contentClass": "upahead_event",
+        "displayUntil": 1796581800000,
+        "archiveUntil": 1797186600000,
+        "retentionReason": "expiryAt",
+        "isVisible": true,
+        "isActionValid": true,
+        "withinSevenDayHorizon": true,
+        "plannerPastGraceHours": 6,
+        "plannerEligibleByLifecycle": true
+      }
+    },
+    {
+      "id": "6d2a4225f18a8a8889c13ecd",
+      "title": "Swim & Brunch",
+      "url": "https://chennai2go.in/event/swim-brunch-20261206-932f33",
+      "source": "chennai2go",
+      "sourceUrl": "https://chennai2go.in/event/swim-brunch-20261206-932f33",
+      "sourceGroup": "chennai-calendar",
+      "sourceAuthority": "event_listing",
+      "city": "Chennai",
+      "region": "tn",
+      "localityScore": 1,
+      "affectedLocations": [
+        "Chennai"
+      ],
+      "category": "events",
+      "publishedAt": null,
+      "observedAt": 1796471715459,
+      "dateSource": "structured_source",
+      "dateConfidence": "exact",
+      "suppressionReason": null,
+      "displayEligible": true,
+      "actionabilityScore": 0.8,
+      "language": "en",
+      "eventStartAt": 1796536800000,
+      "eventEndAt": null,
+      "expiryAt": 1796581800000,
+      "eventDateKey": "2026-12-06",
+      "datePrecision": "time",
+      "eventDateEndKey": null,
+      "eventDateEndExclusiveKey": null,
+      "eventEndPrecision": "day",
+      "expirySource": "event_day_display_boundary",
+      "venue": "Blues by Tiki Taka",
+      "summary": "Blues by Tiki Taka, Chennai. 11:30 AM. Confirm availability with the organiser; end time not provided.",
+      "plannerEligible": true,
+      "contentClass": "upahead_event",
+      "lifecycle": {
+        "contentClass": "upahead_event",
+        "displayUntil": 1796581800000,
+        "archiveUntil": 1797186600000,
+        "retentionReason": "expiryAt",
+        "isVisible": true,
+        "isActionValid": true,
+        "withinSevenDayHorizon": true,
+        "plannerPastGraceHours": 6,
+        "plannerEligibleByLifecycle": true
+      }
+    },
+    {
+      "id": "7f3a5d2537864cf102c7d4a9",
+      "title": "Ship with Open-Weight Models - Chennai Edition",
+      "url": "https://chennai2go.in/event/ship-with-open-weight-models-chennai-edition-20261206-60cf04",
+      "source": "chennai2go",
+      "sourceUrl": "https://chennai2go.in/event/ship-with-open-weight-models-chennai-edition-20261206-60cf04",
+      "sourceGroup": "chennai-calendar",
+      "sourceAuthority": "event_listing",
+      "city": "Chennai",
+      "region": "tn",
+      "localityScore": 1,
+      "affectedLocations": [
+        "Chennai"
+      ],
+      "category": "events",
+      "publishedAt": null,
+      "observedAt": 1796471715459,
+      "dateSource": "structured_source",
+      "dateConfidence": "exact",
+      "suppressionReason": null,
+      "displayEligible": true,
+      "actionabilityScore": 0.8,
+      "language": "en",
+      "eventStartAt": 1796538600000,
+      "eventEndAt": null,
+      "expiryAt": 1796581800000,
+      "eventDateKey": "2026-12-06",
+      "datePrecision": "time",
+      "eventDateEndKey": null,
+      "eventDateEndExclusiveKey": null,
+      "eventEndPrecision": "day",
+      "expirySource": "event_day_display_boundary",
+      "venue": "Hotel Ramada Plaza",
+      "summary": "Hotel Ramada Plaza, Chennai. 12:00 PM. Confirm availability with the organiser; end time not provided.",
+      "plannerEligible": true,
+      "contentClass": "upahead_event",
+      "lifecycle": {
+        "contentClass": "upahead_event",
+        "displayUntil": 1796581800000,
+        "archiveUntil": 1797186600000,
+        "retentionReason": "expiryAt",
+        "isVisible": true,
+        "isActionValid": true,
+        "withinSevenDayHorizon": true,
+        "plannerPastGraceHours": 6,
+        "plannerEligibleByLifecycle": true
+      }
+    },
+    {
+      "id": "03e0992b4c372fa8c69bd081",
+      "title": "Texas Hold'em",
+      "url": "https://chennai2go.in/event/texas-hold-em-20261206-6aa9de",
+      "source": "chennai2go",
+      "sourceUrl": "https://chennai2go.in/event/texas-hold-em-20261206-6aa9de",
+      "sourceGroup": "chennai-calendar",
+      "sourceAuthority": "event_listing",
+      "city": "Chennai",
+      "region": "tn",
+      "localityScore": 1,
+      "affectedLocations": [
+        "Chennai"
+      ],
+      "category": "events",
+      "publishedAt": null,
+      "observedAt": 1796471715459,
+      "dateSource": "structured_source",
+      "dateConfidence": "exact",
+      "suppressionReason": null,
+      "displayEligible": true,
+      "actionabilityScore": 0.8,
+      "language": "en",
+      "eventStartAt": 1796542200000,
+      "eventEndAt": null,
+      "expiryAt": 1796581800000,
+      "eventDateKey": "2026-12-06",
+      "datePrecision": "time",
+      "eventDateEndKey": null,
+      "eventDateEndExclusiveKey": null,
+      "eventEndPrecision": "day",
+      "expirySource": "event_day_display_boundary",
+      "venue": "Venue TBA",
+      "summary": "Venue TBA, Chennai. 1:00 PM. Confirm availability with the organiser; end time not provided.",
+      "plannerEligible": true,
+      "contentClass": "upahead_event",
+      "lifecycle": {
+        "contentClass": "upahead_event",
+        "displayUntil": 1796581800000,
+        "archiveUntil": 1797186600000,
+        "retentionReason": "expiryAt",
+        "isVisible": true,
+        "isActionValid": true,
+        "withinSevenDayHorizon": true,
+        "plannerPastGraceHours": 6,
+        "plannerEligibleByLifecycle": true
+      }
+    },
+    {
+      "id": "0dfb7a763ca2a73f6a9546e7",
+      "title": "Holdem Tournament",
+      "url": "https://chennai2go.in/event/holdem-tournament-20261206-5f60be",
+      "source": "chennai2go",
+      "sourceUrl": "https://chennai2go.in/event/holdem-tournament-20261206-5f60be",
+      "sourceGroup": "chennai-calendar",
+      "sourceAuthority": "event_listing",
+      "city": "Chennai",
+      "region": "tn",
+      "localityScore": 1,
+      "affectedLocations": [
+        "Chennai"
+      ],
+      "category": "events",
+      "publishedAt": null,
+      "observedAt": 1796471715459,
+      "dateSource": "structured_source",
+      "dateConfidence": "exact",
+      "suppressionReason": null,
+      "displayEligible": true,
+      "actionabilityScore": 0.8,
+      "language": "en",
+      "eventStartAt": 1796542200000,
+      "eventEndAt": null,
+      "expiryAt": 1796581800000,
+      "eventDateKey": "2026-12-06",
+      "datePrecision": "time",
+      "eventDateEndKey": null,
+      "eventDateEndExclusiveKey": null,
+      "eventEndPrecision": "day",
+      "expirySource": "event_day_display_boundary",
+      "venue": "Venue TBA",
+      "summary": "Venue TBA, Chennai. 1:00 PM. Confirm availability with the organiser; end time not provided.",
+      "plannerEligible": true,
+      "contentClass": "upahead_event",
+      "lifecycle": {
+        "contentClass": "upahead_event",
+        "displayUntil": 1796581800000,
+        "archiveUntil": 1797186600000,
+        "retentionReason": "expiryAt",
+        "isVisible": true,
+        "isActionValid": true,
+        "withinSevenDayHorizon": true,
+        "plannerPastGraceHours": 6,
+        "plannerEligibleByLifecycle": true
+      }
+    },
+    {
+      "id": "b35f67ebcb711af678a8bae3",
+      "title": "Holy Camoly! - Modern Family Trivia",
+      "url": "https://chennai2go.in/event/holy-camoly-modern-family-trivia-20261206-7a95e6",
+      "source": "chennai2go",
+      "sourceUrl": "https://chennai2go.in/event/holy-camoly-modern-family-trivia-20261206-7a95e6",
+      "sourceGroup": "chennai-calendar",
+      "sourceAuthority": "event_listing",
+      "city": "Chennai",
+      "region": "tn",
+      "localityScore": 1,
+      "affectedLocations": [
+        "Chennai"
+      ],
+      "category": "events",
+      "publishedAt": null,
+      "observedAt": 1796471715459,
+      "dateSource": "structured_source",
+      "dateConfidence": "exact",
+      "suppressionReason": null,
+      "displayEligible": true,
+      "actionabilityScore": 0.8,
+      "language": "en",
+      "eventStartAt": 1796549400000,
+      "eventEndAt": null,
+      "expiryAt": 1796581800000,
+      "eventDateKey": "2026-12-06",
+      "datePrecision": "time",
+      "eventDateEndKey": null,
+      "eventDateEndExclusiveKey": null,
+      "eventEndPrecision": "day",
+      "expirySource": "event_day_display_boundary",
+      "venue": "Rhapsody",
+      "summary": "Rhapsody, Chennai. 3:00 PM. Confirm availability with the organiser; end time not provided.",
+      "plannerEligible": true,
+      "contentClass": "upahead_event",
+      "lifecycle": {
+        "contentClass": "upahead_event",
+        "displayUntil": 1796581800000,
+        "archiveUntil": 1797186600000,
+        "retentionReason": "expiryAt",
+        "isVisible": true,
+        "isActionValid": true,
+        "withinSevenDayHorizon": true,
+        "plannerPastGraceHours": 6,
+        "plannerEligibleByLifecycle": true
+      }
+    },
+    {
+      "id": "5f0a4ff9c46a8d2b1420c803",
+      "title": "Subverse Sundays - 20th Edition",
+      "url": "https://chennai2go.in/event/subverse-sundays-20th-edition-20261206-f230b7",
+      "source": "chennai2go",
+      "sourceUrl": "https://chennai2go.in/event/subverse-sundays-20th-edition-20261206-f230b7",
+      "sourceGroup": "chennai-calendar",
+      "sourceAuthority": "event_listing",
+      "city": "Chennai",
+      "region": "tn",
+      "localityScore": 1,
+      "affectedLocations": [
+        "Chennai"
+      ],
+      "category": "events",
+      "publishedAt": null,
+      "observedAt": 1796471715459,
+      "dateSource": "structured_source",
+      "dateConfidence": "exact",
+      "suppressionReason": null,
+      "displayEligible": true,
+      "actionabilityScore": 0.8,
+      "language": "en",
+      "eventStartAt": 1796553000000,
+      "eventEndAt": 1796668200000,
+      "expiryAt": 1796668200000,
+      "eventDateKey": "2026-12-06",
+      "datePrecision": "time",
+      "eventDateEndKey": "2026-12-07",
+      "eventDateEndExclusiveKey": "2026-12-08",
+      "eventEndPrecision": "day",
+      "expirySource": "event_day_display_boundary",
+      "venue": "No Name - Rooftop | Bar | Kitchen",
+      "summary": "No Name - Rooftop | Bar | Kitchen, Chennai. 4:00 PM. Runs until Mon 7 Dec. Confirm availability with the organiser; end time not provided.",
+      "plannerEligible": true,
+      "contentClass": "upahead_event",
+      "lifecycle": {
+        "contentClass": "upahead_event",
+        "displayUntil": 1796668200000,
+        "archiveUntil": 1797273000000,
+        "retentionReason": "expiryAt",
+        "isVisible": true,
+        "isActionValid": true,
+        "withinSevenDayHorizon": true,
+        "plannerPastGraceHours": 6,
+        "plannerEligibleByLifecycle": true
+      }
+    },
+    {
+      "id": "fa34861d2f2c85756d8f9f66",
+      "title": "The Cabinet Room",
+      "url": "https://chennai2go.in/event/the-cabinet-room-20261206-e9e385",
+      "source": "chennai2go",
+      "sourceUrl": "https://chennai2go.in/event/the-cabinet-room-20261206-e9e385",
+      "sourceGroup": "chennai-calendar",
+      "sourceAuthority": "event_listing",
+      "city": "Chennai",
+      "region": "tn",
+      "localityScore": 1,
+      "affectedLocations": [
+        "Chennai"
+      ],
+      "category": "events",
+      "publishedAt": null,
+      "observedAt": 1796471715459,
+      "dateSource": "structured_source",
+      "dateConfidence": "exact",
+      "suppressionReason": null,
+      "displayEligible": true,
+      "actionabilityScore": 0.8,
+      "language": "en",
+      "eventStartAt": 1796553000000,
+      "eventEndAt": null,
+      "expiryAt": 1796581800000,
+      "eventDateKey": "2026-12-06",
+      "datePrecision": "time",
+      "eventDateEndKey": null,
+      "eventDateEndExclusiveKey": null,
+      "eventEndPrecision": "day",
+      "expirySource": "event_day_display_boundary",
+      "venue": "Cafe Open Door",
+      "summary": "Cafe Open Door, Chennai. 4:00 PM. Confirm availability with the organiser; end time not provided.",
+      "plannerEligible": true,
+      "contentClass": "upahead_event",
+      "lifecycle": {
+        "contentClass": "upahead_event",
+        "displayUntil": 1796581800000,
+        "archiveUntil": 1797186600000,
+        "retentionReason": "expiryAt",
+        "isVisible": true,
+        "isActionValid": true,
+        "withinSevenDayHorizon": true,
+        "plannerPastGraceHours": 6,
+        "plannerEligibleByLifecycle": true
+      }
+    },
+    {
+      "id": "dec527d298a2a776c7267dca",
+      "title": "Odyssey into the Wild",
+      "url": "https://chennai2go.in/event/odyssey-into-the-wild-20261206-7477ae",
+      "source": "chennai2go",
+      "sourceUrl": "https://chennai2go.in/event/odyssey-into-the-wild-20261206-7477ae",
+      "sourceGroup": "chennai-calendar",
+      "sourceAuthority": "event_listing",
+      "city": "Chennai",
+      "region": "tn",
+      "localityScore": 1,
+      "affectedLocations": [
+        "Chennai"
+      ],
+      "category": "events",
+      "publishedAt": null,
+      "observedAt": 1796471715459,
+      "dateSource": "structured_source",
+      "dateConfidence": "exact",
+      "suppressionReason": null,
+      "displayEligible": true,
+      "actionabilityScore": 0.8,
+      "language": "en",
+      "eventStartAt": 1796554800000,
+      "eventEndAt": null,
+      "expiryAt": 1796581800000,
+      "eventDateKey": "2026-12-06",
+      "datePrecision": "time",
+      "eventDateEndKey": null,
+      "eventDateEndExclusiveKey": null,
+      "eventEndPrecision": "day",
+      "expirySource": "event_day_display_boundary",
+      "venue": "Koox - Rooftop Asian Grill",
+      "summary": "Koox - Rooftop Asian Grill, Chennai. 4:30 PM. Confirm availability with the organiser; end time not provided.",
+      "plannerEligible": true,
+      "contentClass": "upahead_event",
+      "lifecycle": {
+        "contentClass": "upahead_event",
+        "displayUntil": 1796581800000,
+        "archiveUntil": 1797186600000,
+        "retentionReason": "expiryAt",
+        "isVisible": true,
+        "isActionValid": true,
+        "withinSevenDayHorizon": true,
+        "plannerPastGraceHours": 6,
+        "plannerEligibleByLifecycle": true
+      }
+    },
+    {
+      "id": "29c06a4f31ad12b20de4d0b2",
+      "title": "Affections - A Queer Open Mic",
+      "url": "https://chennai2go.in/event/affections-a-queer-open-mic-20261206-2ce5f3",
+      "source": "chennai2go",
+      "sourceUrl": "https://chennai2go.in/event/affections-a-queer-open-mic-20261206-2ce5f3",
+      "sourceGroup": "chennai-calendar",
+      "sourceAuthority": "event_listing",
+      "city": "Chennai",
+      "region": "tn",
+      "localityScore": 1,
+      "affectedLocations": [
+        "Chennai"
+      ],
+      "category": "events",
+      "publishedAt": null,
+      "observedAt": 1796471715459,
+      "dateSource": "structured_source",
+      "dateConfidence": "exact",
+      "suppressionReason": null,
+      "displayEligible": true,
+      "actionabilityScore": 0.8,
+      "language": "en",
+      "eventStartAt": 1796556600000,
+      "eventEndAt": null,
+      "expiryAt": 1796581800000,
+      "eventDateKey": "2026-12-06",
+      "datePrecision": "time",
+      "eventDateEndKey": null,
+      "eventDateEndExclusiveKey": null,
+      "eventEndPrecision": "day",
+      "expirySource": "event_day_display_boundary",
+      "venue": "Backyard",
+      "summary": "Backyard, Chennai. 5:00 PM. Confirm availability with the organiser; end time not provided.",
+      "plannerEligible": true,
+      "contentClass": "upahead_event",
+      "lifecycle": {
+        "contentClass": "upahead_event",
+        "displayUntil": 1796581800000,
+        "archiveUntil": 1797186600000,
+        "retentionReason": "expiryAt",
+        "isVisible": true,
+        "isActionValid": true,
+        "withinSevenDayHorizon": true,
+        "plannerPastGraceHours": 6,
+        "plannerEligibleByLifecycle": true
+      }
+    },
+    {
+      "id": "a797151f90c9747532d1771f",
+      "title": "Chennai Malayalis' Xmas Jamming",
+      "url": "https://chennai2go.in/event/chennai-malayalis-xmas-jamming-20261206-ae74aa",
+      "source": "chennai2go",
+      "sourceUrl": "https://chennai2go.in/event/chennai-malayalis-xmas-jamming-20261206-ae74aa",
+      "sourceGroup": "chennai-calendar",
+      "sourceAuthority": "event_listing",
+      "city": "Chennai",
+      "region": "tn",
+      "localityScore": 1,
+      "affectedLocations": [
+        "Chennai"
+      ],
+      "category": "events",
+      "publishedAt": null,
+      "observedAt": 1796471715459,
+      "dateSource": "structured_source",
+      "dateConfidence": "exact",
+      "suppressionReason": null,
+      "displayEligible": true,
+      "actionabilityScore": 0.8,
+      "language": "en",
+      "eventStartAt": 1796556600000,
+      "eventEndAt": null,
+      "expiryAt": 1796581800000,
+      "eventDateKey": "2026-12-06",
+      "datePrecision": "time",
+      "eventDateEndKey": null,
+      "eventDateEndExclusiveKey": null,
+      "eventEndPrecision": "day",
+      "expirySource": "event_day_display_boundary",
+      "venue": "Roger That",
+      "summary": "Roger That, Chennai. 5:00 PM. Confirm availability with the organiser; end time not provided.",
+      "plannerEligible": true,
+      "contentClass": "upahead_event",
+      "lifecycle": {
+        "contentClass": "upahead_event",
+        "displayUntil": 1796581800000,
+        "archiveUntil": 1797186600000,
+        "retentionReason": "expiryAt",
+        "isVisible": true,
+        "isActionValid": true,
+        "withinSevenDayHorizon": true,
+        "plannerPastGraceHours": 6,
+        "plannerEligibleByLifecycle": true
+      }
+    },
+    {
+      "id": "cb1098e79008feae4fd132c9",
+      "title": "Silly Sundown Workshop",
+      "url": "https://chennai2go.in/event/silly-sundown-workshop-20261206-fc7dc5",
+      "source": "chennai2go",
+      "sourceUrl": "https://chennai2go.in/event/silly-sundown-workshop-20261206-fc7dc5",
+      "sourceGroup": "chennai-calendar",
+      "sourceAuthority": "event_listing",
+      "city": "Chennai",
+      "region": "tn",
+      "localityScore": 1,
+      "affectedLocations": [
+        "Chennai"
+      ],
+      "category": "events",
+      "publishedAt": null,
+      "observedAt": 1796471715459,
+      "dateSource": "structured_source",
+      "dateConfidence": "exact",
+      "suppressionReason": null,
+      "displayEligible": true,
+      "actionabilityScore": 0.8,
+      "language": "en",
+      "eventStartAt": 1796556600000,
+      "eventEndAt": null,
+      "expiryAt": 1796581800000,
+      "eventDateKey": "2026-12-06",
+      "datePrecision": "time",
+      "eventDateEndKey": null,
+      "eventDateEndExclusiveKey": null,
+      "eventEndPrecision": "day",
+      "expirySource": "event_day_display_boundary",
+      "venue": "Backyard",
+      "summary": "Backyard, Chennai. 5:00 PM. Confirm availability with the organiser; end time not provided.",
+      "plannerEligible": true,
+      "contentClass": "upahead_event",
+      "lifecycle": {
+        "contentClass": "upahead_event",
+        "displayUntil": 1796581800000,
+        "archiveUntil": 1797186600000,
+        "retentionReason": "expiryAt",
+        "isVisible": true,
+        "isActionValid": true,
+        "withinSevenDayHorizon": true,
+        "plannerPastGraceHours": 6,
+        "plannerEligibleByLifecycle": true
+      }
+    },
+    {
+      "id": "5161823e8e9799effba8907d",
+      "title": "Pickleball With Founders - Invite Only",
+      "url": "https://chennai2go.in/event/pickleball-with-founders-invite-only-20261206-6664c6",
+      "source": "chennai2go",
+      "sourceUrl": "https://chennai2go.in/event/pickleball-with-founders-invite-only-20261206-6664c6",
+      "sourceGroup": "chennai-calendar",
+      "sourceAuthority": "event_listing",
+      "city": "Chennai",
+      "region": "tn",
+      "localityScore": 1,
+      "affectedLocations": [
+        "Chennai"
+      ],
+      "category": "events",
+      "publishedAt": null,
+      "observedAt": 1796471715459,
+      "dateSource": "structured_source",
+      "dateConfidence": "exact",
+      "suppressionReason": null,
+      "displayEligible": true,
+      "actionabilityScore": 0.8,
+      "language": "en",
+      "eventStartAt": 1796560200000,
+      "eventEndAt": null,
+      "expiryAt": 1796581800000,
+      "eventDateKey": "2026-12-06",
+      "datePrecision": "time",
+      "eventDateEndKey": null,
+      "eventDateEndExclusiveKey": null,
+      "eventEndPrecision": "day",
+      "expirySource": "event_day_display_boundary",
+      "venue": "Chennai",
+      "summary": "Chennai, Chennai. 6:00 PM. Confirm availability with the organiser; end time not provided.",
+      "plannerEligible": true,
+      "contentClass": "upahead_event",
+      "lifecycle": {
+        "contentClass": "upahead_event",
+        "displayUntil": 1796581800000,
+        "archiveUntil": 1797186600000,
+        "retentionReason": "expiryAt",
+        "isVisible": true,
+        "isActionValid": true,
+        "withinSevenDayHorizon": true,
+        "plannerPastGraceHours": 6,
+        "plannerEligibleByLifecycle": true
+      }
+    },
+    {
+      "id": "9ab01da9d7f326d4966a0f6a",
+      "title": "Andrum Indrum",
+      "url": "https://chennai2go.in/event/andrum-indrum-20261206-c89159",
+      "source": "chennai2go",
+      "sourceUrl": "https://chennai2go.in/event/andrum-indrum-20261206-c89159",
+      "sourceGroup": "chennai-calendar",
+      "sourceAuthority": "event_listing",
+      "city": "Chennai",
+      "region": "tn",
+      "localityScore": 1,
+      "affectedLocations": [
+        "Chennai"
+      ],
+      "category": "events",
+      "publishedAt": null,
+      "observedAt": 1796471715459,
+      "dateSource": "structured_source",
+      "dateConfidence": "exact",
+      "suppressionReason": null,
+      "displayEligible": true,
+      "actionabilityScore": 0.8,
+      "language": "en",
+      "eventStartAt": 1796560500000,
+      "eventEndAt": null,
+      "expiryAt": 1796581800000,
+      "eventDateKey": "2026-12-06",
+      "datePrecision": "time",
+      "eventDateEndKey": null,
+      "eventDateEndExclusiveKey": null,
+      "eventEndPrecision": "day",
+      "expirySource": "event_day_display_boundary",
+      "venue": "Vani Mahal",
+      "summary": "Vani Mahal, Chennai. 6:05 PM. Confirm availability with the organiser; end time not provided.",
+      "plannerEligible": true,
+      "contentClass": "upahead_event",
+      "lifecycle": {
+        "contentClass": "upahead_event",
+        "displayUntil": 1796581800000,
+        "archiveUntil": 1797186600000,
+        "retentionReason": "expiryAt",
+        "isVisible": true,
+        "isActionValid": true,
+        "withinSevenDayHorizon": true,
+        "plannerPastGraceHours": 6,
+        "plannerEligibleByLifecycle": true
+      }
+    },
+    {
+      "id": "3e8d10184e3c76463f55d579",
+      "title": "Come Join Our Silent Sufi Meditation and Explore the Inner Journey",
+      "url": "https://chennai2go.in/event/come-join-our-silent-sufi-meditation-and-explore-the-inner-j-20261206-fa1b7a",
+      "source": "chennai2go",
+      "sourceUrl": "https://chennai2go.in/event/come-join-our-silent-sufi-meditation-and-explore-the-inner-j-20261206-fa1b7a",
+      "sourceGroup": "chennai-calendar",
+      "sourceAuthority": "event_listing",
+      "city": "Chennai",
+      "region": "tn",
+      "localityScore": 1,
+      "affectedLocations": [
+        "Chennai"
+      ],
+      "category": "events",
+      "publishedAt": null,
+      "observedAt": 1796471715459,
+      "dateSource": "structured_source",
+      "dateConfidence": "exact",
+      "suppressionReason": null,
+      "displayEligible": true,
+      "actionabilityScore": 0.8,
+      "language": "en",
+      "eventStartAt": 1796561100000,
+      "eventEndAt": null,
+      "expiryAt": 1796581800000,
+      "eventDateKey": "2026-12-06",
+      "datePrecision": "time",
+      "eventDateEndKey": null,
+      "eventDateEndExclusiveKey": null,
+      "eventEndPrecision": "day",
+      "expirySource": "event_day_display_boundary",
+      "venue": "Taj Business Hub",
+      "summary": "Taj Business Hub, Chennai. 6:15 PM. Confirm availability with the organiser; end time not provided.",
+      "plannerEligible": true,
+      "contentClass": "upahead_event",
+      "lifecycle": {
+        "contentClass": "upahead_event",
+        "displayUntil": 1796581800000,
+        "archiveUntil": 1797186600000,
+        "retentionReason": "expiryAt",
+        "isVisible": true,
+        "isActionValid": true,
+        "withinSevenDayHorizon": true,
+        "plannerPastGraceHours": 6,
+        "plannerEligibleByLifecycle": true
+      }
+    },
+    {
+      "id": "bfb41e9d6e07c0c625152d45",
+      "title": "F1 Abu Dhabi Grand Prix Live Screening",
+      "url": "https://chennai2go.in/event/f1-abu-dhabi-grand-prix-live-screening-20261206-6ca589",
+      "source": "chennai2go",
+      "sourceUrl": "https://chennai2go.in/event/f1-abu-dhabi-grand-prix-live-screening-20261206-6ca589",
+      "sourceGroup": "chennai-calendar",
+      "sourceAuthority": "event_listing",
+      "city": "Chennai",
+      "region": "tn",
+      "localityScore": 1,
+      "affectedLocations": [
+        "Chennai"
+      ],
+      "category": "events",
+      "publishedAt": null,
+      "observedAt": 1796471715459,
+      "dateSource": "structured_source",
+      "dateConfidence": "exact",
+      "suppressionReason": null,
+      "displayEligible": true,
+      "actionabilityScore": 0.8,
+      "language": "en",
+      "eventStartAt": 1796562000000,
+      "eventEndAt": null,
+      "expiryAt": 1796581800000,
+      "eventDateKey": "2026-12-06",
+      "datePrecision": "time",
+      "eventDateEndKey": null,
+      "eventDateEndExclusiveKey": null,
+      "eventEndPrecision": "day",
+      "expirySource": "event_day_display_boundary",
+      "venue": "Watson's Chennai",
+      "summary": "Watson's Chennai, Chennai. 6:30 PM. Confirm availability with the organiser; end time not provided.",
+      "plannerEligible": true,
+      "contentClass": "upahead_event",
+      "lifecycle": {
+        "contentClass": "upahead_event",
+        "displayUntil": 1796581800000,
+        "archiveUntil": 1797186600000,
+        "retentionReason": "expiryAt",
+        "isVisible": true,
+        "isActionValid": true,
+        "withinSevenDayHorizon": true,
+        "plannerPastGraceHours": 6,
+        "plannerEligibleByLifecycle": true
+      }
+    },
+    {
+      "id": "6c1180e7759ed61b188c1cd1",
+      "title": "Lakshman Sruthi (Isaiyum Naniyum Padalkal)",
+      "url": "https://chennai2go.in/event/lakshman-sruthi-isaiyum-naniyum-padalkal-20261206-548b0b",
+      "source": "chennai2go",
+      "sourceUrl": "https://chennai2go.in/event/lakshman-sruthi-isaiyum-naniyum-padalkal-20261206-548b0b",
+      "sourceGroup": "chennai-calendar",
+      "sourceAuthority": "event_listing",
+      "city": "Chennai",
+      "region": "tn",
+      "localityScore": 1,
+      "affectedLocations": [
+        "Chennai"
+      ],
+      "category": "events",
+      "publishedAt": null,
+      "observedAt": 1796471715459,
+      "dateSource": "structured_source",
+      "dateConfidence": "exact",
+      "suppressionReason": null,
+      "displayEligible": true,
+      "actionabilityScore": 0.8,
+      "language": "en",
+      "eventStartAt": 1796562000000,
+      "eventEndAt": null,
+      "expiryAt": 1796581800000,
+      "eventDateKey": "2026-12-06",
+      "datePrecision": "time",
+      "eventDateEndKey": null,
+      "eventDateEndExclusiveKey": null,
+      "eventEndPrecision": "day",
+      "expirySource": "event_day_display_boundary",
+      "venue": "Raja Annamalai Mandram",
+      "summary": "Raja Annamalai Mandram, Chennai. 6:30 PM. Confirm availability with the organiser; end time not provided.",
+      "plannerEligible": true,
+      "contentClass": "upahead_event",
+      "lifecycle": {
+        "contentClass": "upahead_event",
+        "displayUntil": 1796581800000,
+        "archiveUntil": 1797186600000,
+        "retentionReason": "expiryAt",
+        "isVisible": true,
+        "isActionValid": true,
+        "withinSevenDayHorizon": true,
+        "plannerPastGraceHours": 6,
+        "plannerEligibleByLifecycle": true
+      }
+    },
+    {
+      "id": "5f9287da520f024a22da71e5",
+      "title": "Screening of Abu Dhabi Grand Prix 2026",
+      "url": "https://chennai2go.in/event/screening-of-abu-dhabi-grand-prix-2026-20261206-a03904",
+      "source": "chennai2go",
+      "sourceUrl": "https://chennai2go.in/event/screening-of-abu-dhabi-grand-prix-2026-20261206-a03904",
+      "sourceGroup": "chennai-calendar",
+      "sourceAuthority": "event_listing",
+      "city": "Chennai",
+      "region": "tn",
+      "localityScore": 1,
+      "affectedLocations": [
+        "Chennai"
+      ],
+      "category": "events",
+      "publishedAt": null,
+      "observedAt": 1796471715459,
+      "dateSource": "structured_source",
+      "dateConfidence": "exact",
+      "suppressionReason": null,
+      "displayEligible": true,
+      "actionabilityScore": 0.8,
+      "language": "en",
+      "eventStartAt": 1796562000000,
+      "eventEndAt": null,
+      "expiryAt": 1796581800000,
+      "eventDateKey": "2026-12-06",
+      "datePrecision": "time",
+      "eventDateEndKey": null,
+      "eventDateEndExclusiveKey": null,
+      "eventEndPrecision": "day",
+      "expirySource": "event_day_display_boundary",
+      "venue": "Cafe la Mirajh",
+      "summary": "Cafe la Mirajh, Chennai. 6:30 PM. Confirm availability with the organiser; end time not provided.",
+      "plannerEligible": true,
+      "contentClass": "upahead_event",
+      "lifecycle": {
+        "contentClass": "upahead_event",
+        "displayUntil": 1796581800000,
+        "archiveUntil": 1797186600000,
+        "retentionReason": "expiryAt",
+        "isVisible": true,
+        "isActionValid": true,
+        "withinSevenDayHorizon": true,
+        "plannerPastGraceHours": 6,
+        "plannerEligibleByLifecycle": true
+      }
+    },
+    {
+      "id": "8e5a364b981e5c937b0f73f8",
+      "title": "Fabrique feat. Houdini",
+      "url": "https://chennai2go.in/event/fabrique-feat-houdini-20261206-753caf",
+      "source": "chennai2go",
+      "sourceUrl": "https://chennai2go.in/event/fabrique-feat-houdini-20261206-753caf",
+      "sourceGroup": "chennai-calendar",
+      "sourceAuthority": "event_listing",
+      "city": "Chennai",
+      "region": "tn",
+      "localityScore": 1,
+      "affectedLocations": [
+        "Chennai"
+      ],
+      "category": "events",
+      "publishedAt": null,
+      "observedAt": 1796471715459,
+      "dateSource": "structured_source",
+      "dateConfidence": "exact",
+      "suppressionReason": null,
+      "displayEligible": true,
+      "actionabilityScore": 0.8,
+      "language": "en",
+      "eventStartAt": 1796563800000,
+      "eventEndAt": 1796668200000,
+      "expiryAt": 1796668200000,
+      "eventDateKey": "2026-12-06",
+      "datePrecision": "time",
+      "eventDateEndKey": "2026-12-07",
+      "eventDateEndExclusiveKey": "2026-12-08",
+      "eventEndPrecision": "day",
+      "expirySource": "event_day_display_boundary",
+      "venue": "Secret Story Chennai",
+      "summary": "Secret Story Chennai, Chennai. 7:00 PM. Runs until Mon 7 Dec. Confirm availability with the organiser; end time not provided.",
+      "plannerEligible": true,
+      "contentClass": "upahead_event",
+      "lifecycle": {
+        "contentClass": "upahead_event",
+        "displayUntil": 1796668200000,
+        "archiveUntil": 1797273000000,
+        "retentionReason": "expiryAt",
+        "isVisible": true,
+        "isActionValid": true,
+        "withinSevenDayHorizon": true,
+        "plannerPastGraceHours": 6,
+        "plannerEligibleByLifecycle": true
+      }
+    },
+    {
+      "id": "bbb128b4ffb7039e09baf2b9",
+      "title": "Power of RTI - Make a Difference",
+      "url": "https://chennai2go.in/event/power-of-rti-make-a-difference-20261206-f9cfa0",
+      "source": "chennai2go",
+      "sourceUrl": "https://chennai2go.in/event/power-of-rti-make-a-difference-20261206-f9cfa0",
+      "sourceGroup": "chennai-calendar",
+      "sourceAuthority": "event_listing",
+      "city": "Chennai",
+      "region": "tn",
+      "localityScore": 1,
+      "affectedLocations": [
+        "Chennai"
+      ],
+      "category": "events",
+      "publishedAt": null,
+      "observedAt": 1796471715459,
+      "dateSource": "structured_source",
+      "dateConfidence": "exact",
+      "suppressionReason": null,
+      "displayEligible": true,
+      "actionabilityScore": 0.8,
+      "language": "en",
+      "eventStartAt": 1796563800000,
+      "eventEndAt": null,
+      "expiryAt": 1796581800000,
+      "eventDateKey": "2026-12-06",
+      "datePrecision": "time",
+      "eventDateEndKey": null,
+      "eventDateEndExclusiveKey": null,
+      "eventEndPrecision": "day",
+      "expirySource": "event_day_display_boundary",
+      "venue": "Chitlapakkam Lake",
+      "summary": "Chitlapakkam Lake, Chennai. 7:00 PM. Confirm availability with the organiser; end time not provided.",
+      "plannerEligible": true,
+      "contentClass": "upahead_event",
+      "lifecycle": {
+        "contentClass": "upahead_event",
+        "displayUntil": 1796581800000,
+        "archiveUntil": 1797186600000,
+        "retentionReason": "expiryAt",
+        "isVisible": true,
+        "isActionValid": true,
+        "withinSevenDayHorizon": true,
+        "plannerPastGraceHours": 6,
+        "plannerEligibleByLifecycle": true
+      }
+    },
+    {
+      "id": "c1d1cacac3cd01a8bf2b15ed",
+      "title": "Real Madrid vs Athletic Club FC Live Screening",
+      "url": "https://chennai2go.in/event/real-madrid-vs-athletic-club-fc-live-screening-20261206-f01cc5",
+      "source": "chennai2go",
+      "sourceUrl": "https://chennai2go.in/event/real-madrid-vs-athletic-club-fc-live-screening-20261206-f01cc5",
+      "sourceGroup": "chennai-calendar",
+      "sourceAuthority": "event_listing",
+      "city": "Chennai",
+      "region": "tn",
+      "localityScore": 1,
+      "affectedLocations": [
+        "Chennai"
+      ],
+      "category": "events",
+      "publishedAt": null,
+      "observedAt": 1796471715459,
+      "dateSource": "structured_source",
+      "dateConfidence": "exact",
+      "suppressionReason": null,
+      "displayEligible": true,
+      "actionabilityScore": 0.8,
+      "language": "en",
+      "eventStartAt": 1796570100000,
+      "eventEndAt": null,
+      "expiryAt": 1796581800000,
+      "eventDateKey": "2026-12-06",
+      "datePrecision": "time",
+      "eventDateEndKey": null,
+      "eventDateEndExclusiveKey": null,
+      "eventEndPrecision": "day",
+      "expirySource": "event_day_display_boundary",
+      "venue": "Watson's Chennai",
+      "summary": "Watson's Chennai, Chennai. 8:45 PM. Confirm availability with the organiser; end time not provided.",
+      "plannerEligible": true,
+      "contentClass": "upahead_event",
+      "lifecycle": {
+        "contentClass": "upahead_event",
+        "displayUntil": 1796581800000,
+        "archiveUntil": 1797186600000,
+        "retentionReason": "expiryAt",
+        "isVisible": true,
+        "isActionValid": true,
+        "withinSevenDayHorizon": true,
+        "plannerPastGraceHours": 6,
+        "plannerEligibleByLifecycle": true
+      }
+    },
+    {
+      "id": "4f69d57f955819b92d0332ee",
+      "title": "Five-Day International Faculty Development Programme",
+      "url": "https://chennai2go.in/event/five-day-international-faculty-development-programme-20261207-571dd8",
+      "source": "chennai2go",
+      "sourceUrl": "https://chennai2go.in/event/five-day-international-faculty-development-programme-20261207-571dd8",
+      "sourceGroup": "chennai-calendar",
+      "sourceAuthority": "event_listing",
+      "city": "Chennai",
+      "region": "tn",
+      "localityScore": 1,
+      "affectedLocations": [
+        "Chennai"
+      ],
+      "category": "events",
+      "publishedAt": null,
+      "observedAt": 1796471715459,
+      "dateSource": "structured_source",
+      "dateConfidence": "exact",
+      "suppressionReason": null,
+      "displayEligible": true,
+      "actionabilityScore": 0.8,
+      "language": "en",
+      "eventStartAt": 1796581800000,
+      "eventEndAt": 1797013800000,
+      "expiryAt": 1797013800000,
+      "eventDateKey": "2026-12-07",
+      "datePrecision": "time",
+      "eventDateEndKey": "2026-12-11",
+      "eventDateEndExclusiveKey": "2026-12-12",
+      "eventEndPrecision": "day",
+      "expirySource": "event_day_display_boundary",
+      "venue": "Sai Samrat",
+      "summary": "Sai Samrat, Chennai. 12:00 AM. Runs until Fri 11 Dec. Confirm availability with the organiser; end time not provided.",
+      "plannerEligible": true,
+      "contentClass": "upahead_event",
+      "lifecycle": {
+        "contentClass": "upahead_event",
+        "displayUntil": 1797013800000,
+        "archiveUntil": 1797618600000,
+        "retentionReason": "expiryAt",
+        "isVisible": true,
+        "isActionValid": true,
+        "withinSevenDayHorizon": true,
+        "plannerPastGraceHours": 6,
+        "plannerEligibleByLifecycle": true
+      }
+    },
+    {
+      "id": "939336153a2608016222eae4",
+      "title": "International Conference on Advancements in Education Research & Development",
+      "url": "https://chennai2go.in/event/international-conference-on-advancements-in-education-resear-20261207-5580fa",
+      "source": "chennai2go",
+      "sourceUrl": "https://chennai2go.in/event/international-conference-on-advancements-in-education-resear-20261207-5580fa",
+      "sourceGroup": "chennai-calendar",
+      "sourceAuthority": "event_listing",
+      "city": "Chennai",
+      "region": "tn",
+      "localityScore": 1,
+      "affectedLocations": [
+        "Chennai"
+      ],
+      "category": "events",
+      "publishedAt": null,
+      "observedAt": 1796471715459,
+      "dateSource": "structured_source",
+      "dateConfidence": "exact",
+      "suppressionReason": null,
+      "displayEligible": true,
+      "actionabilityScore": 0.8,
+      "language": "en",
+      "eventStartAt": 1796617800000,
+      "eventEndAt": null,
+      "expiryAt": 1796668200000,
+      "eventDateKey": "2026-12-07",
+      "datePrecision": "time",
+      "eventDateEndKey": null,
+      "eventDateEndExclusiveKey": null,
+      "eventEndPrecision": "day",
+      "expirySource": "event_day_display_boundary",
+      "venue": "Park Hyatt Chennai",
+      "summary": "Park Hyatt Chennai, Chennai. 10:00 AM. Confirm availability with the organiser; end time not provided.",
+      "plannerEligible": true,
+      "contentClass": "upahead_event",
+      "lifecycle": {
+        "contentClass": "upahead_event",
+        "displayUntil": 1796668200000,
+        "archiveUntil": 1797273000000,
+        "retentionReason": "expiryAt",
+        "isVisible": true,
+        "isActionValid": true,
+        "withinSevenDayHorizon": true,
+        "plannerPastGraceHours": 6,
+        "plannerEligibleByLifecycle": true
+      }
+    },
+    {
+      "id": "1c20a0676122f036a4584ef7",
+      "title": "Chennai Staffing Leadership Connect",
+      "url": "https://chennai2go.in/event/chennai-staffing-leadership-connect-20261208-0bcbc7",
+      "source": "chennai2go",
+      "sourceUrl": "https://chennai2go.in/event/chennai-staffing-leadership-connect-20261208-0bcbc7",
+      "sourceGroup": "chennai-calendar",
+      "sourceAuthority": "event_listing",
+      "city": "Chennai",
+      "region": "tn",
+      "localityScore": 1,
+      "affectedLocations": [
+        "Chennai"
+      ],
+      "category": "events",
+      "publishedAt": null,
+      "observedAt": 1796471715459,
+      "dateSource": "structured_source",
+      "dateConfidence": "exact",
+      "suppressionReason": null,
+      "displayEligible": true,
+      "actionabilityScore": 0.8,
+      "language": "en",
+      "eventStartAt": 1796704200000,
+      "eventEndAt": null,
+      "expiryAt": 1796754600000,
+      "eventDateKey": "2026-12-08",
+      "datePrecision": "time",
+      "eventDateEndKey": null,
+      "eventDateEndExclusiveKey": null,
+      "eventEndPrecision": "day",
+      "expirySource": "event_day_display_boundary",
+      "venue": "The Leela Palace Chennai",
+      "summary": "The Leela Palace Chennai, Chennai. 10:00 AM. Confirm availability with the organiser; end time not provided.",
+      "plannerEligible": true,
+      "contentClass": "upahead_event",
+      "lifecycle": {
+        "contentClass": "upahead_event",
+        "displayUntil": 1796754600000,
+        "archiveUntil": 1797359400000,
+        "retentionReason": "expiryAt",
+        "isVisible": true,
+        "isActionValid": true,
+        "withinSevenDayHorizon": true,
+        "plannerPastGraceHours": 6,
+        "plannerEligibleByLifecycle": true
+      }
+    },
+    {
+      "id": "45d8bfd77661ad5558b588a6",
+      "title": "Handwriting Competition",
+      "url": "https://chennai2go.in/event/handwriting-competition-20261208-85447e",
+      "source": "chennai2go",
+      "sourceUrl": "https://chennai2go.in/event/handwriting-competition-20261208-85447e",
+      "sourceGroup": "chennai-calendar",
+      "sourceAuthority": "event_listing",
+      "city": "Chennai",
+      "region": "tn",
+      "localityScore": 1,
+      "affectedLocations": [
+        "Chennai"
+      ],
+      "category": "events",
+      "publishedAt": null,
+      "observedAt": 1796471715459,
+      "dateSource": "structured_source",
+      "dateConfidence": "exact",
+      "suppressionReason": null,
+      "displayEligible": true,
+      "actionabilityScore": 0.8,
+      "language": "en",
+      "eventStartAt": 1796704200000,
+      "eventEndAt": null,
+      "expiryAt": 1796754600000,
+      "eventDateKey": "2026-12-08",
+      "datePrecision": "time",
+      "eventDateEndKey": null,
+      "eventDateEndExclusiveKey": null,
+      "eventEndPrecision": "day",
+      "expirySource": "event_day_display_boundary",
+      "venue": "Nakshatra Research Foundation",
+      "summary": "Nakshatra Research Foundation, Chennai. 10:00 AM. Confirm availability with the organiser; end time not provided.",
+      "plannerEligible": true,
+      "contentClass": "upahead_event",
+      "lifecycle": {
+        "contentClass": "upahead_event",
+        "displayUntil": 1796754600000,
+        "archiveUntil": 1797359400000,
+        "retentionReason": "expiryAt",
+        "isVisible": true,
+        "isActionValid": true,
+        "withinSevenDayHorizon": true,
+        "plannerPastGraceHours": 6,
+        "plannerEligibleByLifecycle": true
+      }
+    },
+    {
+      "id": "8e26916a5ef09470d43c55ec",
+      "title": "Global Solar Expo",
+      "url": "https://chennai2go.in/event/global-solar-expo-20261208-d09403",
+      "source": "chennai2go",
+      "sourceUrl": "https://chennai2go.in/event/global-solar-expo-20261208-d09403",
+      "sourceGroup": "chennai-calendar",
+      "sourceAuthority": "event_listing",
+      "city": "Chennai",
+      "region": "tn",
+      "localityScore": 1,
+      "affectedLocations": [
+        "Chennai"
+      ],
+      "category": "events",
+      "publishedAt": null,
+      "observedAt": 1796471715459,
+      "dateSource": "structured_source",
+      "dateConfidence": "exact",
+      "suppressionReason": null,
+      "displayEligible": true,
+      "actionabilityScore": 0.8,
+      "language": "en",
+      "eventStartAt": 1796734800000,
+      "eventEndAt": 1796841000000,
+      "expiryAt": 1796841000000,
+      "eventDateKey": "2026-12-08",
+      "datePrecision": "time",
+      "eventDateEndKey": "2026-12-09",
+      "eventDateEndExclusiveKey": "2026-12-10",
+      "eventEndPrecision": "day",
+      "expirySource": "event_day_display_boundary",
+      "venue": "Chennai Trade Centre",
+      "summary": "Chennai Trade Centre, Chennai. 6:30 PM. Runs until Wed 9 Dec. Confirm availability with the organiser; end time not provided.",
+      "plannerEligible": true,
+      "contentClass": "upahead_event",
+      "lifecycle": {
+        "contentClass": "upahead_event",
+        "displayUntil": 1796841000000,
+        "archiveUntil": 1797445800000,
+        "retentionReason": "expiryAt",
+        "isVisible": true,
+        "isActionValid": true,
+        "withinSevenDayHorizon": true,
+        "plannerPastGraceHours": 6,
+        "plannerEligibleByLifecycle": true
+      }
+    },
+    {
+      "id": "294ae98765d5fcb624cb14bf",
+      "title": "Solar Expo Chennai",
+      "url": "https://chennai2go.in/event/solar-expo-chennai-20261209-33b0da",
+      "source": "chennai2go",
+      "sourceUrl": "https://chennai2go.in/event/solar-expo-chennai-20261209-33b0da",
+      "sourceGroup": "chennai-calendar",
+      "sourceAuthority": "event_listing",
+      "city": "Chennai",
+      "region": "tn",
+      "localityScore": 1,
+      "affectedLocations": [
+        "Chennai"
+      ],
+      "category": "events",
+      "publishedAt": null,
+      "observedAt": 1796471715459,
+      "dateSource": "structured_source",
+      "dateConfidence": "exact",
+      "suppressionReason": null,
+      "displayEligible": true,
+      "actionabilityScore": 0.8,
+      "language": "en",
+      "eventStartAt": 1796787000000,
+      "eventEndAt": 1796927400000,
+      "expiryAt": 1796927400000,
+      "eventDateKey": "2026-12-09",
+      "datePrecision": "time",
+      "eventDateEndKey": "2026-12-10",
+      "eventDateEndExclusiveKey": "2026-12-11",
+      "eventEndPrecision": "day",
+      "expirySource": "event_day_display_boundary",
+      "venue": "World Trade Centre",
+      "summary": "World Trade Centre, Chennai. 9:00 AM. Runs until Thu 10 Dec. Confirm availability with the organiser; end time not provided.",
+      "plannerEligible": true,
+      "contentClass": "upahead_event",
+      "lifecycle": {
+        "contentClass": "upahead_event",
+        "displayUntil": 1796927400000,
+        "archiveUntil": 1797532200000,
+        "retentionReason": "expiryAt",
+        "isVisible": true,
+        "isActionValid": true,
+        "withinSevenDayHorizon": true,
+        "plannerPastGraceHours": 6,
+        "plannerEligibleByLifecycle": true
+      }
+    },
+    {
+      "id": "7864a2f1da50ad52cb6d5ecd",
+      "title": "Let’s Read",
+      "url": "https://experienceoman.om/events/let-s-read",
+      "source": "Experience Oman",
+      "sourceUrl": "https://experienceoman.om/events/let-s-read",
+      "sourceGroup": "oman-calendar",
+      "sourceAuthority": "official",
+      "city": "Muscat",
+      "region": "oman",
+      "localityScore": 1,
+      "affectedLocations": [
+        "Muscat"
+      ],
+      "category": "events",
+      "publishedAt": null,
+      "observedAt": 1796471715459,
+      "dateSource": "structured_source",
+      "dateConfidence": "exact",
+      "suppressionReason": null,
+      "displayEligible": true,
+      "actionabilityScore": 0.8,
+      "language": "en",
+      "eventStartAt": 1797069600000,
+      "eventEndAt": 1797076800000,
+      "expiryAt": 1797076800000,
+      "datePrecision": "time",
+      "eventDateKey": "2026-12-12",
+      "venue": "Royal Opera House Muscat ROHMA Music Library",
+      "summary": "Inspired by the season's productions, Let's Read! invites children and families to discover the stories behind Rigoletto, The Nutcracker, The Magic Flute and Don Quixote. Through reading and storytelling, young audiences will meet memorable characters whose journeys encourage empathy, resilience and an appreciation of different perspectives. This season introduces a new dimension by bringing music into every session, enriching each story through both words and music. Storytelling sessions are led by Omani hakawaty Ahmed Al Rashdi, with Omani Sign Language interpretation by Huda Al Aamri, ensuring a welcoming and accessible experience for all.",
+      "plannerEligible": true,
+      "contentClass": "upahead_event",
+      "lifecycle": {
+        "contentClass": "upahead_event",
+        "displayUntil": 1797076800000,
+        "archiveUntil": 1797681600000,
+        "retentionReason": "expiryAt",
+        "isVisible": true,
+        "isActionValid": true,
+        "withinSevenDayHorizon": true,
+        "plannerPastGraceHours": 6,
+        "plannerEligibleByLifecycle": true
+      }
     }
   ],
   "quarantinedItems": [],
   "contractVersion": "upahead-lifecycle-v1",
-  "generatedAt": 1796439263963,
+  "generatedAt": 1796471715459,
   "horizon": {
     "lookaheadDays": 7,
     "eventPastGraceHours": 24,
@@ -4160,7 +5804,7 @@
       "suppressionReason": null,
       "actionabilityScore": 0.6,
       "plannerEligible": false,
-      "observedAt": 1796417318818,
+      "observedAt": 1796471715459,
       "contentClass": "upahead_event",
       "lifecycle": {
         "contentClass": "upahead_event",
@@ -4246,6 +5890,46 @@
         "contentClass": "upahead_event",
         "displayUntil": 1797791400000,
         "archiveUntil": 1798396200000,
+        "retentionReason": "expiryAt",
+        "isVisible": false,
+        "isActionValid": true,
+        "withinSevenDayHorizon": false,
+        "plannerPastGraceHours": 6,
+        "plannerEligibleByLifecycle": false
+      }
+    },
+    {
+      "title": "Melcow Pondicherry OTT Release Date Confirmed – Malayalam Comedy Streaming on JioHotstar from 18 December",
+      "summary": "Melcow Pondicherry OTT Release Date Confirmed – Malayalam Comedy Streaming on JioHotstar from 18 December    Kerala TV",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5nN0gwZ3ZLekFKMjlUN2ZIdVFPenZDV3pGU05rWHVaNzE1UHE3a1dfcUROVnI0UlFLN3JIWk5ibmtCM2dRTzI5NDU1Y0RPTmdDZFVPa3BNSmYyNGFxdXZrdWV1VHBSNEsyWlNhV2JKNjdxQjdCWVR5RHNR0gF_QVVfeXFMTzMyOHdBMklMOUJ5elFodmxfTVdwZkhJUkJUaUhHaUI4VG5LSm82ZkVDNzkya2x2R25GcmFRVmxjWTFvaklMdFl3dkRuUFh5YUNQQVo2NXNxTUZlZU1VOFRxUzNYQ2NOdUp3clREYmZOdFl6MnZvdWgwdW9pdWFvZw?oc=5",
+      "source": "Kerala TV",
+      "sourceUrl": "https://www.keralatv.in",
+      "sourceAuthority": "retailer_or_news",
+      "sourceGroup": "google_news",
+      "category": "movies",
+      "publishedAt": 1796386586000,
+      "eventStartAt": 1797552000000,
+      "eventEndAt": null,
+      "expiryAt": 1797638400000,
+      "dateConfidence": "inferred",
+      "dateSource": "title_or_summary",
+      "datePrecision": "day",
+      "eventDateKey": "2026-12-18",
+      "acquisitionLocation": "India",
+      "city": "Kerala",
+      "region": "india",
+      "localityScore": 0.5,
+      "language": "en",
+      "id": "a015d679d7cb2408",
+      "suppressionReason": null,
+      "actionabilityScore": 0.5,
+      "plannerEligible": false,
+      "observedAt": 1796471715459,
+      "contentClass": "upahead_event",
+      "lifecycle": {
+        "contentClass": "upahead_event",
+        "displayUntil": 1797638400000,
+        "archiveUntil": 1798243200000,
         "retentionReason": "expiryAt",
         "isVisible": false,
         "isActionValid": true,
@@ -4595,6 +6279,46 @@
       }
     },
     {
+      "title": "Aditya Dhar and Ranveer Singh's Dhurandhar and Dhurandhar The Revenge to re-release in theatres in March 2027 to celebrate one year anniversary",
+      "summary": "Jio Studios has confirmed that Dhurandhar and Dhurandhar: The Revenge will return to theatres on March 19, 2027.",
+      "url": "https://www.hindustantimes.com/entertainment/bollywood/aditya-dhar-and-ranveer-singhs-dhurandhar-and-dhurandhar-the-revenge-to-re-release-in-theatres-in-march-2027-to-celebrate-one-year-anniversary-101796457203622.html",
+      "source": "Hindustan Times Bollywood",
+      "sourceUrl": "https://www.hindustantimes.com/entertainment/bollywood/aditya-dhar-and-ranveer-singhs-dhurandhar-and-dhurandhar-the-revenge-to-re-release-in-theatres-in-march-2027-to-celebrate-one-year-anniversary-101796457203622.html",
+      "sourceAuthority": "retailer_or_news",
+      "sourceGroup": "hindustan_times",
+      "category": "movies",
+      "publishedAt": 1796460451000,
+      "eventStartAt": 1805414400000,
+      "eventEndAt": null,
+      "expiryAt": 1805500800000,
+      "dateConfidence": "exact",
+      "dateSource": "title_or_summary",
+      "datePrecision": "day",
+      "eventDateKey": "2027-03-19",
+      "acquisitionLocation": "India",
+      "city": null,
+      "region": "india",
+      "localityScore": 0.5,
+      "language": "en",
+      "id": "cd5b1f902986e528",
+      "suppressionReason": null,
+      "actionabilityScore": 0.5,
+      "plannerEligible": false,
+      "observedAt": 1796471715459,
+      "contentClass": "upahead_event",
+      "lifecycle": {
+        "contentClass": "upahead_event",
+        "displayUntil": 1805500800000,
+        "archiveUntil": 1806105600000,
+        "retentionReason": "expiryAt",
+        "isVisible": false,
+        "isActionValid": true,
+        "withinSevenDayHorizon": false,
+        "plannerPastGraceHours": 6,
+        "plannerEligibleByLifecycle": false
+      }
+    },
+    {
       "title": "CBSE Class 12 exam date 2027 likely to be revised as paper clash with Holi on March 22; Check tentative CBSE 12th date sheet 2027 here - Education Times",
       "summary": "CBSE Class 12 exam date 2027 likely to be revised as paper clash with Holi on March 22; Check tentative CBSE 12th date sheet 2027 here    Education Times",
       "url": "https://news.google.com/rss/articles/CBMioAJBVV95cUxQbE9mZW1SNG9JMUQyc2ZDU3FhMlJaWFJtdFZJVkZXMnpLdFJSME1ySkphdDV2cndSenpFbnA3VHQ1a3BLcTNRYUhIRFJRQnctZW5SQnlfTXloVzJEcFpQYzdqY1lUaC16MWRXY0QtYlI3NFByRzNRT241VXMzYTVkNmtMMG5zYl9JRi1pbjh3VWJxN1UwbklVYjgxZTJld1p3bXlQSjdLbU84dGEyZmRFZTY2ZlI0VFV5OVdVSUJRQWpTS0dEQV9hQ3djMngyY3lYX2d1YlF2Z2JqcVZFN1gzcmdPS1BlR2l0c05kWFJnWVZkTjAtSzdaWDhja3JMNmpQcmU5Q0dkaVhCTDFhYVZaZGlKNURlbEVEaC0ya0pZRHU?oc=5",
@@ -4675,48 +6399,1367 @@
     "futureAdmissionDays": 180,
     "maxPendingItems": 500,
     "maxPendingBytes": 1000000,
-    "pendingItemCount": 17,
-    "pendingBytes": 24431,
+    "pendingItemCount": 19,
+    "pendingBytes": 27679,
     "rejectedFutureCount": 0,
     "historyDays": 7
   },
   "lifecycleSummary": {
-    "itemCount": 90,
-    "visibleItemCount": 90,
-    "plannerEligibleByLifecycleCount": 84,
+    "itemCount": 125,
+    "visibleItemCount": 125,
+    "plannerEligibleByLifecycleCount": 99,
     "categoryCounts": {
-      "alerts": 2,
-      "civic": 1,
-      "events": 58,
+      "alerts": 3,
+      "civic": 3,
+      "events": 89,
       "festivals": 3,
-      "movies": 21,
-      "sports": 4,
-      "weather_alerts": 1
+      "movies": 23,
+      "sports": 4
     },
     "contentClassCounts": {
-      "upahead_alert": 4,
-      "upahead_event": 86
+      "upahead_alert": 6,
+      "upahead_event": 119
     },
     "horizonViolationCount": 0,
     "horizonViolationSample": []
   },
-  "lifecyclePrunedCount": 30,
+  "lifecyclePrunedCount": 167,
   "retiredRevisions": [
     {
       "identity": [
         "movies",
         "40fa8ca6882851e2"
       ],
-      "revisionAt": 1796439263963,
-      "retiredAt": 1796439263963
+      "revisionAt": 1796471715459,
+      "retiredAt": 1796471715459
     },
     {
       "identity": [
         "movies",
         "627364537365e539"
       ],
-      "revisionAt": 1796439263963,
-      "retiredAt": 1796439263963
+      "revisionAt": 1796471715459,
+      "retiredAt": 1796471715459
+    },
+    {
+      "identity": [
+        "movies",
+        "be5deb7622421c70"
+      ],
+      "revisionAt": 1796471715459,
+      "retiredAt": 1796471715459
+    },
+    {
+      "identity": [
+        "movies",
+        "d89173c4b01792f5"
+      ],
+      "revisionAt": 1796471715459,
+      "retiredAt": 1796471715459
+    },
+    {
+      "identity": [
+        "movies",
+        "2348e16e49a09256"
+      ],
+      "revisionAt": 1796471715459,
+      "retiredAt": 1796471715459
+    },
+    {
+      "identity": [
+        "movies",
+        "488f4e089bcd1bc4"
+      ],
+      "revisionAt": 1796471715459,
+      "retiredAt": 1796471715459
+    },
+    {
+      "identity": [
+        "movies",
+        "30820bcfff2b46c5"
+      ],
+      "revisionAt": 1796471715459,
+      "retiredAt": 1796471715459
+    },
+    {
+      "identity": [
+        "movies",
+        "bd4bb8119b4ae572"
+      ],
+      "revisionAt": 1796471715459,
+      "retiredAt": 1796471715459
+    },
+    {
+      "identity": [
+        "movies",
+        "b12bbf29662377ec"
+      ],
+      "revisionAt": 1796471715459,
+      "retiredAt": 1796471715459
+    },
+    {
+      "identity": [
+        "movies",
+        "395e7fb036a3079a"
+      ],
+      "revisionAt": 1796471715459,
+      "retiredAt": 1796471715459
+    },
+    {
+      "identity": [
+        "movies",
+        "9910a9ff5c1defe9"
+      ],
+      "revisionAt": 1796471715459,
+      "retiredAt": 1796471715459
+    },
+    {
+      "identity": [
+        "festivals",
+        "3cab914ccb9ab8be"
+      ],
+      "revisionAt": 1796471715459,
+      "retiredAt": 1796471715459
+    },
+    {
+      "identity": [
+        "movies",
+        "45308ad961b8e022"
+      ],
+      "revisionAt": 1796471715459,
+      "retiredAt": 1796471715459
+    },
+    {
+      "identity": [
+        "movies",
+        "71d312fb47ecc35d"
+      ],
+      "revisionAt": 1796471715459,
+      "retiredAt": 1796471715459
+    },
+    {
+      "identity": [
+        "movies",
+        "0f32f85025f33b5f"
+      ],
+      "revisionAt": 1796471715459,
+      "retiredAt": 1796471715459
+    },
+    {
+      "identity": [
+        "movies",
+        "894bd7f17b851130"
+      ],
+      "revisionAt": 1796471715459,
+      "retiredAt": 1796471715459
+    },
+    {
+      "identity": [
+        "movies",
+        "d3e98d5a534c5c9d"
+      ],
+      "revisionAt": 1796471715459,
+      "retiredAt": 1796471715459
+    },
+    {
+      "identity": [
+        "movies",
+        "c674e8f2e7b705e1"
+      ],
+      "revisionAt": 1796471715459,
+      "retiredAt": 1796471715459
+    },
+    {
+      "identity": [
+        "movies",
+        "c84af3bc641a0235"
+      ],
+      "revisionAt": 1796471715459,
+      "retiredAt": 1796471715459
+    },
+    {
+      "identity": [
+        "movies",
+        "81826ae6d14cbcc0"
+      ],
+      "revisionAt": 1796471715459,
+      "retiredAt": 1796471715459
+    },
+    {
+      "identity": [
+        "movies",
+        "5a955c37f943a8ed"
+      ],
+      "revisionAt": 1796471715459,
+      "retiredAt": 1796471715459
+    },
+    {
+      "identity": [
+        "movies",
+        "509f7fb6aa7767f5"
+      ],
+      "revisionAt": 1796471715459,
+      "retiredAt": 1796471715459
+    },
+    {
+      "identity": [
+        "events",
+        "e1c3f91aa08fc618"
+      ],
+      "revisionAt": 1796471715459,
+      "retiredAt": 1796471715459
+    },
+    {
+      "identity": [
+        "events",
+        "3b71ec3889b8cf2b"
+      ],
+      "revisionAt": 1796471715459,
+      "retiredAt": 1796471715459
+    },
+    {
+      "identity": [
+        "movies",
+        "3985b70b3c1761cd"
+      ],
+      "revisionAt": 1796471715459,
+      "retiredAt": 1796471715459
+    },
+    {
+      "identity": [
+        "movies",
+        "ad116483919d89cb"
+      ],
+      "revisionAt": 1796471715459,
+      "retiredAt": 1796471715459
+    },
+    {
+      "identity": [
+        "movies",
+        "342ed8741b8e30fa"
+      ],
+      "revisionAt": 1796471715459,
+      "retiredAt": 1796471715459
+    },
+    {
+      "identity": [
+        "events",
+        "38b0bd650a12fbf4"
+      ],
+      "revisionAt": 1796471715459,
+      "retiredAt": 1796471715459
+    },
+    {
+      "identity": [
+        "movies",
+        "97d2edcd33030740"
+      ],
+      "revisionAt": 1796471715459,
+      "retiredAt": 1796471715459
+    },
+    {
+      "identity": [
+        "events",
+        "c63bc3efe9c0cabc"
+      ],
+      "revisionAt": 1796471715459,
+      "retiredAt": 1796471715459
+    },
+    {
+      "identity": [
+        "weather_alerts",
+        "9cd2d5deb36b592e"
+      ],
+      "revisionAt": 1796471715459,
+      "retiredAt": 1796471715459
+    },
+    {
+      "identity": [
+        "alerts",
+        "aaaceab811aab92e"
+      ],
+      "revisionAt": 1796471715459,
+      "retiredAt": 1796471715459
+    },
+    {
+      "identity": [
+        "movies",
+        "67d853f83dc05274"
+      ],
+      "revisionAt": 1796471715459,
+      "retiredAt": 1796471715459
+    },
+    {
+      "identity": [
+        "movies",
+        "207f3b4fe79a518c"
+      ],
+      "revisionAt": 1796471715459,
+      "retiredAt": 1796471715459
+    },
+    {
+      "identity": [
+        "civic",
+        "aaaceab811aab92e"
+      ],
+      "revisionAt": 1796471715459,
+      "retiredAt": 1796471715459
+    },
+    {
+      "identity": [
+        "movies",
+        "059cb693ee2bf971"
+      ],
+      "revisionAt": 1796471715459,
+      "retiredAt": 1796471715459
+    },
+    {
+      "identity": [
+        "movies",
+        "58e805a7e07a772a"
+      ],
+      "revisionAt": 1796471715459,
+      "retiredAt": 1796471715459
+    },
+    {
+      "identity": [
+        "shopping",
+        "982f3df8bf511e9f"
+      ],
+      "revisionAt": 1796471715459,
+      "retiredAt": 1796471715459
+    },
+    {
+      "identity": [
+        "movies",
+        "7858013bee409337"
+      ],
+      "revisionAt": 1796471715459,
+      "retiredAt": 1796471715459
+    },
+    {
+      "identity": [
+        "movies",
+        "6939dcf0884f583b"
+      ],
+      "revisionAt": 1796471715459,
+      "retiredAt": 1796471715459
+    },
+    {
+      "identity": [
+        "movies",
+        "d9e4c10b732c7cac"
+      ],
+      "revisionAt": 1796471715459,
+      "retiredAt": 1796471715459
+    },
+    {
+      "identity": [
+        "movies",
+        "a714662bd3a5b825"
+      ],
+      "revisionAt": 1796471715459,
+      "retiredAt": 1796471715459
+    },
+    {
+      "identity": [
+        "movies",
+        "26676cddd02f37f3"
+      ],
+      "revisionAt": 1796471715459,
+      "retiredAt": 1796471715459
+    },
+    {
+      "identity": [
+        "movies",
+        "95bbd5d3a46f0367"
+      ],
+      "revisionAt": 1796471715459,
+      "retiredAt": 1796471715459
+    },
+    {
+      "identity": [
+        "movies",
+        "8e202a4db8a9bae0"
+      ],
+      "revisionAt": 1796471715459,
+      "retiredAt": 1796471715459
+    },
+    {
+      "identity": [
+        "movies",
+        "9decdbd3bc2d38f0"
+      ],
+      "revisionAt": 1796471715459,
+      "retiredAt": 1796471715459
+    },
+    {
+      "identity": [
+        "events",
+        "6fceda724ee24fc4"
+      ],
+      "revisionAt": 1796471715459,
+      "retiredAt": 1796471715459
+    },
+    {
+      "identity": [
+        "weather_alerts",
+        "4a060beba8d7d272"
+      ],
+      "revisionAt": 1796471715459,
+      "retiredAt": 1796471715459
+    },
+    {
+      "identity": [
+        "movies",
+        "c3461af448e7925a"
+      ],
+      "revisionAt": 1796471715459,
+      "retiredAt": 1796471715459
+    },
+    {
+      "identity": [
+        "festivals",
+        "c5f7fa0479e70422"
+      ],
+      "revisionAt": 1796471715459,
+      "retiredAt": 1796471715459
+    },
+    {
+      "identity": [
+        "alerts",
+        "22d215e7bc2b62b4"
+      ],
+      "revisionAt": 1796471715459,
+      "retiredAt": 1796471715459
+    },
+    {
+      "identity": [
+        "civic",
+        "22d215e7bc2b62b4"
+      ],
+      "revisionAt": 1796471715459,
+      "retiredAt": 1796471715459
+    },
+    {
+      "identity": [
+        "movies",
+        "b335578090b2e28f"
+      ],
+      "revisionAt": 1796471715459,
+      "retiredAt": 1796471715459
+    },
+    {
+      "identity": [
+        "movies",
+        "619ac656e83f1197"
+      ],
+      "revisionAt": 1796471715459,
+      "retiredAt": 1796471715459
+    },
+    {
+      "identity": [
+        "movies",
+        "154d7f5ce89aea70"
+      ],
+      "revisionAt": 1796471715459,
+      "retiredAt": 1796471715459
+    },
+    {
+      "identity": [
+        "movies",
+        "f75689849ce29c0a"
+      ],
+      "revisionAt": 1796471715459,
+      "retiredAt": 1796471715459
+    },
+    {
+      "identity": [
+        "movies",
+        "4c773d9265bb1572"
+      ],
+      "revisionAt": 1796471715459,
+      "retiredAt": 1796471715459
+    },
+    {
+      "identity": [
+        "movies",
+        "b53afb36dd9f0fac"
+      ],
+      "revisionAt": 1796471715459,
+      "retiredAt": 1796471715459
+    },
+    {
+      "identity": [
+        "movies",
+        "6bc5493c1faeee66"
+      ],
+      "revisionAt": 1796471715459,
+      "retiredAt": 1796471715459
+    },
+    {
+      "identity": [
+        "movies",
+        "4fa3b24fe75ad2ec"
+      ],
+      "revisionAt": 1796471715459,
+      "retiredAt": 1796471715459
+    },
+    {
+      "identity": [
+        "movies",
+        "1da36eb7f8d6f46e"
+      ],
+      "revisionAt": 1796471715459,
+      "retiredAt": 1796471715459
+    },
+    {
+      "identity": [
+        "movies",
+        "ea17cdf197b114a8"
+      ],
+      "revisionAt": 1796471715459,
+      "retiredAt": 1796471715459
+    },
+    {
+      "identity": [
+        "movies",
+        "ac7027e89b1ea3ae"
+      ],
+      "revisionAt": 1796471715459,
+      "retiredAt": 1796471715459
+    },
+    {
+      "identity": [
+        "events",
+        "b8e25ae67aba1083"
+      ],
+      "revisionAt": 1796471715459,
+      "retiredAt": 1796471715459
+    },
+    {
+      "identity": [
+        "weather_alerts",
+        "406a59d832f06eed"
+      ],
+      "revisionAt": 1796471715459,
+      "retiredAt": 1796471715459
+    },
+    {
+      "identity": [
+        "sports",
+        "d0610b179289665a"
+      ],
+      "revisionAt": 1796471715459,
+      "retiredAt": 1796471715459
+    },
+    {
+      "identity": [
+        "alerts",
+        "5df1e03323d54890"
+      ],
+      "revisionAt": 1796471715459,
+      "retiredAt": 1796471715459
+    },
+    {
+      "identity": [
+        "civic",
+        "5df1e03323d54890"
+      ],
+      "revisionAt": 1796471715459,
+      "retiredAt": 1796471715459
+    },
+    {
+      "identity": [
+        "weather_alerts",
+        "78a8c70481fce0ba"
+      ],
+      "revisionAt": 1796471715459,
+      "retiredAt": 1796471715459
+    },
+    {
+      "identity": [
+        "alerts",
+        "af8562dc999a2a50"
+      ],
+      "revisionAt": 1796471715459,
+      "retiredAt": 1796471715459
+    },
+    {
+      "identity": [
+        "alerts",
+        "a1c1c1b2973172f4"
+      ],
+      "revisionAt": 1796471715459,
+      "retiredAt": 1796471715459
+    },
+    {
+      "identity": [
+        "civic",
+        "a1c1c1b2973172f4"
+      ],
+      "revisionAt": 1796471715459,
+      "retiredAt": 1796471715459
+    },
+    {
+      "identity": [
+        "movies",
+        "184de403705f1183"
+      ],
+      "revisionAt": 1796471715459,
+      "retiredAt": 1796471715459
+    },
+    {
+      "identity": [
+        "movies",
+        "16a5a4b7b15d5116"
+      ],
+      "revisionAt": 1796471715459,
+      "retiredAt": 1796471715459
+    },
+    {
+      "identity": [
+        "movies",
+        "b434b1aae4a42056"
+      ],
+      "revisionAt": 1796471715459,
+      "retiredAt": 1796471715459
+    },
+    {
+      "identity": [
+        "movies",
+        "d7f627d05b060f4b"
+      ],
+      "revisionAt": 1796471715459,
+      "retiredAt": 1796471715459
+    },
+    {
+      "identity": [
+        "movies",
+        "cff06569d0a0be8e"
+      ],
+      "revisionAt": 1796471715459,
+      "retiredAt": 1796471715459
+    },
+    {
+      "identity": [
+        "movies",
+        "408d6c879a915424"
+      ],
+      "revisionAt": 1796471715459,
+      "retiredAt": 1796471715459
+    },
+    {
+      "identity": [
+        "movies",
+        "55eca90dbce14e7f"
+      ],
+      "revisionAt": 1796471715459,
+      "retiredAt": 1796471715459
+    },
+    {
+      "identity": [
+        "events",
+        "0043f0e210ad1241"
+      ],
+      "revisionAt": 1796471715459,
+      "retiredAt": 1796471715459
+    },
+    {
+      "identity": [
+        "events",
+        "ddad3d6cc2f37a3d"
+      ],
+      "revisionAt": 1796471715459,
+      "retiredAt": 1796471715459
+    },
+    {
+      "identity": [
+        "events",
+        "67cb94dc9ec8063c"
+      ],
+      "revisionAt": 1796471715459,
+      "retiredAt": 1796471715459
+    },
+    {
+      "identity": [
+        "events",
+        "c318139fac7015db"
+      ],
+      "revisionAt": 1796471715459,
+      "retiredAt": 1796471715459
+    },
+    {
+      "identity": [
+        "alerts",
+        "b1523e2e49829b3d"
+      ],
+      "revisionAt": 1796471715459,
+      "retiredAt": 1796471715459
+    },
+    {
+      "identity": [
+        "civic",
+        "b1523e2e49829b3d"
+      ],
+      "revisionAt": 1796471715459,
+      "retiredAt": 1796471715459
+    },
+    {
+      "identity": [
+        "movies",
+        "ae280fa402b5e3a1"
+      ],
+      "revisionAt": 1796471715459,
+      "retiredAt": 1796471715459
+    },
+    {
+      "identity": [
+        "movies",
+        "d20979982d5af5d4"
+      ],
+      "revisionAt": 1796471715459,
+      "retiredAt": 1796471715459
+    },
+    {
+      "identity": [
+        "movies",
+        "8568462fcea444ad"
+      ],
+      "revisionAt": 1796471715459,
+      "retiredAt": 1796471715459
+    },
+    {
+      "identity": [
+        "movies",
+        "93762c07ef1f419b"
+      ],
+      "revisionAt": 1796471715459,
+      "retiredAt": 1796471715459
+    },
+    {
+      "identity": [
+        "movies",
+        "2408ecef5f4e97ad"
+      ],
+      "revisionAt": 1796471715459,
+      "retiredAt": 1796471715459
+    },
+    {
+      "identity": [
+        "festivals",
+        "27925fa6c47d32af"
+      ],
+      "revisionAt": 1796471715459,
+      "retiredAt": 1796471715459
+    },
+    {
+      "identity": [
+        "weather_alerts",
+        "3a3e585e73713bb6"
+      ],
+      "revisionAt": 1796471715459,
+      "retiredAt": 1796471715459
+    },
+    {
+      "identity": [
+        "alerts",
+        "1c89dc0b4cf43a17"
+      ],
+      "revisionAt": 1796471715459,
+      "retiredAt": 1796471715459
+    },
+    {
+      "identity": [
+        "events",
+        "cc85fcc89d927e02"
+      ],
+      "revisionAt": 1796471715459,
+      "retiredAt": 1796471715459
+    },
+    {
+      "identity": [
+        "movies",
+        "ccd7145171568209"
+      ],
+      "revisionAt": 1796471715459,
+      "retiredAt": 1796471715459
+    },
+    {
+      "identity": [
+        "movies",
+        "4c51964bc3c85793"
+      ],
+      "revisionAt": 1796471715459,
+      "retiredAt": 1796471715459
+    },
+    {
+      "identity": [
+        "movies",
+        "7ac5c82465d73b10"
+      ],
+      "revisionAt": 1796471715459,
+      "retiredAt": 1796471715459
+    },
+    {
+      "identity": [
+        "movies",
+        "b14b49b343756f1b"
+      ],
+      "revisionAt": 1796471715459,
+      "retiredAt": 1796471715459
+    },
+    {
+      "identity": [
+        "movies",
+        "65d77572fb29cc2a"
+      ],
+      "revisionAt": 1796471715459,
+      "retiredAt": 1796471715459
+    },
+    {
+      "identity": [
+        "movies",
+        "2db37860909d38c0"
+      ],
+      "revisionAt": 1796471715459,
+      "retiredAt": 1796471715459
+    },
+    {
+      "identity": [
+        "movies",
+        "a6ba2baafacef7d5"
+      ],
+      "revisionAt": 1796471715459,
+      "retiredAt": 1796471715459
+    },
+    {
+      "identity": [
+        "movies",
+        "2c2d0d69e08e2576"
+      ],
+      "revisionAt": 1796471715459,
+      "retiredAt": 1796471715459
+    },
+    {
+      "identity": [
+        "movies",
+        "2890400ed206e273"
+      ],
+      "revisionAt": 1796471715459,
+      "retiredAt": 1796471715459
+    },
+    {
+      "identity": [
+        "movies",
+        "f65de75580ff8a83"
+      ],
+      "revisionAt": 1796471715459,
+      "retiredAt": 1796471715459
+    },
+    {
+      "identity": [
+        "movies",
+        "dc8a667a33991cc9"
+      ],
+      "revisionAt": 1796471715459,
+      "retiredAt": 1796471715459
+    },
+    {
+      "identity": [
+        "movies",
+        "ac9b142d9d2c5de9"
+      ],
+      "revisionAt": 1796471715459,
+      "retiredAt": 1796471715459
+    },
+    {
+      "identity": [
+        "events",
+        "edcd3ecfd6f56f4c"
+      ],
+      "revisionAt": 1796471715459,
+      "retiredAt": 1796471715459
+    },
+    {
+      "identity": [
+        "events",
+        "c0be2edb5ca6fb5f"
+      ],
+      "revisionAt": 1796471715459,
+      "retiredAt": 1796471715459
+    },
+    {
+      "identity": [
+        "events",
+        "6e80388d071a8dd2"
+      ],
+      "revisionAt": 1796471715459,
+      "retiredAt": 1796471715459
+    },
+    {
+      "identity": [
+        "events",
+        "12ec1790685e9b22"
+      ],
+      "revisionAt": 1796471715459,
+      "retiredAt": 1796471715459
+    },
+    {
+      "identity": [
+        "sports",
+        "4fab3ec9f2d966c1"
+      ],
+      "revisionAt": 1796471715459,
+      "retiredAt": 1796471715459
+    },
+    {
+      "identity": [
+        "movies",
+        "c1eea3cc9e80a36f"
+      ],
+      "revisionAt": 1796471715459,
+      "retiredAt": 1796471715459
+    },
+    {
+      "identity": [
+        "movies",
+        "592d432a8d8a5c3d"
+      ],
+      "revisionAt": 1796471715459,
+      "retiredAt": 1796471715459
+    },
+    {
+      "identity": [
+        "movies",
+        "f5018edd1e2a18f6"
+      ],
+      "revisionAt": 1796471715459,
+      "retiredAt": 1796471715459
+    },
+    {
+      "identity": [
+        "movies",
+        "131e9b1f14902827"
+      ],
+      "revisionAt": 1796471715459,
+      "retiredAt": 1796471715459
+    },
+    {
+      "identity": [
+        "movies",
+        "edb0c4158816b43a"
+      ],
+      "revisionAt": 1796471715459,
+      "retiredAt": 1796471715459
+    },
+    {
+      "identity": [
+        "movies",
+        "fa8e0186f990ca0b"
+      ],
+      "revisionAt": 1796471715459,
+      "retiredAt": 1796471715459
+    },
+    {
+      "identity": [
+        "movies",
+        "35f31de65bef96fa"
+      ],
+      "revisionAt": 1796471715459,
+      "retiredAt": 1796471715459
+    },
+    {
+      "identity": [
+        "movies",
+        "0741bee9bd277b2e"
+      ],
+      "revisionAt": 1796471715459,
+      "retiredAt": 1796471715459
+    },
+    {
+      "identity": [
+        "movies",
+        "b6aec5004720c571"
+      ],
+      "revisionAt": 1796471715459,
+      "retiredAt": 1796471715459
+    },
+    {
+      "identity": [
+        "festivals",
+        "6aa89071035de141"
+      ],
+      "revisionAt": 1796471715459,
+      "retiredAt": 1796471715459
+    },
+    {
+      "identity": [
+        "shopping",
+        "5a63ae2f0d11ec4e"
+      ],
+      "revisionAt": 1796471715459,
+      "retiredAt": 1796471715459
+    },
+    {
+      "identity": [
+        "events",
+        "ea85f0344e0be1cb"
+      ],
+      "revisionAt": 1796471715459,
+      "retiredAt": 1796471715459
+    },
+    {
+      "identity": [
+        "sports",
+        "ec8648c405dda008"
+      ],
+      "revisionAt": 1796471715459,
+      "retiredAt": 1796471715459
+    },
+    {
+      "identity": [
+        "shopping",
+        "321ced9e70414875"
+      ],
+      "revisionAt": 1796471715459,
+      "retiredAt": 1796471715459
+    },
+    {
+      "identity": [
+        "movies",
+        "3a78ffed6b919270"
+      ],
+      "revisionAt": 1796471715459,
+      "retiredAt": 1796471715459
+    },
+    {
+      "identity": [
+        "movies",
+        "eeb08c168106e56e"
+      ],
+      "revisionAt": 1796471715459,
+      "retiredAt": 1796471715459
+    },
+    {
+      "identity": [
+        "movies",
+        "56fd4432e09ddc82"
+      ],
+      "revisionAt": 1796471715459,
+      "retiredAt": 1796471715459
+    },
+    {
+      "identity": [
+        "movies",
+        "123ce08a70adce6e"
+      ],
+      "revisionAt": 1796471715459,
+      "retiredAt": 1796471715459
+    },
+    {
+      "identity": [
+        "events",
+        "43be4d9a80d1a80d"
+      ],
+      "revisionAt": 1796471715459,
+      "retiredAt": 1796471715459
+    },
+    {
+      "identity": [
+        "events",
+        "6bfa7bece6ab0573"
+      ],
+      "revisionAt": 1796471715459,
+      "retiredAt": 1796471715459
+    },
+    {
+      "identity": [
+        "events",
+        "95f232ec5ba6ad85"
+      ],
+      "revisionAt": 1796471715459,
+      "retiredAt": 1796471715459
+    },
+    {
+      "identity": [
+        "alerts",
+        "8ba8a2fe12cf4920"
+      ],
+      "revisionAt": 1796471715459,
+      "retiredAt": 1796471715459
+    },
+    {
+      "identity": [
+        "weather_alerts",
+        "810fc5f2674d79c0"
+      ],
+      "revisionAt": 1796471715459,
+      "retiredAt": 1796471715459
+    },
+    {
+      "identity": [
+        "weather_alerts",
+        "d7d6cc89aa661982"
+      ],
+      "revisionAt": 1796471715459,
+      "retiredAt": 1796471715459
+    },
+    {
+      "identity": [
+        "shopping",
+        "8d067988de7b7ac5"
+      ],
+      "revisionAt": 1796471715459,
+      "retiredAt": 1796471715459
+    },
+    {
+      "identity": [
+        "sports",
+        "4f87855279d53447"
+      ],
+      "revisionAt": 1796471715459,
+      "retiredAt": 1796471715459
+    },
+    {
+      "identity": [
+        "sports",
+        "eefcd70252d4bba6"
+      ],
+      "revisionAt": 1796471715459,
+      "retiredAt": 1796471715459
+    },
+    {
+      "identity": [
+        "sports",
+        "bfa800a06d09114a"
+      ],
+      "revisionAt": 1796471715459,
+      "retiredAt": 1796471715459
+    },
+    {
+      "identity": [
+        "civic",
+        "5b3d64a3575184da"
+      ],
+      "revisionAt": 1796471715459,
+      "retiredAt": 1796471715459
+    },
+    {
+      "identity": [
+        "festivals",
+        "f04c943bad5eb30c"
+      ],
+      "revisionAt": 1796471715459,
+      "retiredAt": 1796471715459
+    },
+    {
+      "identity": [
+        "festivals",
+        "b4263f744f29c0b2"
+      ],
+      "revisionAt": 1796471715459,
+      "retiredAt": 1796471715459
+    },
+    {
+      "identity": [
+        "movies",
+        "f6d3ff91a9857e20"
+      ],
+      "revisionAt": 1796471715459,
+      "retiredAt": 1796471715459
+    },
+    {
+      "identity": [
+        "movies",
+        "72a68fddd096b2df"
+      ],
+      "revisionAt": 1796471715459,
+      "retiredAt": 1796471715459
+    },
+    {
+      "identity": [
+        "weather_alerts",
+        "1140d4e7c72ca3da"
+      ],
+      "revisionAt": 1796417318818,
+      "retiredAt": 1796471715459
+    },
+    {
+      "identity": [
+        "movies",
+        "2070d99c116bde83"
+      ],
+      "revisionAt": 1796471715459,
+      "retiredAt": 1796471715459
+    },
+    {
+      "identity": [
+        "movies",
+        "726b2da6a26171f1"
+      ],
+      "revisionAt": 1796471715459,
+      "retiredAt": 1796471715459
+    },
+    {
+      "identity": [
+        "events",
+        "3406bc2502668780"
+      ],
+      "revisionAt": 1796471715459,
+      "retiredAt": 1796471715459
+    },
+    {
+      "identity": [
+        "movies",
+        "995c5574ad0ae2fe"
+      ],
+      "revisionAt": 1796471715459,
+      "retiredAt": 1796471715459
+    },
+    {
+      "identity": [
+        "movies",
+        "a01577982cf64b28"
+      ],
+      "revisionAt": 1796471715459,
+      "retiredAt": 1796471715459
+    },
+    {
+      "identity": [
+        "movies",
+        "158aefa21c0600e9"
+      ],
+      "revisionAt": 1796471715459,
+      "retiredAt": 1796471715459
+    },
+    {
+      "identity": [
+        "movies",
+        "78f1332a22371c3f"
+      ],
+      "revisionAt": 1796471715459,
+      "retiredAt": 1796471715459
+    },
+    {
+      "identity": [
+        "movies",
+        "ca36f02e555ca009"
+      ],
+      "revisionAt": 1796471715459,
+      "retiredAt": 1796471715459
+    },
+    {
+      "identity": [
+        "movies",
+        "6c55892dad14c6b6"
+      ],
+      "revisionAt": 1796471715459,
+      "retiredAt": 1796471715459
+    },
+    {
+      "identity": [
+        "movies",
+        "535894d26d45af86"
+      ],
+      "revisionAt": 1796471715459,
+      "retiredAt": 1796471715459
+    },
+    {
+      "identity": [
+        "movies",
+        "afa9cd3456858858"
+      ],
+      "revisionAt": 1796471715459,
+      "retiredAt": 1796471715459
+    },
+    {
+      "identity": [
+        "movies",
+        "32b5e958ea2ed6cf"
+      ],
+      "revisionAt": 1796471715459,
+      "retiredAt": 1796471715459
+    },
+    {
+      "identity": [
+        "movies",
+        "254413ea6e6b848e"
+      ],
+      "revisionAt": 1796471715459,
+      "retiredAt": 1796471715459
+    },
+    {
+      "identity": [
+        "events",
+        "7acb546864b4a0a7"
+      ],
+      "revisionAt": 1796471715459,
+      "retiredAt": 1796471715459
+    },
+    {
+      "identity": [
+        "events",
+        "2bbc37004adecadf"
+      ],
+      "revisionAt": 1796471715459,
+      "retiredAt": 1796471715459
+    },
+    {
+      "identity": [
+        "events",
+        "dac6dbe183c4e538"
+      ],
+      "revisionAt": 1796471715459,
+      "retiredAt": 1796471715459
+    },
+    {
+      "identity": [
+        "events",
+        "748e688952577854"
+      ],
+      "revisionAt": 1796471715459,
+      "retiredAt": 1796471715459
+    },
+    {
+      "identity": [
+        "alerts",
+        "cf0e7089b6ea5cf8"
+      ],
+      "revisionAt": 1796471715459,
+      "retiredAt": 1796471715459
+    },
+    {
+      "identity": [
+        "shopping",
+        "e7f5d87f53ecc877"
+      ],
+      "revisionAt": 1796471715459,
+      "retiredAt": 1796471715459
+    },
+    {
+      "identity": [
+        "shopping",
+        "a8d04b25b36ba04d"
+      ],
+      "revisionAt": 1796471715459,
+      "retiredAt": 1796471715459
+    },
+    {
+      "identity": [
+        "civic",
+        "cf0e7089b6ea5cf8"
+      ],
+      "revisionAt": 1796471715459,
+      "retiredAt": 1796471715459
+    },
+    {
+      "identity": [
+        "festivals",
+        "368a3ff7c2f1aab1"
+      ],
+      "revisionAt": 1796471715459,
+      "retiredAt": 1796471715459
     },
     {
       "identity": [
@@ -4737,145 +7780,9 @@
     {
       "identity": [
         "movies",
-        "be5deb7622421c70"
-      ],
-      "revisionAt": 1796439263963,
-      "retiredAt": 1796439263963
-    },
-    {
-      "identity": [
-        "movies",
-        "d89173c4b01792f5"
-      ],
-      "revisionAt": 1796439263963,
-      "retiredAt": 1796439263963
-    },
-    {
-      "identity": [
-        "movies",
-        "2348e16e49a09256"
-      ],
-      "revisionAt": 1796439263963,
-      "retiredAt": 1796439263963
-    },
-    {
-      "identity": [
-        "movies",
-        "488f4e089bcd1bc4"
-      ],
-      "revisionAt": 1796439263963,
-      "retiredAt": 1796439263963
-    },
-    {
-      "identity": [
-        "movies",
-        "30820bcfff2b46c5"
-      ],
-      "revisionAt": 1796439263963,
-      "retiredAt": 1796439263963
-    },
-    {
-      "identity": [
-        "movies",
-        "bd4bb8119b4ae572"
-      ],
-      "revisionAt": 1796439263963,
-      "retiredAt": 1796439263963
-    },
-    {
-      "identity": [
-        "movies",
-        "b12bbf29662377ec"
-      ],
-      "revisionAt": 1796417318818,
-      "retiredAt": 1796439263963
-    },
-    {
-      "identity": [
-        "movies",
-        "395e7fb036a3079a"
-      ],
-      "revisionAt": 1796439263963,
-      "retiredAt": 1796439263963
-    },
-    {
-      "identity": [
-        "movies",
-        "9910a9ff5c1defe9"
-      ],
-      "revisionAt": 1796417318818,
-      "retiredAt": 1796439263963
-    },
-    {
-      "identity": [
-        "festivals",
-        "3cab914ccb9ab8be"
-      ],
-      "revisionAt": 1796417318818,
-      "retiredAt": 1796439263963
-    },
-    {
-      "identity": [
-        "movies",
-        "45308ad961b8e022"
-      ],
-      "revisionAt": 1796439263963,
-      "retiredAt": 1796439263963
-    },
-    {
-      "identity": [
-        "movies",
-        "71d312fb47ecc35d"
-      ],
-      "revisionAt": 1796439263963,
-      "retiredAt": 1796439263963
-    },
-    {
-      "identity": [
-        "movies",
         "cecee9912e5cb9b9"
       ],
       "revisionAt": 1796377230444,
-      "retiredAt": 1796439263963
-    },
-    {
-      "identity": [
-        "movies",
-        "0f32f85025f33b5f"
-      ],
-      "revisionAt": 1796417318818,
-      "retiredAt": 1796439263963
-    },
-    {
-      "identity": [
-        "movies",
-        "894bd7f17b851130"
-      ],
-      "revisionAt": 1796417318818,
-      "retiredAt": 1796439263963
-    },
-    {
-      "identity": [
-        "movies",
-        "d3e98d5a534c5c9d"
-      ],
-      "revisionAt": 1796417318818,
-      "retiredAt": 1796439263963
-    },
-    {
-      "identity": [
-        "movies",
-        "c674e8f2e7b705e1"
-      ],
-      "revisionAt": 1796417318818,
-      "retiredAt": 1796439263963
-    },
-    {
-      "identity": [
-        "movies",
-        "c84af3bc641a0235"
-      ],
-      "revisionAt": 1796417318818,
       "retiredAt": 1796439263963
     },
     {
@@ -4892,14 +7799,6 @@
         "bbfc422ca0b0ad69"
       ],
       "revisionAt": 1796318290551,
-      "retiredAt": 1796439263963
-    },
-    {
-      "identity": [
-        "movies",
-        "81826ae6d14cbcc0"
-      ],
-      "revisionAt": 1796417318818,
       "retiredAt": 1796439263963
     },
     {
@@ -4945,38 +7844,6 @@
     {
       "identity": [
         "movies",
-        "5a955c37f943a8ed"
-      ],
-      "revisionAt": 1796417318818,
-      "retiredAt": 1796417318818
-    },
-    {
-      "identity": [
-        "movies",
-        "509f7fb6aa7767f5"
-      ],
-      "revisionAt": 1796417318818,
-      "retiredAt": 1796417318818
-    },
-    {
-      "identity": [
-        "events",
-        "e1c3f91aa08fc618"
-      ],
-      "revisionAt": 1796417318818,
-      "retiredAt": 1796417318818
-    },
-    {
-      "identity": [
-        "events",
-        "3b71ec3889b8cf2b"
-      ],
-      "revisionAt": 1796417318818,
-      "retiredAt": 1796417318818
-    },
-    {
-      "identity": [
-        "movies",
         "22fc443e78168537"
       ],
       "revisionAt": 1796417318818,
@@ -4985,95 +7852,7 @@
     {
       "identity": [
         "movies",
-        "3985b70b3c1761cd"
-      ],
-      "revisionAt": 1796417318818,
-      "retiredAt": 1796417318818
-    },
-    {
-      "identity": [
-        "movies",
-        "ad116483919d89cb"
-      ],
-      "revisionAt": 1796417318818,
-      "retiredAt": 1796417318818
-    },
-    {
-      "identity": [
-        "movies",
-        "342ed8741b8e30fa"
-      ],
-      "revisionAt": 1796417318818,
-      "retiredAt": 1796417318818
-    },
-    {
-      "identity": [
-        "events",
-        "38b0bd650a12fbf4"
-      ],
-      "revisionAt": 1796417318818,
-      "retiredAt": 1796417318818
-    },
-    {
-      "identity": [
-        "movies",
-        "97d2edcd33030740"
-      ],
-      "revisionAt": 1796417318818,
-      "retiredAt": 1796417318818
-    },
-    {
-      "identity": [
-        "events",
-        "c63bc3efe9c0cabc"
-      ],
-      "revisionAt": 1796417318818,
-      "retiredAt": 1796417318818
-    },
-    {
-      "identity": [
-        "weather_alerts",
-        "9cd2d5deb36b592e"
-      ],
-      "revisionAt": 1796417318818,
-      "retiredAt": 1796417318818
-    },
-    {
-      "identity": [
-        "alerts",
-        "aaaceab811aab92e"
-      ],
-      "revisionAt": 1796417318818,
-      "retiredAt": 1796417318818
-    },
-    {
-      "identity": [
-        "movies",
-        "67d853f83dc05274"
-      ],
-      "revisionAt": 1796417318818,
-      "retiredAt": 1796417318818
-    },
-    {
-      "identity": [
-        "movies",
         "eb7dba6d404ce0b5"
-      ],
-      "revisionAt": 1796417318818,
-      "retiredAt": 1796417318818
-    },
-    {
-      "identity": [
-        "movies",
-        "207f3b4fe79a518c"
-      ],
-      "revisionAt": 1796417318818,
-      "retiredAt": 1796417318818
-    },
-    {
-      "identity": [
-        "civic",
-        "aaaceab811aab92e"
       ],
       "revisionAt": 1796417318818,
       "retiredAt": 1796417318818
@@ -5096,30 +7875,6 @@
     },
     {
       "identity": [
-        "movies",
-        "059cb693ee2bf971"
-      ],
-      "revisionAt": 1796417318818,
-      "retiredAt": 1796417318818
-    },
-    {
-      "identity": [
-        "movies",
-        "58e805a7e07a772a"
-      ],
-      "revisionAt": 1796417318818,
-      "retiredAt": 1796417318818
-    },
-    {
-      "identity": [
-        "shopping",
-        "982f3df8bf511e9f"
-      ],
-      "revisionAt": 1796417318818,
-      "retiredAt": 1796417318818
-    },
-    {
-      "identity": [
         "shopping",
         "4814cc163f882e90"
       ],
@@ -5129,231 +7884,7 @@
     {
       "identity": [
         "movies",
-        "7858013bee409337"
-      ],
-      "revisionAt": 1796417318818,
-      "retiredAt": 1796417318818
-    },
-    {
-      "identity": [
-        "movies",
-        "6939dcf0884f583b"
-      ],
-      "revisionAt": 1796417318818,
-      "retiredAt": 1796417318818
-    },
-    {
-      "identity": [
-        "movies",
-        "d9e4c10b732c7cac"
-      ],
-      "revisionAt": 1796417318818,
-      "retiredAt": 1796417318818
-    },
-    {
-      "identity": [
-        "movies",
-        "a714662bd3a5b825"
-      ],
-      "revisionAt": 1796417318818,
-      "retiredAt": 1796417318818
-    },
-    {
-      "identity": [
-        "movies",
         "8918a557948a5876"
-      ],
-      "revisionAt": 1796417318818,
-      "retiredAt": 1796417318818
-    },
-    {
-      "identity": [
-        "movies",
-        "26676cddd02f37f3"
-      ],
-      "revisionAt": 1796417318818,
-      "retiredAt": 1796417318818
-    },
-    {
-      "identity": [
-        "movies",
-        "95bbd5d3a46f0367"
-      ],
-      "revisionAt": 1796417318818,
-      "retiredAt": 1796417318818
-    },
-    {
-      "identity": [
-        "movies",
-        "8e202a4db8a9bae0"
-      ],
-      "revisionAt": 1796417318818,
-      "retiredAt": 1796417318818
-    },
-    {
-      "identity": [
-        "movies",
-        "9decdbd3bc2d38f0"
-      ],
-      "revisionAt": 1796417318818,
-      "retiredAt": 1796417318818
-    },
-    {
-      "identity": [
-        "events",
-        "6fceda724ee24fc4"
-      ],
-      "revisionAt": 1796417318818,
-      "retiredAt": 1796417318818
-    },
-    {
-      "identity": [
-        "weather_alerts",
-        "4a060beba8d7d272"
-      ],
-      "revisionAt": 1796417318818,
-      "retiredAt": 1796417318818
-    },
-    {
-      "identity": [
-        "movies",
-        "c3461af448e7925a"
-      ],
-      "revisionAt": 1796417318818,
-      "retiredAt": 1796417318818
-    },
-    {
-      "identity": [
-        "festivals",
-        "c5f7fa0479e70422"
-      ],
-      "revisionAt": 1796417318818,
-      "retiredAt": 1796417318818
-    },
-    {
-      "identity": [
-        "alerts",
-        "22d215e7bc2b62b4"
-      ],
-      "revisionAt": 1796417318818,
-      "retiredAt": 1796417318818
-    },
-    {
-      "identity": [
-        "civic",
-        "22d215e7bc2b62b4"
-      ],
-      "revisionAt": 1796417318818,
-      "retiredAt": 1796417318818
-    },
-    {
-      "identity": [
-        "movies",
-        "b335578090b2e28f"
-      ],
-      "revisionAt": 1796417318818,
-      "retiredAt": 1796417318818
-    },
-    {
-      "identity": [
-        "movies",
-        "619ac656e83f1197"
-      ],
-      "revisionAt": 1796417318818,
-      "retiredAt": 1796417318818
-    },
-    {
-      "identity": [
-        "movies",
-        "154d7f5ce89aea70"
-      ],
-      "revisionAt": 1796417318818,
-      "retiredAt": 1796417318818
-    },
-    {
-      "identity": [
-        "movies",
-        "f75689849ce29c0a"
-      ],
-      "revisionAt": 1796417318818,
-      "retiredAt": 1796417318818
-    },
-    {
-      "identity": [
-        "movies",
-        "4c773d9265bb1572"
-      ],
-      "revisionAt": 1796417318818,
-      "retiredAt": 1796417318818
-    },
-    {
-      "identity": [
-        "movies",
-        "b53afb36dd9f0fac"
-      ],
-      "revisionAt": 1796417318818,
-      "retiredAt": 1796417318818
-    },
-    {
-      "identity": [
-        "movies",
-        "6bc5493c1faeee66"
-      ],
-      "revisionAt": 1796417318818,
-      "retiredAt": 1796417318818
-    },
-    {
-      "identity": [
-        "movies",
-        "4fa3b24fe75ad2ec"
-      ],
-      "revisionAt": 1796417318818,
-      "retiredAt": 1796417318818
-    },
-    {
-      "identity": [
-        "movies",
-        "1da36eb7f8d6f46e"
-      ],
-      "revisionAt": 1796417318818,
-      "retiredAt": 1796417318818
-    },
-    {
-      "identity": [
-        "movies",
-        "ea17cdf197b114a8"
-      ],
-      "revisionAt": 1796417318818,
-      "retiredAt": 1796417318818
-    },
-    {
-      "identity": [
-        "movies",
-        "ac7027e89b1ea3ae"
-      ],
-      "revisionAt": 1796417318818,
-      "retiredAt": 1796417318818
-    },
-    {
-      "identity": [
-        "events",
-        "b8e25ae67aba1083"
-      ],
-      "revisionAt": 1796417318818,
-      "retiredAt": 1796417318818
-    },
-    {
-      "identity": [
-        "weather_alerts",
-        "406a59d832f06eed"
-      ],
-      "revisionAt": 1796417318818,
-      "retiredAt": 1796417318818
-    },
-    {
-      "identity": [
-        "sports",
-        "d0610b179289665a"
       ],
       "revisionAt": 1796417318818,
       "retiredAt": 1796417318818
@@ -5392,96 +7923,8 @@
     },
     {
       "identity": [
-        "alerts",
-        "5df1e03323d54890"
-      ],
-      "revisionAt": 1796417318818,
-      "retiredAt": 1796417318818
-    },
-    {
-      "identity": [
-        "civic",
-        "5df1e03323d54890"
-      ],
-      "revisionAt": 1796417318818,
-      "retiredAt": 1796417318818
-    },
-    {
-      "identity": [
-        "weather_alerts",
-        "78a8c70481fce0ba"
-      ],
-      "revisionAt": 1796417318818,
-      "retiredAt": 1796417318818
-    },
-    {
-      "identity": [
-        "alerts",
-        "af8562dc999a2a50"
-      ],
-      "revisionAt": 1796417318818,
-      "retiredAt": 1796417318818
-    },
-    {
-      "identity": [
-        "alerts",
-        "a1c1c1b2973172f4"
-      ],
-      "revisionAt": 1796417318818,
-      "retiredAt": 1796417318818
-    },
-    {
-      "identity": [
-        "civic",
-        "a1c1c1b2973172f4"
-      ],
-      "revisionAt": 1796417318818,
-      "retiredAt": 1796417318818
-    },
-    {
-      "identity": [
         "movies",
         "08a15212de4b8068"
-      ],
-      "revisionAt": 1796417318818,
-      "retiredAt": 1796417318818
-    },
-    {
-      "identity": [
-        "movies",
-        "184de403705f1183"
-      ],
-      "revisionAt": 1796417318818,
-      "retiredAt": 1796417318818
-    },
-    {
-      "identity": [
-        "movies",
-        "16a5a4b7b15d5116"
-      ],
-      "revisionAt": 1796417318818,
-      "retiredAt": 1796417318818
-    },
-    {
-      "identity": [
-        "movies",
-        "b434b1aae4a42056"
-      ],
-      "revisionAt": 1796417318818,
-      "retiredAt": 1796417318818
-    },
-    {
-      "identity": [
-        "movies",
-        "d7f627d05b060f4b"
-      ],
-      "revisionAt": 1796417318818,
-      "retiredAt": 1796417318818
-    },
-    {
-      "identity": [
-        "movies",
-        "cff06569d0a0be8e"
       ],
       "revisionAt": 1796417318818,
       "retiredAt": 1796417318818
@@ -5497,143 +7940,7 @@
     {
       "identity": [
         "movies",
-        "408d6c879a915424"
-      ],
-      "revisionAt": 1796417318818,
-      "retiredAt": 1796417318818
-    },
-    {
-      "identity": [
-        "movies",
-        "55eca90dbce14e7f"
-      ],
-      "revisionAt": 1796417318818,
-      "retiredAt": 1796417318818
-    },
-    {
-      "identity": [
-        "events",
-        "0043f0e210ad1241"
-      ],
-      "revisionAt": 1796417318818,
-      "retiredAt": 1796417318818
-    },
-    {
-      "identity": [
-        "events",
-        "ddad3d6cc2f37a3d"
-      ],
-      "revisionAt": 1796417318818,
-      "retiredAt": 1796417318818
-    },
-    {
-      "identity": [
-        "events",
-        "67cb94dc9ec8063c"
-      ],
-      "revisionAt": 1796417318818,
-      "retiredAt": 1796417318818
-    },
-    {
-      "identity": [
-        "events",
-        "c318139fac7015db"
-      ],
-      "revisionAt": 1796417318818,
-      "retiredAt": 1796417318818
-    },
-    {
-      "identity": [
-        "alerts",
-        "b1523e2e49829b3d"
-      ],
-      "revisionAt": 1796417318818,
-      "retiredAt": 1796417318818
-    },
-    {
-      "identity": [
-        "civic",
-        "b1523e2e49829b3d"
-      ],
-      "revisionAt": 1796417318818,
-      "retiredAt": 1796417318818
-    },
-    {
-      "identity": [
-        "movies",
-        "ae280fa402b5e3a1"
-      ],
-      "revisionAt": 1796417318818,
-      "retiredAt": 1796417318818
-    },
-    {
-      "identity": [
-        "movies",
-        "d20979982d5af5d4"
-      ],
-      "revisionAt": 1796417318818,
-      "retiredAt": 1796417318818
-    },
-    {
-      "identity": [
-        "movies",
-        "8568462fcea444ad"
-      ],
-      "revisionAt": 1796417318818,
-      "retiredAt": 1796417318818
-    },
-    {
-      "identity": [
-        "movies",
-        "93762c07ef1f419b"
-      ],
-      "revisionAt": 1796417318818,
-      "retiredAt": 1796417318818
-    },
-    {
-      "identity": [
-        "movies",
         "1e350bd5defb12d8"
-      ],
-      "revisionAt": 1796417318818,
-      "retiredAt": 1796417318818
-    },
-    {
-      "identity": [
-        "movies",
-        "2408ecef5f4e97ad"
-      ],
-      "revisionAt": 1796417318818,
-      "retiredAt": 1796417318818
-    },
-    {
-      "identity": [
-        "festivals",
-        "27925fa6c47d32af"
-      ],
-      "revisionAt": 1796417318818,
-      "retiredAt": 1796417318818
-    },
-    {
-      "identity": [
-        "weather_alerts",
-        "3a3e585e73713bb6"
-      ],
-      "revisionAt": 1796417318818,
-      "retiredAt": 1796417318818
-    },
-    {
-      "identity": [
-        "alerts",
-        "1c89dc0b4cf43a17"
-      ],
-      "revisionAt": 1796417318818,
-      "retiredAt": 1796417318818
-    },
-    {
-      "identity": [
-        "events",
-        "cc85fcc89d927e02"
       ],
       "revisionAt": 1796417318818,
       "retiredAt": 1796417318818
@@ -5657,55 +7964,7 @@
     {
       "identity": [
         "movies",
-        "ccd7145171568209"
-      ],
-      "revisionAt": 1796417318818,
-      "retiredAt": 1796417318818
-    },
-    {
-      "identity": [
-        "movies",
         "0869eb2a4fd9bb44"
-      ],
-      "revisionAt": 1796417318818,
-      "retiredAt": 1796417318818
-    },
-    {
-      "identity": [
-        "movies",
-        "4c51964bc3c85793"
-      ],
-      "revisionAt": 1796417318818,
-      "retiredAt": 1796417318818
-    },
-    {
-      "identity": [
-        "movies",
-        "7ac5c82465d73b10"
-      ],
-      "revisionAt": 1796417318818,
-      "retiredAt": 1796417318818
-    },
-    {
-      "identity": [
-        "movies",
-        "b14b49b343756f1b"
-      ],
-      "revisionAt": 1796417318818,
-      "retiredAt": 1796417318818
-    },
-    {
-      "identity": [
-        "movies",
-        "65d77572fb29cc2a"
-      ],
-      "revisionAt": 1796417318818,
-      "retiredAt": 1796417318818
-    },
-    {
-      "identity": [
-        "movies",
-        "2db37860909d38c0"
       ],
       "revisionAt": 1796417318818,
       "retiredAt": 1796417318818
@@ -5721,103 +7980,7 @@
     {
       "identity": [
         "movies",
-        "a6ba2baafacef7d5"
-      ],
-      "revisionAt": 1796417318818,
-      "retiredAt": 1796417318818
-    },
-    {
-      "identity": [
-        "movies",
-        "2c2d0d69e08e2576"
-      ],
-      "revisionAt": 1796417318818,
-      "retiredAt": 1796417318818
-    },
-    {
-      "identity": [
-        "movies",
-        "2890400ed206e273"
-      ],
-      "revisionAt": 1796417318818,
-      "retiredAt": 1796417318818
-    },
-    {
-      "identity": [
-        "movies",
-        "f65de75580ff8a83"
-      ],
-      "revisionAt": 1796417318818,
-      "retiredAt": 1796417318818
-    },
-    {
-      "identity": [
-        "movies",
-        "dc8a667a33991cc9"
-      ],
-      "revisionAt": 1796417318818,
-      "retiredAt": 1796417318818
-    },
-    {
-      "identity": [
-        "movies",
-        "ac9b142d9d2c5de9"
-      ],
-      "revisionAt": 1796417318818,
-      "retiredAt": 1796417318818
-    },
-    {
-      "identity": [
-        "events",
-        "edcd3ecfd6f56f4c"
-      ],
-      "revisionAt": 1796417318818,
-      "retiredAt": 1796417318818
-    },
-    {
-      "identity": [
-        "events",
-        "c0be2edb5ca6fb5f"
-      ],
-      "revisionAt": 1796417318818,
-      "retiredAt": 1796417318818
-    },
-    {
-      "identity": [
-        "events",
-        "6e80388d071a8dd2"
-      ],
-      "revisionAt": 1796417318818,
-      "retiredAt": 1796417318818
-    },
-    {
-      "identity": [
-        "events",
-        "12ec1790685e9b22"
-      ],
-      "revisionAt": 1796417318818,
-      "retiredAt": 1796417318818
-    },
-    {
-      "identity": [
-        "sports",
-        "4fab3ec9f2d966c1"
-      ],
-      "revisionAt": 1796417318818,
-      "retiredAt": 1796417318818
-    },
-    {
-      "identity": [
-        "movies",
         "951faf227069703f"
-      ],
-      "revisionAt": 1796417318818,
-      "retiredAt": 1796417318818
-    },
-    {
-      "identity": [
-        "movies",
-        "c1eea3cc9e80a36f"
       ],
       "revisionAt": 1796417318818,
       "retiredAt": 1796417318818
@@ -5833,71 +7996,7 @@
     {
       "identity": [
         "movies",
-        "592d432a8d8a5c3d"
-      ],
-      "revisionAt": 1796417318818,
-      "retiredAt": 1796417318818
-    },
-    {
-      "identity": [
-        "movies",
-        "f5018edd1e2a18f6"
-      ],
-      "revisionAt": 1796417318818,
-      "retiredAt": 1796417318818
-    },
-    {
-      "identity": [
-        "movies",
-        "131e9b1f14902827"
-      ],
-      "revisionAt": 1796417318818,
-      "retiredAt": 1796417318818
-    },
-    {
-      "identity": [
-        "movies",
-        "edb0c4158816b43a"
-      ],
-      "revisionAt": 1796417318818,
-      "retiredAt": 1796417318818
-    },
-    {
-      "identity": [
-        "movies",
-        "fa8e0186f990ca0b"
-      ],
-      "revisionAt": 1796417318818,
-      "retiredAt": 1796417318818
-    },
-    {
-      "identity": [
-        "movies",
-        "35f31de65bef96fa"
-      ],
-      "revisionAt": 1796417318818,
-      "retiredAt": 1796417318818
-    },
-    {
-      "identity": [
-        "movies",
         "53ff9cf786279ef2"
-      ],
-      "revisionAt": 1796417318818,
-      "retiredAt": 1796417318818
-    },
-    {
-      "identity": [
-        "movies",
-        "0741bee9bd277b2e"
-      ],
-      "revisionAt": 1796417318818,
-      "retiredAt": 1796417318818
-    },
-    {
-      "identity": [
-        "movies",
-        "b6aec5004720c571"
       ],
       "revisionAt": 1796417318818,
       "retiredAt": 1796417318818
@@ -5914,14 +8013,6 @@
       "identity": [
         "movies",
         "2293e95f221688ec"
-      ],
-      "revisionAt": 1796417318818,
-      "retiredAt": 1796417318818
-    },
-    {
-      "identity": [
-        "festivals",
-        "6aa89071035de141"
       ],
       "revisionAt": 1796417318818,
       "retiredAt": 1796417318818
@@ -5952,24 +8043,8 @@
     },
     {
       "identity": [
-        "shopping",
-        "5a63ae2f0d11ec4e"
-      ],
-      "revisionAt": 1796417318818,
-      "retiredAt": 1796417318818
-    },
-    {
-      "identity": [
         "festivals",
         "62b3f4fda5206951"
-      ],
-      "revisionAt": 1796417318818,
-      "retiredAt": 1796417318818
-    },
-    {
-      "identity": [
-        "events",
-        "ea85f0344e0be1cb"
       ],
       "revisionAt": 1796417318818,
       "retiredAt": 1796417318818
@@ -5988,22 +8063,6 @@
         "8ba8a2fe12cf4920"
       ],
       "revisionAt": 1796377230444,
-      "retiredAt": 1796417318818
-    },
-    {
-      "identity": [
-        "sports",
-        "ec8648c405dda008"
-      ],
-      "revisionAt": 1796417318818,
-      "retiredAt": 1796417318818
-    },
-    {
-      "identity": [
-        "shopping",
-        "321ced9e70414875"
-      ],
-      "revisionAt": 1796417318818,
       "retiredAt": 1796417318818
     },
     {
@@ -6160,142 +8219,6 @@
     },
     {
       "identity": [
-        "movies",
-        "3a78ffed6b919270"
-      ],
-      "revisionAt": 1796417318818,
-      "retiredAt": 1796417318818
-    },
-    {
-      "identity": [
-        "movies",
-        "eeb08c168106e56e"
-      ],
-      "revisionAt": 1796417318818,
-      "retiredAt": 1796417318818
-    },
-    {
-      "identity": [
-        "movies",
-        "56fd4432e09ddc82"
-      ],
-      "revisionAt": 1796417318818,
-      "retiredAt": 1796417318818
-    },
-    {
-      "identity": [
-        "movies",
-        "123ce08a70adce6e"
-      ],
-      "revisionAt": 1796417318818,
-      "retiredAt": 1796417318818
-    },
-    {
-      "identity": [
-        "events",
-        "43be4d9a80d1a80d"
-      ],
-      "revisionAt": 1796417318818,
-      "retiredAt": 1796417318818
-    },
-    {
-      "identity": [
-        "events",
-        "6bfa7bece6ab0573"
-      ],
-      "revisionAt": 1796417318818,
-      "retiredAt": 1796417318818
-    },
-    {
-      "identity": [
-        "events",
-        "95f232ec5ba6ad85"
-      ],
-      "revisionAt": 1796417318818,
-      "retiredAt": 1796417318818
-    },
-    {
-      "identity": [
-        "alerts",
-        "8ba8a2fe12cf4920"
-      ],
-      "revisionAt": 1796417318818,
-      "retiredAt": 1796417318818
-    },
-    {
-      "identity": [
-        "weather_alerts",
-        "810fc5f2674d79c0"
-      ],
-      "revisionAt": 1796417318818,
-      "retiredAt": 1796417318818
-    },
-    {
-      "identity": [
-        "weather_alerts",
-        "d7d6cc89aa661982"
-      ],
-      "revisionAt": 1796417318818,
-      "retiredAt": 1796417318818
-    },
-    {
-      "identity": [
-        "shopping",
-        "8d067988de7b7ac5"
-      ],
-      "revisionAt": 1796417318818,
-      "retiredAt": 1796417318818
-    },
-    {
-      "identity": [
-        "sports",
-        "4f87855279d53447"
-      ],
-      "revisionAt": 1796417318818,
-      "retiredAt": 1796417318818
-    },
-    {
-      "identity": [
-        "sports",
-        "eefcd70252d4bba6"
-      ],
-      "revisionAt": 1796417318818,
-      "retiredAt": 1796417318818
-    },
-    {
-      "identity": [
-        "sports",
-        "bfa800a06d09114a"
-      ],
-      "revisionAt": 1796417318818,
-      "retiredAt": 1796417318818
-    },
-    {
-      "identity": [
-        "civic",
-        "5b3d64a3575184da"
-      ],
-      "revisionAt": 1796417318818,
-      "retiredAt": 1796417318818
-    },
-    {
-      "identity": [
-        "festivals",
-        "f04c943bad5eb30c"
-      ],
-      "revisionAt": 1796417318818,
-      "retiredAt": 1796417318818
-    },
-    {
-      "identity": [
-        "festivals",
-        "b4263f744f29c0b2"
-      ],
-      "revisionAt": 1796417318818,
-      "retiredAt": 1796417318818
-    },
-    {
-      "identity": [
         "sports",
         "0e0139ac5fac4d3d"
       ],
@@ -6401,23 +8324,7 @@
     {
       "identity": [
         "movies",
-        "f6d3ff91a9857e20"
-      ],
-      "revisionAt": 1796377230444,
-      "retiredAt": 1796377230444
-    },
-    {
-      "identity": [
-        "movies",
         "fba3667cf3ba7346"
-      ],
-      "revisionAt": 1796377230444,
-      "retiredAt": 1796377230444
-    },
-    {
-      "identity": [
-        "movies",
-        "72a68fddd096b2df"
       ],
       "revisionAt": 1796377230444,
       "retiredAt": 1796377230444
@@ -6480,14 +8387,6 @@
     },
     {
       "identity": [
-        "weather_alerts",
-        "1140d4e7c72ca3da"
-      ],
-      "revisionAt": 1796318290551,
-      "retiredAt": 1796377230444
-    },
-    {
-      "identity": [
         "festivals",
         "22cc70cbb99d6f9c"
       ],
@@ -6537,23 +8436,7 @@
     {
       "identity": [
         "movies",
-        "2070d99c116bde83"
-      ],
-      "revisionAt": 1796377230444,
-      "retiredAt": 1796377230444
-    },
-    {
-      "identity": [
-        "movies",
         "fa8bfd20af6667dc"
-      ],
-      "revisionAt": 1796377230444,
-      "retiredAt": 1796377230444
-    },
-    {
-      "identity": [
-        "movies",
-        "726b2da6a26171f1"
       ],
       "revisionAt": 1796377230444,
       "retiredAt": 1796377230444
@@ -7298,14 +9181,6 @@
       "identity": [
         "movies",
         "65a361d95b207cb5"
-      ],
-      "revisionAt": 1796224059958,
-      "retiredAt": 1796224059958
-    },
-    {
-      "identity": [
-        "events",
-        "3406bc2502668780"
       ],
       "revisionAt": 1796224059958,
       "retiredAt": 1796224059958
@@ -8562,14 +10437,6 @@
       "identity": [
         "civic",
         "1be3a49a58f18b59"
-      ],
-      "revisionAt": 1795997498572,
-      "retiredAt": 1795997498572
-    },
-    {
-      "identity": [
-        "movies",
-        "995c5574ad0ae2fe"
       ],
       "revisionAt": 1795997498572,
       "retiredAt": 1795997498572
@@ -10021,540 +11888,244 @@
       ],
       "revisionAt": 1795887092747,
       "retiredAt": 1795887092747
-    },
-    {
-      "identity": [
-        "movies",
-        "88a849c4b9fbf3d2"
-      ],
-      "revisionAt": 1795851932870,
-      "retiredAt": 1795851932870
-    },
-    {
-      "identity": [
-        "events",
-        "f004c706efcb0546"
-      ],
-      "revisionAt": 1795851932870,
-      "retiredAt": 1795851932870
-    },
-    {
-      "identity": [
-        "movies",
-        "66730aeaab52aa02"
-      ],
-      "revisionAt": 1795851932870,
-      "retiredAt": 1795851932870
-    },
-    {
-      "identity": [
-        "festivals",
-        "37ff754d6c83bdf2"
-      ],
-      "revisionAt": 1795851932870,
-      "retiredAt": 1795851932870
-    },
-    {
-      "identity": [
-        "alerts",
-        "d386fd6f14319216"
-      ],
-      "revisionAt": 1795851932870,
-      "retiredAt": 1795851932870
-    },
-    {
-      "identity": [
-        "civic",
-        "d386fd6f14319216"
-      ],
-      "revisionAt": 1795851932870,
-      "retiredAt": 1795851932870
-    },
-    {
-      "identity": [
-        "festivals",
-        "4c663a53a93df8e0"
-      ],
-      "revisionAt": 1795851932870,
-      "retiredAt": 1795851932870
-    },
-    {
-      "identity": [
-        "movies",
-        "7312aa69d9a8b865"
-      ],
-      "revisionAt": 1795851932870,
-      "retiredAt": 1795851932870
-    },
-    {
-      "identity": [
-        "movies",
-        "ffd79b3fd7615f5f"
-      ],
-      "revisionAt": 1795851932870,
-      "retiredAt": 1795851932870
-    },
-    {
-      "identity": [
-        "movies",
-        "cbbb48a22caa6619"
-      ],
-      "revisionAt": 1795851932870,
-      "retiredAt": 1795851932870
-    },
-    {
-      "identity": [
-        "movies",
-        "510a7fab98c2065c"
-      ],
-      "revisionAt": 1795851932870,
-      "retiredAt": 1795851932870
-    },
-    {
-      "identity": [
-        "events",
-        "9e83ad6619d00fa9"
-      ],
-      "revisionAt": 1795851932870,
-      "retiredAt": 1795851932870
-    },
-    {
-      "identity": [
-        "festivals",
-        "0ffba9bd562a21dc"
-      ],
-      "revisionAt": 1795851932870,
-      "retiredAt": 1795851932870
-    },
-    {
-      "identity": [
-        "festivals",
-        "273b194480d835b7"
-      ],
-      "revisionAt": 1795851932870,
-      "retiredAt": 1795851932870
-    },
-    {
-      "identity": [
-        "sports",
-        "e264796a39d30894"
-      ],
-      "revisionAt": 1795851932870,
-      "retiredAt": 1795851932870
-    },
-    {
-      "identity": [
-        "sports",
-        "88d999989cde541a"
-      ],
-      "revisionAt": 1795851932870,
-      "retiredAt": 1795851932870
-    },
-    {
-      "identity": [
-        "weather_alerts",
-        "a8dc0bd145c7b083"
-      ],
-      "revisionAt": 1795851932870,
-      "retiredAt": 1795851932870
-    },
-    {
-      "identity": [
-        "civic",
-        "74c17975bdd61159"
-      ],
-      "revisionAt": 1795851932870,
-      "retiredAt": 1795851932870
-    },
-    {
-      "identity": [
-        "civic",
-        "57bc22db34d26b3c"
-      ],
-      "revisionAt": 1795851932870,
-      "retiredAt": 1795851932870
-    },
-    {
-      "identity": [
-        "weather_alerts",
-        "e8a01b74ae5d49b4"
-      ],
-      "revisionAt": 1795851932870,
-      "retiredAt": 1795851932870
-    },
-    {
-      "identity": [
-        "civic",
-        "17cfab3f82d4b27a"
-      ],
-      "revisionAt": 1795851932870,
-      "retiredAt": 1795851932870
-    },
-    {
-      "identity": [
-        "alerts",
-        "57bc22db34d26b3c"
-      ],
-      "revisionAt": 1795851932870,
-      "retiredAt": 1795851932870
-    },
-    {
-      "identity": [
-        "alerts",
-        "7f943d55cdb96f72"
-      ],
-      "revisionAt": 1795814723551,
-      "retiredAt": 1795851932870
-    },
-    {
-      "identity": [
-        "civic",
-        "7f943d55cdb96f72"
-      ],
-      "revisionAt": 1795814723551,
-      "retiredAt": 1795851932870
-    },
-    {
-      "identity": [
-        "weather_alerts",
-        "81e2145979a77632"
-      ],
-      "revisionAt": 1795814723551,
-      "retiredAt": 1795851932870
-    },
-    {
-      "identity": [
-        "movies",
-        "e31bcb830ed679fa"
-      ],
-      "revisionAt": 1795743856610,
-      "retiredAt": 1795851932870
-    },
-    {
-      "identity": [
-        "movies",
-        "e5fa69204648c04a"
-      ],
-      "revisionAt": 1795851932870,
-      "retiredAt": 1795851932870
-    },
-    {
-      "identity": [
-        "movies",
-        "9346e391f92c2eda"
-      ],
-      "revisionAt": 1795814723551,
-      "retiredAt": 1795851932870
-    },
-    {
-      "identity": [
-        "movies",
-        "fc2668e307c10376"
-      ],
-      "revisionAt": 1795851932870,
-      "retiredAt": 1795851932870
-    },
-    {
-      "identity": [
-        "movies",
-        "3eebb3520681b851"
-      ],
-      "revisionAt": 1795468890186,
-      "retiredAt": 1795851932870
-    },
-    {
-      "identity": [
-        "festivals",
-        "e4bb1ae8925ca9ef"
-      ],
-      "revisionAt": 1795468890186,
-      "retiredAt": 1795851932870
-    },
-    {
-      "identity": [
-        "movies",
-        "e17499878050c5f0"
-      ],
-      "revisionAt": 1795664006255,
-      "retiredAt": 1795851932870
-    },
-    {
-      "identity": [
-        "movies",
-        "8a540a61b7c355c3"
-      ],
-      "revisionAt": 1795175290523,
-      "retiredAt": 1795851932870
-    },
-    {
-      "identity": [
-        "movies",
-        "d7f90711ba7b4577"
-      ],
-      "revisionAt": 1795851932870,
-      "retiredAt": 1795851932870
-    },
-    {
-      "identity": [
-        "weather_alerts",
-        "d7506554b2bf43ba"
-      ],
-      "revisionAt": 1795851932870,
-      "retiredAt": 1795851932870
-    },
-    {
-      "identity": [
-        "civic",
-        "9919963881bae175"
-      ],
-      "revisionAt": 1795851932870,
-      "retiredAt": 1795851932870
-    },
-    {
-      "identity": [
-        "civic",
-        "4ce5871c3c765207"
-      ],
-      "revisionAt": 1795851932870,
-      "retiredAt": 1795851932870
     }
   ],
   "acquisitionSummary": {
     "attemptedSources": 38,
-    "successfulSources": 13,
-    "failedSources": 25,
-    "returnedItems": 51,
+    "successfulSources": 37,
+    "failedSources": 1,
+    "returnedItems": 263,
     "byCategory": {
       "movies": {
         "attemptedSources": 4,
-        "successfulSources": 2,
-        "failedSources": 2,
-        "returnedItems": 15,
-        "checkedAt": 1796439263963,
+        "successfulSources": 4,
+        "failedSources": 0,
+        "returnedItems": 148,
+        "checkedAt": 1796471715459,
         "byLocation": {
           "India": {
             "attemptedSources": 4,
-            "successfulSources": 2,
-            "failedSources": 2,
-            "returnedItems": 15,
-            "checkedAt": 1796439263963
+            "successfulSources": 4,
+            "failedSources": 0,
+            "returnedItems": 148,
+            "checkedAt": 1796471715459
           }
         },
-        "activeItems": 21
+        "activeItems": 23
       },
       "events": {
         "attemptedSources": 5,
-        "successfulSources": 2,
-        "failedSources": 3,
-        "returnedItems": 36,
-        "checkedAt": 1796439263963,
+        "successfulSources": 5,
+        "failedSources": 0,
+        "returnedItems": 64,
+        "checkedAt": 1796471715459,
         "byLocation": {
           "Chennai": {
             "attemptedSources": 2,
-            "successfulSources": 1,
-            "failedSources": 1,
-            "returnedItems": 32,
-            "checkedAt": 1796439263963
+            "successfulSources": 2,
+            "failedSources": 0,
+            "returnedItems": 43,
+            "checkedAt": 1796471715459
           },
           "Muscat": {
             "attemptedSources": 2,
-            "successfulSources": 1,
-            "failedSources": 1,
-            "returnedItems": 4,
-            "checkedAt": 1796439263963
+            "successfulSources": 2,
+            "failedSources": 0,
+            "returnedItems": 21,
+            "checkedAt": 1796471715459
           },
           "Trichy": {
             "attemptedSources": 1,
-            "successfulSources": 0,
-            "failedSources": 1,
+            "successfulSources": 1,
+            "failedSources": 0,
             "returnedItems": 0,
-            "checkedAt": 1796439263963
+            "checkedAt": 1796471715459
           }
         },
-        "activeItems": 58
+        "activeItems": 89
       },
       "alerts": {
         "attemptedSources": 5,
-        "successfulSources": 2,
-        "failedSources": 3,
-        "returnedItems": 0,
-        "checkedAt": 1796439263963,
+        "successfulSources": 5,
+        "failedSources": 0,
+        "returnedItems": 12,
+        "checkedAt": 1796471715459,
         "byLocation": {
           "Chennai": {
             "attemptedSources": 2,
-            "successfulSources": 1,
-            "failedSources": 1,
-            "returnedItems": 0,
-            "checkedAt": 1796439263963
+            "successfulSources": 2,
+            "failedSources": 0,
+            "returnedItems": 12,
+            "checkedAt": 1796471715459
           },
           "Muscat": {
             "attemptedSources": 2,
-            "successfulSources": 1,
-            "failedSources": 1,
+            "successfulSources": 2,
+            "failedSources": 0,
             "returnedItems": 0,
-            "checkedAt": 1796439263963
+            "checkedAt": 1796471715459
           },
           "Trichy": {
             "attemptedSources": 1,
-            "successfulSources": 0,
-            "failedSources": 1,
+            "successfulSources": 1,
+            "failedSources": 0,
             "returnedItems": 0,
-            "checkedAt": 1796439263963
+            "checkedAt": 1796471715459
           }
         },
-        "activeItems": 2
+        "activeItems": 3
       },
       "weather_alerts": {
         "attemptedSources": 7,
-        "successfulSources": 4,
-        "failedSources": 3,
-        "returnedItems": 0,
-        "checkedAt": 1796439263963,
+        "successfulSources": 7,
+        "failedSources": 0,
+        "returnedItems": 7,
+        "checkedAt": 1796471715459,
         "byLocation": {
           "Chennai": {
             "attemptedSources": 3,
-            "successfulSources": 2,
-            "failedSources": 1,
-            "returnedItems": 0,
-            "checkedAt": 1796439263963
+            "successfulSources": 3,
+            "failedSources": 0,
+            "returnedItems": 7,
+            "checkedAt": 1796471715459
           },
           "Muscat": {
             "attemptedSources": 3,
-            "successfulSources": 2,
-            "failedSources": 1,
+            "successfulSources": 3,
+            "failedSources": 0,
             "returnedItems": 0,
-            "checkedAt": 1796439263963
+            "checkedAt": 1796471715459
           },
           "Trichy": {
             "attemptedSources": 1,
-            "successfulSources": 0,
-            "failedSources": 1,
+            "successfulSources": 1,
+            "failedSources": 0,
             "returnedItems": 0,
-            "checkedAt": 1796439263963
+            "checkedAt": 1796471715459
           }
         },
-        "activeItems": 1
+        "activeItems": 0
       },
       "shopping": {
         "attemptedSources": 4,
-        "successfulSources": 0,
-        "failedSources": 4,
-        "returnedItems": 0,
-        "checkedAt": 1796439263963,
+        "successfulSources": 4,
+        "failedSources": 0,
+        "returnedItems": 6,
+        "checkedAt": 1796471715459,
         "byLocation": {
           "online-india": {
             "attemptedSources": 1,
-            "successfulSources": 0,
-            "failedSources": 1,
-            "returnedItems": 0,
-            "checkedAt": 1796439263963
+            "successfulSources": 1,
+            "failedSources": 0,
+            "returnedItems": 6,
+            "checkedAt": 1796471715459
           },
           "online-oman": {
             "attemptedSources": 1,
-            "successfulSources": 0,
-            "failedSources": 1,
+            "successfulSources": 1,
+            "failedSources": 0,
             "returnedItems": 0,
-            "checkedAt": 1796439263963
+            "checkedAt": 1796471715459
           },
           "Chennai": {
             "attemptedSources": 1,
-            "successfulSources": 0,
-            "failedSources": 1,
+            "successfulSources": 1,
+            "failedSources": 0,
             "returnedItems": 0,
-            "checkedAt": 1796439263963
+            "checkedAt": 1796471715459
           },
           "Muscat": {
             "attemptedSources": 1,
-            "successfulSources": 0,
-            "failedSources": 1,
+            "successfulSources": 1,
+            "failedSources": 0,
             "returnedItems": 0,
-            "checkedAt": 1796439263963
+            "checkedAt": 1796471715459
           }
         },
         "activeItems": 0
       },
       "airlines": {
         "attemptedSources": 1,
-        "successfulSources": 0,
-        "failedSources": 1,
+        "successfulSources": 1,
+        "failedSources": 0,
         "returnedItems": 0,
-        "checkedAt": 1796439263963,
+        "checkedAt": 1796471715459,
         "byLocation": {
           "global": {
             "attemptedSources": 1,
-            "successfulSources": 0,
-            "failedSources": 1,
+            "successfulSources": 1,
+            "failedSources": 0,
             "returnedItems": 0,
-            "checkedAt": 1796439263963
+            "checkedAt": 1796471715459
           }
         },
         "activeItems": 0
       },
       "sports": {
         "attemptedSources": 2,
-        "successfulSources": 0,
-        "failedSources": 2,
-        "returnedItems": 0,
-        "checkedAt": 1796439263963,
+        "successfulSources": 2,
+        "failedSources": 0,
+        "returnedItems": 8,
+        "checkedAt": 1796471715459,
         "byLocation": {
           "Chennai": {
             "attemptedSources": 1,
-            "successfulSources": 0,
-            "failedSources": 1,
-            "returnedItems": 0,
-            "checkedAt": 1796439263963
+            "successfulSources": 1,
+            "failedSources": 0,
+            "returnedItems": 3,
+            "checkedAt": 1796471715459
           },
           "Muscat": {
             "attemptedSources": 1,
-            "successfulSources": 0,
-            "failedSources": 1,
-            "returnedItems": 0,
-            "checkedAt": 1796439263963
+            "successfulSources": 1,
+            "failedSources": 0,
+            "returnedItems": 5,
+            "checkedAt": 1796471715459
           }
         },
         "activeItems": 4
       },
       "civic": {
         "attemptedSources": 7,
-        "successfulSources": 3,
-        "failedSources": 4,
-        "returnedItems": 0,
-        "checkedAt": 1796439263963,
+        "successfulSources": 6,
+        "failedSources": 1,
+        "returnedItems": 10,
+        "checkedAt": 1796471715459,
         "byLocation": {
           "Chennai": {
             "attemptedSources": 3,
-            "successfulSources": 1,
-            "failedSources": 2,
-            "returnedItems": 0,
-            "checkedAt": 1796439263963
+            "successfulSources": 2,
+            "failedSources": 1,
+            "returnedItems": 10,
+            "checkedAt": 1796471715459
           },
           "Muscat": {
             "attemptedSources": 3,
-            "successfulSources": 2,
-            "failedSources": 1,
+            "successfulSources": 3,
+            "failedSources": 0,
             "returnedItems": 0,
-            "checkedAt": 1796439263963
+            "checkedAt": 1796471715459
           },
           "Trichy": {
             "attemptedSources": 1,
-            "successfulSources": 0,
-            "failedSources": 1,
+            "successfulSources": 1,
+            "failedSources": 0,
             "returnedItems": 0,
-            "checkedAt": 1796439263963
+            "checkedAt": 1796471715459
           }
         },
-        "activeItems": 1
+        "activeItems": 3
       },
       "festivals": {
         "attemptedSources": 3,
-        "successfulSources": 0,
-        "failedSources": 3,
-        "returnedItems": 0,
-        "checkedAt": 1796439263963,
+        "successfulSources": 3,
+        "failedSources": 0,
+        "returnedItems": 8,
+        "checkedAt": 1796471715459,
         "activeItems": 3
       }
     },
-    "checkedAt": 1796439263963,
+    "checkedAt": 1796471715459,
     "status": "partial"
   },
   "sourceStatuses": {
@@ -10563,11 +12134,11 @@
       "city": "Chennai",
       "source": "chennai2go",
       "url": "https://chennai2go.in/this-week",
-      "checkedAt": 1796439263963,
+      "checkedAt": 1796471715459,
       "ok": true,
       "items": 32,
       "bodySha256": "4a11394c0ce5200ab6e559b916119fabb4523a7d10528fff136516de77d997f1",
-      "lastSuccess": 1796439263963,
+      "lastSuccess": 1796471715459,
       "status": "active",
       "message": "32 current dated event listing(s)."
     },
@@ -10576,35 +12147,35 @@
       "city": "Muscat",
       "source": "Experience Oman",
       "url": "https://experienceoman.om/events?governorate=1519&startDate=2026-12-05&endDate=2026-12-12",
-      "checkedAt": 1796439263963,
+      "checkedAt": 1796471715459,
       "ok": true,
-      "items": 4,
-      "bodySha256": "3b2cc6a9d2aee97a939644875aa599bb347de7594778a99bef39b6617aa968c8",
-      "lastSuccess": 1796439263963,
+      "items": 5,
+      "bodySha256": "df98395ede3e7854afd313e97405ff55d9e415653d6714e464fb88e029c87b51",
+      "lastSuccess": 1796471715459,
       "status": "active",
-      "message": "4 current dated event listing(s)."
+      "message": "5 current dated event listing(s)."
     },
     "imd-nowcast": {
       "category": "weather_alerts",
       "city": "Chennai",
       "source": "IMD Chennai",
       "url": "https://mausam.imd.gov.in/chennai/mcdata/nowcast.pdf",
-      "checkedAt": 1796439263963,
+      "checkedAt": 1796471715459,
       "ok": true,
       "items": 0,
-      "bodySha256": "ad71ab406594ca6c6c423dfbaac75526a2b70c10cd54fc82847929781e967e1c",
+      "bodySha256": "b544f2be274be437a36b05399de6ba0d783b9d0272dd8ef3650e755ca1d7b9a4",
       "message": "Chennai severe weather warning: NIL",
-      "issuedAt": 1796428800000,
-      "validUntil": 1796439600000,
+      "issuedAt": 1796461200000,
+      "validUntil": 1796472000000,
       "status": "checked_empty",
-      "lastSuccess": 1796439263963
+      "lastSuccess": 1796471715459
     },
     "tneb-shutdowns": {
       "category": "civic",
       "city": "Chennai",
       "source": "TNEB",
       "url": "https://tneb.tnebnet.org/cpro/today.html",
-      "checkedAt": 1796439263963,
+      "checkedAt": 1796471715459,
       "ok": false,
       "items": 0,
       "status": "unavailable",
@@ -10616,13 +12187,13 @@
       "city": "Muscat",
       "source": "Oman CAA Meteorology",
       "url": "https://met.caa.gov.om/en/home/",
-      "checkedAt": 1796439263963,
+      "checkedAt": 1796471715459,
       "ok": true,
       "items": 0,
-      "bodySha256": "9b974aa3faaf7b6354d326bd4a308dd54a1c2b5927db7a88e033fa21e2dbc96e",
+      "bodySha256": "4ae5f04eb0745a8846bf8c8103f7cbba4775b1cdcf8077fb3f80bfcc8494fba5",
       "status": "checked_empty",
       "message": "0 current dated Muscat warning(s) in the CAA public feed.",
-      "lastSuccess": 1796439263963
+      "lastSuccess": 1796471715459
     }
   }
 }
